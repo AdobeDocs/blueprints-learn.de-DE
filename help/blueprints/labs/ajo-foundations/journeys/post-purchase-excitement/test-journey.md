@@ -27,7 +27,7 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
 
    ![Klicken Sie, um die Journey zu validieren](assets/test-journey-click-validate.png)
 
-5. Klicken Sie auf **Warnhinweise** und stellen Sie sicher, dass keine Fehler auftreten (Warnhinweise sind in Ordnung).
+&#x200B;5. Klicken Sie auf **Warnhinweise** und stellen Sie sicher, dass keine Fehler auftreten (Warnhinweise sind in Ordnung).
 
    ![Bedienfeld „Warnhinweise“ zeigt nach dem Öffnen der Journey keine Fehler an](assets/test-journey-alerts-no-errors.png)
 
@@ -37,9 +37,9 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
    >
    >Zeigt, dass der Ausschluss-Link in einer E-Mail-Variante fehlt
 
-6. Klicken Sie auf **Simulieren** und wählen Sie dann **Testmodus**
+&#x200B;6. Klicken Sie auf **Simulieren** und wählen Sie dann **Testmodus**
 
-   ![Klicken Sie auf Simulieren ](assets/test-journey-select-test-mode.png)
+   ![Klicken Sie auf Simulieren &#x200B;](assets/test-journey-select-test-mode.png)
 
    ![Testmodus im Popup-Fenster ausgewählt](assets/test-journey-select-test-mode-in-popup.png)
 
@@ -51,11 +51,11 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
 
 
 
-7. Klicken Sie auf der linken Seite auf **Trigger für** Ereignis“ und füllen Sie die folgenden Eigenschaften aus:
+&#x200B;7. Klicken Sie auf der linken Seite auf **Trigger für** Ereignis“ und füllen Sie die folgenden Eigenschaften aus:
    - **Ereignistyp**: `orders.shipped`
    - **Persönliche E-Mail**: `henry.creel@emailsim.io`
    - **Auftrags-ID**: `123`
-8. Klicken Sie **Senden** (beachten Sie, dass es einige Sekunden dauert, bis nach dem Klicken auf „Senden“ geantwortet wird)
+&#x200B;8. Klicken Sie **Senden** (beachten Sie, dass es einige Sekunden dauert, bis nach dem Klicken auf „Senden“ geantwortet wird)
 
    ![Trigger eines ausgefüllten Ereignisformulars und angeklickter Versand](assets/test-journey-trigger-event-send.png)
 
@@ -71,7 +71,7 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
 
 
 
-9. Klicken Sie **Ergebnisse** -> auf **Protokoll anzeigen** links
+&#x200B;9. Klicken Sie **Ergebnisse** -> auf **Protokoll anzeigen** links
 
 ![Option „Protokoll anzeigen“ unter „Ergebnisse“ nach Auslösen des Testereignisses](assets/test-journey-show-log-results.png)
 

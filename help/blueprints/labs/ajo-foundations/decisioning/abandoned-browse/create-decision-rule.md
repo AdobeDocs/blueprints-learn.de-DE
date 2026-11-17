@@ -7,9 +7,9 @@ exl-id: 1c1e2d82-ca09-4074-813d-3b29af77388b
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: 74b5a717f6c16c75e26426619885202f4b658171
 workflow-type: tm+mt
-source-wordcount: '489'
+source-wordcount: '526'
 ht-degree: 0%
 ---
 
@@ -26,13 +26,13 @@ Da die Eignung einer der wichtigsten Bausteine eines Angebots ist, besteht der e
 
    >[!WARNING]
    >
-   >Stellen Sie sicher, dass Sie sich im Menü Entscheidungsfindung und NICHT im Menü Entscheidungs-Management befinden. Wenn das Menü Entscheidungs-Management erweitert ist, reduzieren Sie es, um Verwirrung bei der Navigation während dieses Labors zu vermeiden.
+   >Stellen Sie sicher, dass Sie sich im Menü Entscheidungsfindung und NICHT im Menü Entscheidungs-Management befinden (falls beide in Ihrer Umgebung sichtbar sind). Wenn das Menü Entscheidungs-Management erweitert ist, reduzieren Sie es, um Verwirrung bei der Navigation während dieses Labors zu vermeiden.
 
 3. Klicken Sie **Menü &quot;**&quot; auf „Entscheidungsregeln“, gefolgt von der Schaltfläche **Regel erstellen** in der oberen rechten Ecke.
 
    ![Seite „Entscheidungsregeln“ mit der Schaltfläche „Regel erstellen“](assets/create-decision-rule-create-rule-button.png)
 
-4. Dadurch wird ein Bildschirm geöffnet, der der Segment Builder-Benutzeroberfläche ähnelt. Fügen Sie das Attribut Plan-ID zur Arbeitsfläche für Regeln hinzu, indem Sie auf **Individuelles XDM-Profil > DEP >** klicken und dann das Attribut **Plan-ID** auf die Arbeitsfläche ziehen.
+4. Dadurch wird ein Bildschirm geöffnet, der der Segment Builder-Benutzeroberfläche ähnelt. Fügen Sie das Attribut Plan-ID zur Arbeitsfläche für Regeln hinzu, indem Sie auf **Individuelles XDM-Profil > DEP >** klicken und dann das Attribut **Plan-ID** auf die Arbeitsfläche ziehen. (Beachten Sie, dass der Mandantenname, der in diesem Beispiel Dep lautet, in Ihrer Umgebung unterschiedlich sein kann. Sie können auch in der Suchleiste für Attribute nach Plandetails suchen.)
 5. Ändern Sie die Dropdown-Liste von gleich in **enthält.**
 6. Geben Sie den Text **2** in das Feld ein, drücken Sie die **Tab**-Taste, um den Wert 2 zu akzeptieren, und geben Sie dann einen **3 ein.** drücken Sie **Tab** erneut, sodass die Regel nach Plan-IDs sucht, die eine 2 oder 3 enthalten
 7. Verwenden Sie das **Name** in der rechten Leiste, um die Entscheidungsregel zu benennen **Upper Tier Plans**. Fügen Sie eine Beschreibung hinzu, wenn Sie möchten. Nach Abschluss sollte Ihre Entscheidungsregel wie folgt aussehen:

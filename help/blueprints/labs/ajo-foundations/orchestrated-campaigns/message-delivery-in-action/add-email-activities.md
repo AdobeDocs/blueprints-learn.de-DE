@@ -7,9 +7,9 @@ exl-id: e911a251-9f9f-484c-a2de-101b0fc2c417
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: 526f170e52c0479362c6a72bfd4cbeadc825d464
 workflow-type: tm+mt
-source-wordcount: '479'
+source-wordcount: '462'
 ht-degree: 0%
 ---
 
@@ -55,7 +55,7 @@ In den nächsten Schritten fügen Sie den beiden Verzweigungen der Aktivität Ve
 
 6. Es gibt viele Optionen. Wählen Sie für diesen Test die Option **Eigenen Code erstellen** HTML aus
 
-   ![Wählen Sie die Option Eigenen HTML codieren &#x200B;](assets/add-email-activities-code-your-own-html.png)
+   ![Wählen Sie die Option Eigenen HTML codieren ](assets/add-email-activities-code-your-own-html.png)
 
 7. Fügen Sie in **E-Mail-**-Designer&quot; die Testzeile „Upgrade-Angebot verfügbar!“ ein. direkt vor den `</body></html>` Tags wie abgebildet und klicken Sie auf **Speichern**
 
@@ -69,17 +69,13 @@ In den nächsten Schritten fügen Sie den beiden Verzweigungen der Aktivität Ve
 
    ![Klicken Sie auf den Nach-links-Pfeil, um E-Mail-Designer zu verlassen](assets/add-email-activities-exit-email-designer.png)
 
-10. Ein Bestätigungsdialogfeld wird angezeigt, klicken Sie auf die Schaltfläche **Speichern und schließen**.
-
-![Bestätigungsdialogfeld mit der Schaltfläche Speichern und schließen](assets/add-email-activities-save-and-close-dialog.png)
-
-1. Überprüfen Sie die E-Mail-Eigenschaften und -Aktionen einschließlich des Texts, der zum E-Mail-Textkörper hinzugefügt wurde. Klicken Sie auf den **Pfeil nach links**, um zur Kampagnen-Arbeitsfläche zurückzukehren
+10. Überprüfen Sie die E-Mail-Eigenschaften und -Aktionen einschließlich des Texts, der zum E-Mail-Textkörper hinzugefügt wurde. Klicken Sie auf den **Pfeil nach links**, um zur Kampagnen-Arbeitsfläche zurückzukehren
 
 ![Zurück zur Campaign-Arbeitsfläche](assets/add-email-activities-back-to-campaign-canvas.png)
 
 ## Hinzufügen der E-Mail-Aktivität der unteren Verzweigung
 
-Zurück auf der Kampagnen-Arbeitsfläche, klicken Sie auf das **+** des unteren Flusses und wählen Sie **E-Mail** aus den **Kanalaktivitäten**. Führen Sie dieselben Schritte wie oben aus (Schritte 2 bis 11), mit Ausnahme der folgenden:
+Zurück auf der Kampagnen-Arbeitsfläche, klicken Sie auf das **+** des unteren Flusses und wählen Sie **E-Mail** aus den **Kanalaktivitäten**. Führen Sie dieselben Schritte wie oben aus (Schritte 2 bis 10), mit Ausnahme der folgenden:
 
 - Benennen Sie die Bezeichnung für die Aktivität **E-Mail** in **E-Mail über Target** um.
 - Wählen Sie in den E-Mail-Einstellungen die **Relational-Email** E-Mail-Kanalkonfiguration aus

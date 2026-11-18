@@ -7,9 +7,9 @@ exl-id: fb556a27-5c73-4457-ae98-dba43d445c7f
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 689f227965176096ccd1785699de65046af4f3d3
+source-git-commit: f189618dc8bfa198b25d646faa3ca0e0f5af5916
 workflow-type: tm+mt
-source-wordcount: '371'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,25 @@ In den nächsten Schritten werden Sie alle Zeilen herausfiltern, die aufgrund ih
 
 
 
+## Dimensionsänderung hinzufügen
+
+1. Klicken Sie auf der Workflow-Arbeitsfläche nach der hinzugefügten Aufspaltungsbedingung auf das Symbol **+** und wählen Sie die Aktivität **Dimensionsänderung** aus
+
+   ![Fügen Sie die Aktivität Dimensionsänderung nach der Bedingung der Aufspaltung hinzu](assets/filter-the-lines-add-change-dimension-activity.png)
+
+2. Aktualisieren Sie die Eigenschaften der Dimensionsänderung wie unten beschrieben und klicken Sie auf **Bestätigen**:
+Bezeichnung: `Convert Line to Account`
+Neue Zielgruppendimension: `dep-rel: Customer Account`
+
+   ![Zieldimension bearbeiten](assets/filter-the-lines-add-edit-target-dimension.png)
+
+   ![Zieldimension bearbeiten](assets/filter-the-lines-add-select-target-dimension.png)
+
+
+
 ## Hinzufügen der SMS-Aktivität
 
-1. Klicken Sie auf der Workflow-Arbeitsfläche auf das Symbol **+** nach der hinzugefügten Bedingung für die Aufspaltung und wählen Sie die **Aktivität für mobile Nachrichten**
+1. Klicken Sie auf das Symbol **+**, nachdem Sie die Dimension „Ändern“ hinzugefügt haben, und wählen Sie die **Aktivität für mobile Nachrichten**
 
    ![Fügen Sie die Aktivität Nachricht für Mobilgeräte nach der Aufspaltungsbedingung hinzu](assets/filter-the-lines-add-sms-activity.png)
 
@@ -67,9 +83,9 @@ In den nächsten Schritten werden Sie alle Zeilen herausfiltern, die aufgrund ih
 
 
 
-2. Klicken Sie in der rechten Leiste auf die Schaltfläche Mobile-Nachricht bearbeiten , um mit der Konfiguration der SMS-Nachricht zu beginnen
+2. Ändern Sie in der rechten Leiste zunächst die Auswahl der Zielgruppe in **Eine Nachricht pro sekundärer Dimension** und klicken Sie dann auf die Schaltfläche **Mobile Nachricht bearbeiten**, um mit der Konfiguration der SMS-Nachricht zu beginnen
 
-   ![Schaltfläche Mobile-Nachricht bearbeiten in der rechten Leiste](assets/filter-the-lines-edit-sms-button.png)
+   ![Schaltfläche Mobile Nachricht auswählen und bearbeiten in der rechten Leiste](assets/filter-the-lines-edit-sms-button.png)
 
 
 
@@ -82,4 +98,4 @@ In den nächsten Schritten werden Sie alle Zeilen herausfiltern, die aufgrund ih
 
 ## Zusammenfassung
 
-Sie haben alle Zeilen herausgefiltert, die aufgrund des Opt-outs nicht mit einer SMS-Nachricht angesprochen werden durften, und eine SMS-Aktivität für diejenigen hinzugefügt, die angesprochen werden durften.
+Sie haben alle Zeilen herausgefiltert, die aufgrund des Opt-outs nicht zur Zielgruppenbestimmung mit einer SMS-Nachricht zugelassen werden konnten, die Dimension von Zeile zu Konto geändert und eine SMS-Aktivität für diejenigen hinzugefügt, die zur Zielgruppenbestimmung zugelassen waren.

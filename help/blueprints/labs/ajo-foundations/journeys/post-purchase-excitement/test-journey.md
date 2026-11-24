@@ -39,7 +39,7 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
 
 5. Klicken Sie auf **Simulieren** und wählen Sie dann **Testmodus**
 
-   ![Klicken Sie auf Simulieren ](assets/test-journey-select-test-mode.png)
+   ![Klicken Sie auf Simulieren &#x200B;](assets/test-journey-select-test-mode.png)
 
    ![Testmodus im Popup-Fenster ausgewählt](assets/test-journey-select-test-mode-in-popup.png)
 

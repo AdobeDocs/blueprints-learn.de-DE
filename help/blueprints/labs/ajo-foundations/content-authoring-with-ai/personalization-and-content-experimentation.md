@@ -7,9 +7,9 @@ exl-id: b79327e0-dfc4-49bf-a112-3675c825c479
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: a9a9e6b1a44f5f104e0454ab52da01fb47db425e
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1227'
 ht-degree: 0%
 ---
 
@@ -44,12 +44,12 @@ Personalization in Adobe Journey Optimizer ermöglicht es Ihnen, maßgeschneider
 Dieser Teil der Übung vereinfacht die Personalisierung. Fügen Sie der E-Mail den Vor- und Nachnamen basierend auf dem Profil hinzu. Personalization basiert auf den Profildaten, die von dem von Ihnen definierten Schema Individuelles XDM-Profil verwaltet werden. Das Schema Individuelles XDM-Profil ist das einzige, das Sie zum Personalisieren von Inhalten in Journey Optimizer verwenden können.
 
 1. Öffnen Sie die in früheren Modulen erstellte E-Mail.
-2. Fügen Sie einen Textblock über dem Hero-Titel mit folgendem Inhalt hinzu: **Hi,**
+2. Fügen Sie Text **„Hallo, &quot;** in den Block des Hero-Titels direkt über Ihrer Titelkopie
 3. Klicken Sie auf das **Personalisierung**-Symbol.
 
    ![Personalisierungssymbol in der E-Mail-Textsymbolleiste](assets/personalization-and-content-experimentation-click-personalization-icon.png)
 
-4. Suchen Sie nach **F**&#x200B;**first name**.
+4. Suchen Sie nach **Vorname**.
 
    ![Suchen nach dem Attribut Vorname im Personalisierungsbereich](assets/personalization-and-content-experimentation-search-first-name-field.png)
 
@@ -116,13 +116,13 @@ Erstellen Sie ein weiteres Bild für Personen unter 40 Jahren (denken Sie daran,
    ![Erstellen und Umbenennen einer neuen Variante in „Alter unter 40“](assets/personalization-and-content-experimentation-create-variant-age-below-40.png)
 
 5. Sie können möglicherweise ein Bild mit Firefly erstellen, indem Sie eine Eingabeaufforderung wie „Mitte 20 Jahre alt“ verwenden. Um Zeit zu sparen, haben wir jedoch bereits ein Bild im Toolkit namens &quot;**variant-age-under-40.jpg**.
-6. Klicken Sie auf das Bild und importieren Sie Medien.
+6. Klicken Sie auf das Bild und **Asset auswählen**.
 
-   ![Klicken Sie auf das Bild und importieren Sie Medien für die Variante unter 40](assets/personalization-and-content-experimentation-click-image-import-media.png)
+   ![Klicken Sie auf das Bild und wählen Sie ein Asset für die Variante unter 40 aus](assets/personalization-and-content-experimentation-click-image-import-media.png)
 
-7. Wählen Sie **variant-age-under-40.jpg** Bild aus. Importieren Sie es, indem Sie **Weiter** klicken und schließlich **Importieren** in Ihrem Ordner drücken (Sie sollten sich standardmäßig bereits in Ihrem Ordner befinden).
+7. Wählen Sie **variant-age-under-40.jpg** Bild in Ihrem Assets-Ordner aus und klicken Sie auf **Auswählen**.
 
-   ![Auswählen und Importieren des Bildes „variant-age-under-40.jpg“](assets/personalization-and-content-experimentation-select-below-40-image.png)
+   ![Auswählen und Importieren des Bildes „variant-age-under-40.jpg“](assets/personalization-and-content-experimentation-select-below-40-image-from-assets.png)
 
 8. Versuchen Sie, zwischen Varianten umzuschalten, und Sie sehen ein anderes Bild angewendet.
 

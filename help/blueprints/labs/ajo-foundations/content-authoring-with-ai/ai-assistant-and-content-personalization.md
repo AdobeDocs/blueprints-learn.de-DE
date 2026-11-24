@@ -7,9 +7,9 @@ exl-id: 1f30c920-7b2b-4343-b663-ebbed1ae4709
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 43a7d8153e8ad7e24162b9bb6c0d5bbcea784330
+source-git-commit: ea468b0eddaacdb7beaa1227c9c335371d089f34
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1311'
 ht-degree: 5%
 ---
 
@@ -91,19 +91,12 @@ In dieser Übung verbessern Sie die mit KI erstellte E-Mail.
 
    >*Schreiben Sie eine fette, aufmerksamkeitsstarke Überschrift für den Launch von iPhone 17. Halte es unter 10 Wörtern*
 
-6. Klicken Sie auf Texteinstellungen, um den Ton und die Kommunikationsstrategie zu ändern. Ändern Sie die Kommunikationsstrategie in **FOMO (Fear of Missing Out)** Sprache in **Englisch** und Ton in **Spannend**. Verwenden Sie eine kürzere Version, indem Sie den Knopf herunterskalieren.
+6. Klicken Sie auf Texteinstellungen, um den Ton und die Kommunikationsstrategie zu ändern. Ändern Sie die Kommunikationsstrategie in **FOMO (Fear of Missing Out)** Sprache in **Englisch** und Ton in **Spannend**.
 
    ![Bedienfeld Texteinstellungen mit FOMO Kommunikationsstrategie und Aufregendem Ton ausgewählt](assets/ai-assistant-and-content-personalization-text-settings-fomo-tone.png)
 
 7. Klicken Sie auf die **Generieren**-Schaltfläche
-8. Überprüfen und wählen Sie die beste Version aus,
-9. Wenn Ihr Text lang ist, verwenden Sie den Schieberegler, um „kürzeren Text“ zu **&#x200B;**&#x200B;und den Text neu zu generieren.
-
-
-
-   ![Regler für kürzeren Text wird verwendet, um eine kürzere Überschrift neu zu erzeugen](assets/ai-assistant-and-content-personalization-shorter-text-slider.png)
-
-10. Sobald Sie mit dem Text zufrieden sind, klicken Sie auf **Auswählen**
+8. Überprüfen und **Auswählen** der besten Version
 
 ![Auswählen des generierten Hero-Überschriftstextes](assets/ai-assistant-and-content-personalization-select-generated-hero-text.png)
 
@@ -123,17 +116,17 @@ Dieses Mal testen Sie, wie KI dabei helfen kann, Probleme zu finden.
 
    ![Originalinhalte werden vor der Auswertung automatisch anhand von Markenrichtlinien ausgewählt](assets/ai-assistant-and-content-personalization-evaluate-brand-alignment.png)
 
-4. Wie erwartet, bemerken Sie viele Fehler, die gegen die Markenrichtlinien verstoßen. Obwohl diese mit KI korrigiert werden können, überarbeiten Sie in diesem Fall die vorhandenen Materialien nicht. Stattdessen lassen Sie sie unverändert und erstellen neue Inhalte von Grund auf, die vollständig den Markenstandards entsprechen.
+4. Wie erwartet, bemerken Sie viele Fehler, die gegen die Markenrichtlinien verstoßen. Diese können zwar mithilfe von KI korrigiert werden, in diesem Fall müssen Sie diesen Platzhaltertext jedoch nicht überarbeiten. Stattdessen können Sie alle neuen Inhalte für die Beschreibung eingeben.
 
    ![Ergebnisse der KI-Bewertung zeigen Verstöße gegen Markenrichtlinien](assets/ai-assistant-and-content-personalization-brand-guideline-errors.png)
 
-5. Verwenden Sie den neuen Absatz, der für Sie mithilfe von KI generiert wurde, mit der folgenden Eingabeaufforderung. Sie können denselben Ansatz für den Beschreibungstext verwenden, indem Sie die unten stehende Eingabeaufforderung verwenden.
+5. Sie können entweder dieselben Schritte wie beim Hero-Titel ausführen, indem Sie die unten stehende Eingabeaufforderung verwenden, oder… Um Zeit zu sparen, können Sie auch den Platzhaltertext durch einen fertigen Absatz ersetzen, der unten bereitgestellt wird.
 
 Eingabeaufforderung:
 
 >*Schreiben Sie eine überzeugende Produktbeschreibung für das neue iPhone 17. Heben Sie die beeindruckendsten Funktionen hervor, wie erweiterte Kamera, Akkulaufzeit und Leistung. Der Ton sollte Premium, aufregend und für ein breites Publikum leicht verständlich sein. Halte es unter 3 Sätzen.*
 
-Um Zeit zu sparen, wurde der Text bereits für Sie erstellt. Kopieren Sie und fügen Sie unten ein, um Ihren Text zu erhalten.
+Fertiger Absatz:
 
 >Entdecken Sie die iPhone 17™ - mit einer fortschrittlichen Kamera für atemberaubende Fotos, einer ganztägigen Akkulaufzeit, die Sie am Laufen hält, und einer blitzschnellen Leistung, die Ihnen einen Vorsprung verschafft. Lassen Sie sich diese innovative Erfahrung nicht entgehen.
 
@@ -171,7 +164,7 @@ Wir verstehen, dass wir das Geburtsjahr des Profils haben. Eine der Erfahrungen,
 
    ![Anschluss 5G-Markenrichtlinie für Bildreferenzstil ausgewählt](assets/ai-assistant-and-content-personalization-select-brand-guideline-reference.png)
 
-3. Klicken Sie auf Bild hochladen
+3. Klicken Sie auf **Bild hochladen**
 
    ![Schaltfläche „Bild hochladen“ im Bereich &quot;Firefly-Referenzstil“](assets/ai-assistant-and-content-personalization-click-upload-image.png)
 
@@ -186,43 +179,45 @@ Wir verstehen, dass wir das Geburtsjahr des Profils haben. Eine der Erfahrungen,
 
 ## Auswählen der Bildeinstellungen
 
-Wählen Sie Ihre **Bildeinstellungen**:
+Scrollen Sie in der linken Spalte nach unten und klicken Sie auf **Weitere Einstellungen**
+
+![Weitere Einstellungen auswählen](assets/ai-assistant-and-content-personalization-select-more-settings.png)
 
 1. Wählen Sie die folgenden Einstellungen aus:
    - **Verhältnis:** Querformat (4:3)
    - **Content-Typ:** Foto
    - **Farbe und Ton:** Kühler Ton
    - **Beleuchtung:** dramatische Beleuchtung
-1. Drücken Sie **Generate**-Taste
+
+2. Drücken Sie **Generate**-Taste
 
 ![Firefly-Bildeinstellungen einschließlich Verhältnis, Inhaltstyp und Beleuchtung vor der Generierung](assets/ai-assistant-and-content-personalization-firefly-image-settings.png)
 
+3. Wählen Sie die Varianten auf der rechten Seite aus, um sie anzuzeigen, und **Sie einige Ihrer** in Ihrem Assets-Ordner, um sie später zu verwenden. Sie können auch einige weitere Male auf Generieren klicken, um mehr Varianten zu erhalten.
 
-## Generiertes Bild auswählen und einfügen
+![Durchsuchen Sie Varianten und speichern Sie einige](assets/ai-assistant-and-content-personalization-browse-image-variations.png)
 
-1. Überprüfen Sie die Firefly-Ergebnisse, indem Sie alle generierten Bilder überprüfen.
+![Im Assets-Ordner speichern](assets/ai-assistant-and-content-personalization-save-image-variations-into-assets.png)
 
-   ![Überprüfen der von Firefly generierten Bildergebnisse](assets/ai-assistant-and-content-personalization-review-firefly-results.png)
+4. Dann einfach **Abbrechen** aus der Bildgenerierungsschnittstelle für den Moment.
 
-2. Klicken Sie **Auswählen** für das gewünschte Bild.
 
-   ![Auswählen des gewünschten generierten Firefly-Bildes](assets/ai-assistant-and-content-personalization-select-firefly-image.png)
-
-3. Wenn Sie über ein Upload-Modal dazu aufgefordert werden, klicken Sie auf **Weiter**.
-
-   ![Aufforderung zum Hochladen, auf „Weiter“ zu klicken](assets/ai-assistant-and-content-personalization-upload-modal-next.png)
-
-4. Klicken Sie dann auf **Importieren**.
-
-![Importschaltfläche zum Einfügen des ausgewählten Bildes](assets/ai-assistant-and-content-personalization-click-import-button.png)
 
 ## Blockentwurf fertigstellen
 
-Wenden Sie einen abgerundeten Rahmenradius von 10 an, nur um ihn modern aussehen zu lassen, wenn Sie Zeit haben.
+1. Klicken Sie in der Benutzeroberfläche von Email Designer auf **Durchsuchen** des Bildblocks.
 
-Nach einigen Iterationen und Variationen haben Sie das endgültige Design. Ihr endgültiges Layout ähnelt dem Beispiel.
+![Klicken Sie im Bildblock auf Durchsuchen](assets/ai-assistant-and-content-personalization-click-browse-in-image-block.png)
+
+2. Wählen Sie eine Ihrer Varianten aus und klicken Sie auf **Auswählen**
+
+![Wählen Sie eine Ihrer Varianten aus](assets/ai-assistant-and-content-personalization-select-one-of-your-variations.png)
+
+3. Wählen Sie die **Stile** in der rechten Spalte aus und wenden Sie einen gerundeten Rahmenradius von 10 auf das Bild an
 
 ![Endgültiges E-Mail-Blockdesign mit abgerundeten Bildecken](assets/ai-assistant-and-content-personalization-final-block-design.png)
+
+Nach einigen Iterationen und Variationen haben Sie das endgültige Design. Ihr endgültiges Layout ähnelt dem obigen Beispiel.
 
 An dieser Stelle sollten Sie sich darauf verlassen, dass Sie die Inhaltserstellung mit KI beschleunigen und verbessern können.
 

@@ -4,9 +4,9 @@ description: Erfahren Sie, wie Sie einen E-Mail-Entwurf in wiederverwendbare Fra
 doc-type: article
 solution: Experience Platform
 exl-id: 253a9332-dc08-420d-ac11-2bf342f0dc38
-source-git-commit: 96308d5726def849ef22540a5d13618017c40cc3
+source-git-commit: d935e9a5179579e35c6aa5fe9e495f5bba1a1b03
 workflow-type: tm+mt
-source-wordcount: '899'
+source-wordcount: '916'
 ht-degree: 0%
 ---
 
@@ -96,7 +96,13 @@ Erstellen Sie zunächst ein Header-Fragment. Richten Sie jedoch vor dem Erstelle
 
    ![Benennung des neuen Asset-Ordners mit Vor- und Nachnamen](assets/building-content-fragments-name-asset-folder.png)
 
-5. **Neues Fragment erstellen:** Klicken Sie unter „Content-Management“ auf **Fragmente** und erstellen Sie ein neues Fragment.
+5. Doppelklicken Sie auf den neu erstellten Ordner, um ihn **öffnen**. Klicken Sie dann auf **Assets hinzufügen** und durchsuchen oder legen Sie alle .png- und .jpg-Bilder aus Ihrem Toolkit-Ordner ab. Klicken Sie dann auf **Hochladen**
+
+   ![Klicken Sie auf Assets hinzufügen und laden Sie Bilddateien hoch](assets/building-content-fragments-add-assets-and-upload-image-files.png)
+
+   ![Klicken Sie auf Hochladen](assets/building-content-fragments-click-upload.png)
+
+6. **Neues Fragment erstellen:** Klicken Sie unter „Content-Management“ auf **Fragmente** und erstellen Sie ein neues Fragment.
 
    ![Option „Fragmente“ unter „Content-Management“, um ein neues Fragment zu erstellen](assets/building-content-fragments-click-fragments-create-new.png)
 
@@ -110,53 +116,47 @@ Erstellen Sie zunächst ein Header-Fragment. Richten Sie jedoch vor dem Erstelle
 
    ![Felder für Kopfzeilenfragmentnamen, Beschreibung und Typ des visuellen Fragments](assets/building-content-fragments-fragment-name-type-details.png)
 
-6. Klicken Sie oben **auf** Schaltfläche „Erstellen“.
+7. Klicken Sie oben **auf** Schaltfläche „Erstellen“.
 
    ![Erstellen-Schaltfläche oben rechts im Dialogfeld Neues Fragment](assets/building-content-fragments-click-create-button-top-right.png)
 
    Dadurch wird ein leerer Bildschirm zur Fragmenterstellung geöffnet.
 
-7. Klicken Sie unter Strukturen auf 1:1 Spalten und ziehen Sie wie unten dargestellt auf die Arbeitsfläche. (Bitte klicken Sie auf das Bild unten, um eine animierte Grafik zu sehen)
+8. Wechseln Sie **Registerkarte** Komponenten“ in der linken Spalte. Klicken Sie dann auf **1:1 Spalte** unter Strukturen und ziehen Sie wie unten dargestellt auf die Arbeitsfläche. (Bitte klicken Sie auf das Bild unten, um eine animierte Grafik zu sehen)
 
-   ![Animierte Demo zum Ziehen einer 1:1-Spaltenstruktur auf die Fragment-Arbeitsfläche](assets/building-content-fragments-drag-1-1-columns-structure.gif)
+   ![Ziehen einer 1:1-Spaltenstruktur auf die Fragment-Arbeitsfläche](assets/building-content-fragments-drag-1-1-columns-structure.png)
 
-8. Ziehen Sie als Nächstes &quot;**image** auf die gerade hinzugefügte Zeile 1:1 .
+9. Ziehen Sie als Nächstes &quot;**image** auf die gerade hinzugefügte Zeile 1:1 .
 
    ![Ziehen einer Bildkomponente auf die 1:1-Zeile](assets/building-content-fragments-drag-image-onto-row.png)
 
-9. Laden Sie das bereitgestellte Logo-Bild hoch. Klicken Sie auf **Schaltfläche „Medien importieren“**
+10. Klicken Sie auf **Durchsuchen“**, um das Logo-Bild auszuwählen, das Sie bereitgestellt und bereits in Assets hochgeladen haben.
 
-   ![Schaltfläche „Medien importieren“, um das Logo-Bild hochzuladen](assets/building-content-fragments-click-import-media-button.png)
+![Klicken Sie auf die Schaltfläche Durchsuchen , um das Logo-Bild auszuwählen](assets/building-content-fragments-click-browse-button.png)
 
-10. **Logo hochladen:** Laden Sie das Logo (*C5G-Logo.png*) aus dem Toolkit-Ordner mit Bildern hoch und klicken Sie auf Weiter.
+11. Navigieren Sie zu Ihrem Ordner, klicken Sie auf das Logo-Bild (*C5G-Logo.png*) und klicken Sie auf **Auswählen**.
 
-![Auswählen von C5G-Logo.png aus dem Toolkit-Ordner zum Hochladen](assets/building-content-fragments-upload-logo-select-file.png)
+![Auswählen von C5G-Logo.png im Ordner &quot;Assets&quot;](assets/building-content-fragments-select-logo-from-assets.png)
 
-![Klicken Sie auf Weiter , nachdem Sie den Logo-Upload ausgewählt haben](assets/building-content-fragments-upload-logo-click-next.png)
+12. Das Logo ist korrekt platziert, aber es ist zu groß und muss in der Größe verändert werden. Um die Größe des Logos zu ändern, aktualisieren Sie seine Eigenschaften. Klicken Sie auf **Stile** in der rechten Spalte und legen Sie die Breite auf 40 % fest, indem Sie den Schieberegler ziehen, wie unten dargestellt.
 
-1. Wählen Sie den **Asset-Ordner** aus, den Sie erstellt haben, und klicken Sie dann auf **Importieren**. Die Datei wird im Ordner gespeichert.
-
-   ![Auswählen des erstellten Asset-Ordners und Klicken auf „Importieren“](assets/building-content-fragments-select-asset-folder-import.png)
-
-1. Das Logo ist korrekt platziert, aber es ist zu groß und muss in der Größe verändert werden. Um die Größe des Logos zu ändern, aktualisieren Sie seine Eigenschaften. Klicken Sie auf **Registerkarte Stil** und legen Sie die Breite auf 40 % fest, indem Sie den Schieberegler ziehen, wie unten dargestellt.
-
-   >[!NOTE]
-   >
-   >Beachten Sie, dass, wenn die Umschalter-Schaltfläche aktiviert ist, die 40-Zahl für % und nicht für Pixel steht. Wenn Sie einen absoluten Wert für die perfekte Pixelanzahl wünschen, schalten Sie die Schaltfläche auf px um.
+>[!NOTE]
+>
+>Beachten Sie, dass, wenn die Umschalter-Schaltfläche aktiviert ist, die 40-Zahl für % und nicht für Pixel steht. Wenn Sie einen absoluten Wert für die perfekte Pixelanzahl wünschen, schalten Sie die Schaltfläche auf px um.
 
 
 
-   ![Der Regler für die Breite der Registerkarte „Stil“ ist auf 40 Prozent eingestellt, um die Größe des Logos zu ändern](assets/building-content-fragments-resize-logo-width-slider.png)
+![Der Regler für die Breite der Registerkarte „Stil“ ist auf 40 Prozent eingestellt, um die Größe des Logos zu ändern](assets/building-content-fragments-resize-logo-width-slider.png)
 
-1. Klicken Sie auf **Speichern** und Ihr Fragment wird gespeichert. Bei der Bestätigung wird eine Benachrichtigung mit einem grünen Balken angezeigt.
+13. Klicken Sie auf **Speichern** und Ihr Fragment wird gespeichert. Bei der Bestätigung wird eine Benachrichtigung mit einem grünen Balken angezeigt.
 
-   ![Grüne Bestätigungsleiste nach dem Speichern des Fragments](assets/building-content-fragments-save-fragment-confirmation.png)
+![Grüne Bestätigungsleiste nach dem Speichern des Fragments](assets/building-content-fragments-save-fragment-confirmation.png)
 
-1. Das Fragment wird im Entwurfsmodus gespeichert. Bevor Sie sie verwenden, müssen Sie sie veröffentlichen. Klicken Sie auf die Schaltfläche **Zurück**.
+14. Das Fragment wird im Entwurfsmodus gespeichert. Bevor Sie sie verwenden, müssen Sie sie veröffentlichen. Klicken Sie auf die Schaltfläche **Zurück**.
 
-   ![Schaltfläche „Zurück“, um den Fragmententwurf vor der Veröffentlichung zu verlassen](assets/building-content-fragments-click-back-button-draft.png)
+![Schaltfläche „Zurück“, um den Fragmententwurf vor der Veröffentlichung zu verlassen](assets/building-content-fragments-click-back-button-draft.png)
 
-1. Klicken Sie auf **Schaltfläche „Veröffentlichen**. Es wird die Meldung „Fragment wird veröffentlicht, dies kann einige Zeit dauern. Wir benachrichtigen Sie, sobald dies geschehen ist.“ Bei Bestätigung. Ihr Fragment ist bereit für die Vorlagenerstellung.
+15. Klicken Sie auf **Schaltfläche „Veröffentlichen**. Es wird die Meldung „Fragment wird veröffentlicht, dies kann einige Zeit dauern. Wir benachrichtigen Sie, sobald dies geschehen ist.“ Bei Bestätigung. Ihr Fragment ist bereit für die Vorlagenerstellung.
 
 ![Schaltfläche „Veröffentlichen“ und Bestätigungsmeldung zum Veröffentlichen des Fragments](assets/building-content-fragments-click-publish-fragment-button.png)
 

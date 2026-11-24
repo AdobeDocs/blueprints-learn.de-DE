@@ -7,9 +7,9 @@ exl-id: bf823714-7298-48fc-a18b-9bf2462ae52e
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 6f54406bc0cda8e0fa5f028201a1ed1c2953e3cf
+source-git-commit: 8a0e198d205b9003fa61cf555debc6c20585b70a
 workflow-type: tm+mt
-source-wordcount: '668'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 
@@ -41,7 +41,7 @@ Dieser Schritt zeigt, wie Vorlagen in allen Journey wiederverwendet werden könn
 
    ![Schaltfläche „Kampagne erstellen“ in der Kampagnenverwaltung in Journey](assets/creating-the-email-click-create-campaign-button.png)
 
-3. Wählen Sie &quot;**Orchestrierung - Marketing** aus und klicken Sie auf **Bestätigen**
+3. Wählen Sie &quot;**Orchestrierung Marketing und Transaktion** und klicken Sie auf **Bestätigen**
 
    ![Orchestrierung auswählen - Marketing und auf „Bestätigen“](assets/creating-the-email-select-orchestration-marketing.png)
 
@@ -107,19 +107,15 @@ Dieser Schritt zeigt, wie Vorlagen in allen Journey wiederverwendet werden könn
 
    ![Entfernen der temporären Quell-URL aus dem Bild](assets/creating-the-email-remove-temporary-source-url.png)
 
-3. Klicken Sie auf **Medien importieren**
+3. Klicken Sie auf **Asset auswählen**
 
-   ![Schaltfläche „Medien importieren“ für das Hero-Bild](assets/creating-the-email-click-import-media.png)
+   ![Asset-Schaltfläche für das Hero-Bild auswählen](assets/creating-the-email-click-import-media.png)
 
-4. Laden Sie `hero.png` aus Ihrem Toolkit hoch. (Sie können die Datei ziehen)
+4. Wählen Sie die `hero.png` aus Ihrem Ordner aus und klicken Sie auf **Auswählen**.
 
-   ![Hochladen von hero.png aus dem Toolkit-Ordner](assets/creating-the-email-upload-hero-png-file.png)
+   ![Auswahl von hero.png aus dem Ordner &quot;Assets&quot;](assets/creating-the-email-select-hero-png-file.png)
 
-5. Klicken Sie auf **Weiter** Wählen Sie **Ihren Ordner für Assets** und drücken Sie **Importieren**
-
-   ![Auswählen des Asset-Ordners und Klicken auf „Importieren“ für das Hero-Bild](assets/creating-the-email-select-folder-import-hero.png)
-
-6. Ihre E-Mail-Vorlage kommt gut an. Sie sieht wie folgt aus. Klicken Sie auf **„Speichern“** um Ihre Arbeit zu speichern.
+5. Ihre E-Mail-Vorlage kommt gut an. Sie sieht wie folgt aus. Klicken Sie auf **„Speichern“** um Ihre Arbeit zu speichern.
 
 ![E-Mail-Vorlage vor dem Speichern mit dem neuen Hero-Bild aktualisiert](assets/creating-the-email-save-updated-email-template.png)
 
@@ -128,7 +124,7 @@ Dieser Schritt zeigt, wie Vorlagen in allen Journey wiederverwendet werden könn
 
 ### Produktbilder ersetzen
 
-Aktualisieren Sie dann alle Produktbilder (Bilder aus dem Toolkit-Ordner) und fügen Sie Ihren Wünschen einen abgerundeten Rahmen hinzu. Ihre E-Mail sieht ohne fehlerhafte Links schöner aus, wie unten dargestellt. Wiederholen Sie den Vorgang für alle Produktkarten.
+Aktualisieren Sie alle Produktbilder (Bilder wurden im Toolkit-Ordner bereitgestellt, Sie haben sie in Assets hochgeladen) und fügen Sie Ihren Wünschen außerdem abgerundete Rahmen hinzu. Ihre E-Mail sieht ohne fehlerhafte Links schöner aus, wie unten dargestellt. Wiederholen Sie den Vorgang für alle Produktkarten.
 
 ![E-Mail mit allen aktualisierten Produktbildern und ohne fehlerhafte Links](assets/creating-the-email-product-images-updated-no-broken-links.png)
 

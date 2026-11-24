@@ -4,13 +4,11 @@ description: Erfahren Sie, wie Sie eine wiederverwendbare E-Mail-Vorlage in Adob
 doc-type: article
 solution: Experience Platform
 exl-id: e73f06b1-be8a-4096-949c-900db13db9f8
-source-git-commit: 0b33b2740ee7f5af73d64f217b4475650c1d28a0
+source-git-commit: 0ba4d425f258e4c02e1563cdec2da1f815bfcc65
 workflow-type: tm+mt
-source-wordcount: '839'
+source-wordcount: '842'
 ht-degree: 0%
-
 ---
-
 
 # Erstellen einer Inhaltsvorlage
 
@@ -104,7 +102,7 @@ Wählen Sie die dritte Option aus. Klicken Sie **HTML importieren**
 
 ### Linkes Bedienfeld
 
-Die Komponenten **Strukturen** und **Inhalte** in Adobe Journey Optimizer (AJO) sind wesentliche Elemente, die beim Entwerfen von E-Mails, Landingpages und Inhaltsfragmenten verwendet werden. Strukturen definieren das Layout-Framework, während Inhalte die tatsächlichen Bausteine bereitstellen, die innerhalb dieser Layouts platziert sind.
+Auf der Registerkarte „Komponenten **sind die** &quot;&quot; und &quot;**Inhalte** in Adobe Journey Optimizer (AJO) wesentliche Elemente, die beim Entwerfen von E-Mails, Landingpages und Inhaltsfragmenten verwendet werden. Strukturen definieren das Layout-Framework, während Inhalte die tatsächlichen Bausteine bereitstellen, die innerhalb dieser Layouts platziert sind.
 
 Der Hauptteil-Abschnitt in Adobe Journey Optimizer ist der Haupt-Container für Ihre E-Mail oder Ihren Seiteninhalt. Er dient als Stamm für den visuellen Design-Bereich, in dem alle Strukturkomponenten (Spalten, Layouts) und Inhaltskomponenten (Text, Bilder, Schaltflächen usw.) verschachtelt sind.
 

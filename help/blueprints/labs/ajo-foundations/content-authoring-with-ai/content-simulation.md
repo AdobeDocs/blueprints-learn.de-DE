@@ -49,7 +49,7 @@ Nach einigen Sekunden wird ein Simulationsfenster geöffnet.
 
    ![Upload-Schaltfläche für Eingabedaten im Simulationsbereich](assets/content-simulation-click-upload-input-data.png)
 
-3. Wählen Sie **sample.csv** aus und klicken Sie auf **Weiter**.
+&#x200B;3. Wählen Sie **sample.csv** aus und klicken Sie auf **Weiter**.
 
    ![Auswählen von sample.csv und Klicken auf „Öffnen“](assets/content-simulation-choose-sample-csv-continue.png)
 
@@ -69,7 +69,7 @@ Klicken Sie auf das Stiftsymbol über der ersten Variante, um **Variantendetails
 ![Klicken Sie auf das Stiftsymbol, um Variantendetails anzuzeigen](assets/content-simulation-click-pencil-icon.png)
 
 Die Karte wechselt, um die Details anzuzeigen, auf denen die Personalisierung basiert
-![Alex-Profil-Rendering-Variante 1 für Kinder über 40 ](assets/content-simulation-variant-1-age-above-40.png)
+![Alex-Profil-Rendering-Variante 1 für Kinder über 40 &#x200B;](assets/content-simulation-variant-1-age-above-40.png)
 
 - **Jason** → sieht **Variante 2** (Alter unter 40)
 Klicken Sie auf das Stiftsymbol über der zweiten Variante, um **Variantendetails anzeigen**
@@ -78,7 +78,7 @@ Klicken Sie auf das Stiftsymbol über der zweiten Variante, um **Variantendetail
 
 Vertauschen Sie die Ansicht von nebeneinander in **Vertikal gestapelt**, um Jasons Details und Personalisierung nebeneinander zu betrachten
 
-![Jason-Profil-Rendering-Variante 2 für Kinder unter 40 ](assets/content-simulation-swap-view-to-vertically-stacked.png)
+![Jason-Profil-Rendering-Variante 2 für Kinder unter 40 &#x200B;](assets/content-simulation-swap-view-to-vertically-stacked.png)
 
 Beim Scrollen in den E-Mail-Inhalt können wir den vollständigen Namen von Jason sowie das Bild des bedingten Inhalts sehen, das wir ausgewählt haben. Wie cool ist das denn!
 

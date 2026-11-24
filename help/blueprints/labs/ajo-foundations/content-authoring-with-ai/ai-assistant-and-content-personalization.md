@@ -193,13 +193,13 @@ Scrollen Sie in der linken Spalte nach unten und klicken Sie auf **Weitere Einst
 
 ![Firefly-Bildeinstellungen einschließlich Verhältnis, Inhaltstyp und Beleuchtung vor der Generierung](assets/ai-assistant-and-content-personalization-firefly-image-settings.png)
 
-3. Wählen Sie die Varianten auf der rechten Seite aus, um sie anzuzeigen, und **Sie einige Ihrer** in Ihrem Assets-Ordner, um sie später zu verwenden. Sie können auch einige weitere Male auf Generieren klicken, um mehr Varianten zu erhalten.
+&#x200B;3. Wählen Sie die Varianten auf der rechten Seite aus, um sie anzuzeigen, und **Sie einige Ihrer** in Ihrem Assets-Ordner, um sie später zu verwenden. Sie können auch einige weitere Male auf Generieren klicken, um mehr Varianten zu erhalten.
 
 ![Durchsuchen Sie Varianten und speichern Sie einige](assets/ai-assistant-and-content-personalization-browse-image-variations.png)
 
 ![Im Assets-Ordner speichern](assets/ai-assistant-and-content-personalization-save-image-variations-into-assets.png)
 
-4. Dann einfach **Abbrechen** aus der Bildgenerierungsschnittstelle für den Moment.
+&#x200B;4. Dann einfach **Abbrechen** aus der Bildgenerierungsschnittstelle für den Moment.
 
 
 
@@ -209,11 +209,11 @@ Scrollen Sie in der linken Spalte nach unten und klicken Sie auf **Weitere Einst
 
 ![Klicken Sie im Bildblock auf Durchsuchen](assets/ai-assistant-and-content-personalization-click-browse-in-image-block.png)
 
-2. Wählen Sie eine Ihrer Varianten aus und klicken Sie auf **Auswählen**
+&#x200B;2. Wählen Sie eine Ihrer Varianten aus und klicken Sie auf **Auswählen**
 
 ![Wählen Sie eine Ihrer Varianten aus](assets/ai-assistant-and-content-personalization-select-one-of-your-variations.png)
 
-3. Wählen Sie die **Stile** in der rechten Spalte aus und wenden Sie einen gerundeten Rahmenradius von 10 auf das Bild an
+&#x200B;3. Wählen Sie die **Stile** in der rechten Spalte aus und wenden Sie einen gerundeten Rahmenradius von 10 auf das Bild an
 
 ![Endgültiges E-Mail-Blockdesign mit abgerundeten Bildecken](assets/ai-assistant-and-content-personalization-final-block-design.png)
 

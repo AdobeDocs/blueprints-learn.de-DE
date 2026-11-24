@@ -4,7 +4,7 @@ description: Erfahren Sie, wie Sie einen E-Mail-Entwurf in wiederverwendbare Fra
 doc-type: article
 solution: Experience Platform
 exl-id: 253a9332-dc08-420d-ac11-2bf342f0dc38
-source-git-commit: d935e9a5179579e35c6aa5fe9e495f5bba1a1b03
+source-git-commit: 71aca15b0ca0257d3ea0a84b52fed76ca4e372f0
 workflow-type: tm+mt
 source-wordcount: '916'
 ht-degree: 0%
@@ -132,33 +132,31 @@ Erstellen Sie zunächst ein Header-Fragment. Richten Sie jedoch vor dem Erstelle
 
 10. Klicken Sie auf **Durchsuchen“**, um das Logo-Bild auszuwählen, das Sie bereitgestellt und bereits in Assets hochgeladen haben.
 
-![Klicken Sie auf die Schaltfläche Durchsuchen , um das Logo-Bild auszuwählen](assets/building-content-fragments-click-browse-button.png)
+    ![Klicken Sie auf die Schaltfläche Durchsuchen , um das Logo-Bild auszuwählen](assets/building-content-fragments-click-browse-button.png)
 
-&#x200B;11. Navigieren Sie zu Ihrem Ordner, klicken Sie auf das Logo-Bild (*C5G-Logo.png*) und klicken Sie auf **Auswählen**.
+11. Navigieren Sie zu Ihrem Ordner, klicken Sie auf das Logo-Bild (*C5G-Logo.png*) und klicken Sie auf **Auswählen**.
 
-![Auswählen von C5G-Logo.png im Ordner &quot;Assets&quot;](assets/building-content-fragments-select-logo-from-assets.png)
+    ![Auswählen von C5G-Logo.png im Ordner &quot;Assets&quot;](assets/building-content-fragments-select-logo-from-assets.png)
 
-&#x200B;12. Das Logo ist korrekt platziert, aber es ist zu groß und muss in der Größe verändert werden. Um die Größe des Logos zu ändern, aktualisieren Sie seine Eigenschaften. Klicken Sie auf **Stile** in der rechten Spalte und legen Sie die Breite auf 40 % fest, indem Sie den Schieberegler ziehen, wie unten dargestellt.
+12. Das Logo ist korrekt platziert, aber es ist zu groß und muss in der Größe verändert werden. Um die Größe des Logos zu ändern, aktualisieren Sie seine Eigenschaften. Klicken Sie auf **Stile** in der rechten Spalte und legen Sie die Breite auf 40 % fest, indem Sie den Schieberegler ziehen, wie unten dargestellt.
 
->[!NOTE]
->
->Beachten Sie, dass, wenn die Umschalter-Schaltfläche aktiviert ist, die 40-Zahl für % und nicht für Pixel steht. Wenn Sie einen absoluten Wert für die perfekte Pixelanzahl wünschen, schalten Sie die Schaltfläche auf px um.
+    >[!NOTE]
+    >
+    >Beachten Sie, dass, wenn die Umschalter-Schaltfläche aktiviert ist, die 40-Zahl für % und nicht für Pixel steht. Wenn Sie einen absoluten Wert für die perfekte Pixelanzahl wünschen, schalten Sie die Schaltfläche auf px um.
 
+    ![Der Regler für die Breite der Registerkarte „Stil“ ist auf 40 Prozent eingestellt, um die Größe des Logos zu ändern](assets/building-content-fragments-resize-logo-width-slider.png)
 
+13. Klicken Sie auf **Speichern** und Ihr Fragment wird gespeichert. Bei der Bestätigung wird eine Benachrichtigung mit einem grünen Balken angezeigt.
 
-![Der Regler für die Breite der Registerkarte „Stil“ ist auf 40 Prozent eingestellt, um die Größe des Logos zu ändern](assets/building-content-fragments-resize-logo-width-slider.png)
+    ![Grüne Bestätigungsleiste nach dem Speichern des Fragments](assets/building-content-fragments-save-fragment-confirmation.png)
 
-&#x200B;13. Klicken Sie auf **Speichern** und Ihr Fragment wird gespeichert. Bei der Bestätigung wird eine Benachrichtigung mit einem grünen Balken angezeigt.
+14. Das Fragment wird im Entwurfsmodus gespeichert. Bevor Sie sie verwenden, müssen Sie sie veröffentlichen. Klicken Sie auf die Schaltfläche **Zurück**.
 
-![Grüne Bestätigungsleiste nach dem Speichern des Fragments](assets/building-content-fragments-save-fragment-confirmation.png)
+    ![Schaltfläche „Zurück“, um den Fragmententwurf vor der Veröffentlichung zu verlassen](assets/building-content-fragments-click-back-button-draft.png)
 
-&#x200B;14. Das Fragment wird im Entwurfsmodus gespeichert. Bevor Sie sie verwenden, müssen Sie sie veröffentlichen. Klicken Sie auf die Schaltfläche **Zurück**.
+15. Klicken Sie auf **Schaltfläche „Veröffentlichen**. Es wird die Meldung „Fragment wird veröffentlicht, dies kann einige Zeit dauern. Wir benachrichtigen Sie, sobald dies geschehen ist.“ Bei Bestätigung. Ihr Fragment ist bereit für die Vorlagenerstellung.
 
-![Schaltfläche „Zurück“, um den Fragmententwurf vor der Veröffentlichung zu verlassen](assets/building-content-fragments-click-back-button-draft.png)
-
-&#x200B;15. Klicken Sie auf **Schaltfläche „Veröffentlichen**. Es wird die Meldung „Fragment wird veröffentlicht, dies kann einige Zeit dauern. Wir benachrichtigen Sie, sobald dies geschehen ist.“ Bei Bestätigung. Ihr Fragment ist bereit für die Vorlagenerstellung.
-
-![Schaltfläche „Veröffentlichen“ und Bestätigungsmeldung zum Veröffentlichen des Fragments](assets/building-content-fragments-click-publish-fragment-button.png)
+    ![Schaltfläche „Veröffentlichen“ und Bestätigungsmeldung zum Veröffentlichen des Fragments](assets/building-content-fragments-click-publish-fragment-button.png)
 
 Sie sehen den Statuswechsel zu **„Live“**. An dieser Stelle ist der Aufbau eines Header-Fragments abgeschlossen, das im nächsten Schritt verwendet wird.
 

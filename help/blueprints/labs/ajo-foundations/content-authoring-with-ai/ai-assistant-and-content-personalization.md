@@ -7,7 +7,7 @@ exl-id: 1f30c920-7b2b-4343-b663-ebbed1ae4709
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: ea468b0eddaacdb7beaa1227c9c335371d089f34
+source-git-commit: 71aca15b0ca0257d3ea0a84b52fed76ca4e372f0
 workflow-type: tm+mt
 source-wordcount: '1311'
 ht-degree: 5%
@@ -191,31 +191,29 @@ Scrollen Sie in der linken Spalte nach unten und klicken Sie auf **Weitere Einst
 
 2. Drücken Sie **Generate**-Taste
 
-![Firefly-Bildeinstellungen einschließlich Verhältnis, Inhaltstyp und Beleuchtung vor der Generierung](assets/ai-assistant-and-content-personalization-firefly-image-settings.png)
+   ![Firefly-Bildeinstellungen einschließlich Verhältnis, Inhaltstyp und Beleuchtung vor der Generierung](assets/ai-assistant-and-content-personalization-firefly-image-settings.png)
 
-&#x200B;3. Wählen Sie die Varianten auf der rechten Seite aus, um sie anzuzeigen, und **Sie einige Ihrer** in Ihrem Assets-Ordner, um sie später zu verwenden. Sie können auch einige weitere Male auf Generieren klicken, um mehr Varianten zu erhalten.
+3. Wählen Sie die Varianten auf der rechten Seite aus, um sie anzuzeigen, und **Sie einige Ihrer** in Ihrem Assets-Ordner, um sie später zu verwenden. Sie können auch einige weitere Male auf Generieren klicken, um mehr Varianten zu erhalten.
 
-![Durchsuchen Sie Varianten und speichern Sie einige](assets/ai-assistant-and-content-personalization-browse-image-variations.png)
+   ![Durchsuchen Sie Varianten und speichern Sie einige](assets/ai-assistant-and-content-personalization-browse-image-variations.png)
 
-![Im Assets-Ordner speichern](assets/ai-assistant-and-content-personalization-save-image-variations-into-assets.png)
+   ![Im Assets-Ordner speichern](assets/ai-assistant-and-content-personalization-save-image-variations-into-assets.png)
 
-&#x200B;4. Dann einfach **Abbrechen** aus der Bildgenerierungsschnittstelle für den Moment.
-
-
+4. Dann einfach **Abbrechen** aus der Bildgenerierungsschnittstelle für den Moment.
 
 ## Blockentwurf fertigstellen
 
 1. Klicken Sie in der Benutzeroberfläche von Email Designer auf **Durchsuchen** des Bildblocks.
 
-![Klicken Sie im Bildblock auf Durchsuchen](assets/ai-assistant-and-content-personalization-click-browse-in-image-block.png)
+   ![Klicken Sie im Bildblock auf Durchsuchen](assets/ai-assistant-and-content-personalization-click-browse-in-image-block.png)
 
-&#x200B;2. Wählen Sie eine Ihrer Varianten aus und klicken Sie auf **Auswählen**
+2. Wählen Sie eine Ihrer Varianten aus und klicken Sie auf **Auswählen**
 
-![Wählen Sie eine Ihrer Varianten aus](assets/ai-assistant-and-content-personalization-select-one-of-your-variations.png)
+   ![Wählen Sie eine Ihrer Varianten aus](assets/ai-assistant-and-content-personalization-select-one-of-your-variations.png)
 
-&#x200B;3. Wählen Sie die **Stile** in der rechten Spalte aus und wenden Sie einen gerundeten Rahmenradius von 10 auf das Bild an
+3. Wählen Sie die **Stile** in der rechten Spalte aus und wenden Sie einen gerundeten Rahmenradius von 10 auf das Bild an
 
-![Endgültiges E-Mail-Blockdesign mit abgerundeten Bildecken](assets/ai-assistant-and-content-personalization-final-block-design.png)
+   ![Endgültiges E-Mail-Blockdesign mit abgerundeten Bildecken](assets/ai-assistant-and-content-personalization-final-block-design.png)
 
 Nach einigen Iterationen und Variationen haben Sie das endgültige Design. Ihr endgültiges Layout ähnelt dem obigen Beispiel.
 

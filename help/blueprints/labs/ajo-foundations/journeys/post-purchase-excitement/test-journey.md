@@ -7,9 +7,9 @@ exl-id: fc3dbfb9-b44b-4866-acc9-398a8b52f2b9
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: 929145a02a8a2f3505e9e12ff605c500eac1cc79
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '429'
 ht-degree: 0%
 ---
 
@@ -21,9 +21,13 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
 
 ## Testen der Journey
 
-1. Klicken Sie in der **Leiste und auf der Registerkarte** Durchsuchen **auf** Journey, wenn keine Liste angezeigt wird
+1. Wenn Sie sich noch nicht auf der Journey befinden, klicken Sie auf **Journey** in der linken Leiste und auf der **Durchsuchen** wenn keine Liste der Journey angezeigt wird
 2. Klicken Sie auf Ihre **Journey**, um sie zu öffnen
-3. Klicken Sie auf **Warnhinweise** und stellen Sie sicher, dass keine Fehler auftreten (Warnhinweise sind in Ordnung).
+3. Erster Klick auf **Validieren**-Schaltfläche oben rechts
+
+   ![Klicken Sie, um die Journey zu validieren](assets/test-journey-click-validate.png)
+
+4. Klicken Sie auf **Warnhinweise** und stellen Sie sicher, dass keine Fehler auftreten (Warnhinweise sind in Ordnung).
 
    ![Bedienfeld „Warnhinweise“ zeigt nach dem Öffnen der Journey keine Fehler an](assets/test-journey-alerts-no-errors.png)
 
@@ -33,9 +37,11 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
    >
    >Zeigt, dass der Ausschluss-Link in einer E-Mail-Variante fehlt
 
-4. Klicken Sie auf **Simulieren** und wählen Sie links den **Testmodus**
+5. Klicken Sie auf **Simulieren** und wählen Sie dann **Testmodus**
 
-   ![Testmodus unter Simulieren auf der linken Seite ausgewählt](assets/test-journey-select-test-mode.png)
+   ![Klicken Sie auf Simulieren &#x200B;](assets/test-journey-select-test-mode.png)
+
+   ![Testmodus im Popup-Fenster ausgewählt](assets/test-journey-select-test-mode-in-popup.png)
 
 
 
@@ -45,11 +51,11 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
 
 
 
-5. Klicken Sie auf **Ereignis als Trigger** und füllen Sie die folgenden Eigenschaften aus:
+6. Klicken Sie auf der linken Seite auf **Trigger für** Ereignis“ und füllen Sie die folgenden Eigenschaften aus:
    - **Ereignistyp**: `orders.shipped`
    - **Persönliche E-Mail**: `henry.creel@emailsim.io`
    - **Auftrags-ID**: `123`
-6. Klicken Sie **Senden** (beachten Sie, dass es einige Sekunden dauert, bis nach dem Klicken auf „Senden“ geantwortet wird)
+7. Klicken Sie **Senden** (beachten Sie, dass es einige Sekunden dauert, bis nach dem Klicken auf „Senden“ geantwortet wird)
 
    ![Trigger eines ausgefüllten Ereignisformulars und angeklickter Versand](assets/test-journey-trigger-event-send.png)
 
@@ -65,7 +71,7 @@ Verwenden Sie die Journey-Test-Tools, um zu überprüfen, ob der Ereignis-Trigge
 
 
 
-7. Klicken Sie **Ergebnisse** -> auf **Protokoll anzeigen** links
+8. Klicken Sie **Ergebnisse** -> auf **Protokoll anzeigen** links
 
 ![Option „Protokoll anzeigen“ unter „Ergebnisse“ nach Auslösen des Testereignisses](assets/test-journey-show-log-results.png)
 
@@ -106,12 +112,12 @@ Im Protokoll sollte ein ähnliches Element angezeigt werden:
 
 
 
-1. **Schließen** die Browser-**Registerkarte**
+1. **Schließen** die Browser-**Registerkarte** für das Protokoll
 1. **Testmodus schließen** oben rechts
 
    ![Test-Modus schließen oben rechts](assets/test-journey-close-test-mode.png)
 
-1. Klicken Sie oben **auf** Veröffentlichen“.
+1. Klicken Sie erneut **Validieren** und dann oben **auf** Journey veröffentlichen
 
    ![Schaltfläche „Veröffentlichen“ für die Journey oben rechts](assets/test-journey-publish-journey.png)
 

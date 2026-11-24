@@ -7,9 +7,9 @@ exl-id: 34f56d95-564b-4cf6-b105-22da276e8e41
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 999b0f4e8d401991e099c0598b8031ceb632d8fd
+source-git-commit: e973383e71d942cfeb86864cb92caddac6604d9a
 workflow-type: tm+mt
-source-wordcount: '1726'
+source-wordcount: '1740'
 ht-degree: 0%
 ---
 
@@ -19,9 +19,8 @@ ht-degree: 0%
 
 1. Falls erforderlich, erweitern Sie das Menüelement **Journey-** in der linken Leiste und klicken Sie auf **Journey**. Sie landen auf der Seite &quot;Journey&quot;.
 1. Klicken Sie auf die blaue Schaltfläche **Journey erstellen**.
-1. Wenn die Überlagerung &quot;Journey erstellen“ angezeigt wird, wählen Sie **Neu erstellen** und klicken Sie auf **Bestätigen**
 1. Benennen Sie in der rechten Leiste die Journey **iPhone 17 Abbrechen Durchsuchen** und klicken Sie auf die blaue Schaltfläche **Speichern**, damit Sie Aktionen zur Journey-Arbeitsfläche hinzufügen können.
-1. Ziehen Sie das **Zielgruppen-Qualifizierung**-Ereignis auf die Arbeitsfläche.
+1. Klicken Sie auf das Pluszeichen nach Journey Start und fügen Sie **Ereignis „Zielgruppen** Qualifizierung“ auf der Arbeitsfläche hinzu.
 1. Klicken Sie in der rechten Leiste auf das Symbol **Bleistift**, um die Zielgruppe für dieses Ereignis auszuwählen.
 1. Wählen Sie die Zielgruppe **dep: Interested in iPhone 17** aus.
 1. Stellen Sie sicher **dass die Dropdown** Liste „Namespace“ auf &quot;**.** An dieser Stelle sieht Ihr Journey wie folgt aus:
@@ -38,7 +37,7 @@ ht-degree: 0%
 
 ## Konfigurieren von CBE und Entscheidungsrichtlinie
 
-1. Erweitern Sie das Akkordeon **Aktionen** direkt links von der Arbeitsfläche, ziehen Sie das Element **Aktion** auf die Arbeitsfläche und verbinden Sie es mit dem ersten Knoten.
+1. Klicken Sie auf das Pluszeichen nach Ihrer Zielgruppen-Qualifizierung und fügen Sie **Element** Aktion“ auf der Arbeitsfläche hinzu.
 1. Wenn die Überlagerung „Aktionstyp auswählen“ angezeigt wird, wählen Sie die Aktion **Code-basiertes Erlebnis** und klicken Sie auf die blaue Schaltfläche **Hinzufügen**.
 1. Klicken Sie in den nun angezeigten Eigenschaften des „Aktion“-Code-basierten Erlebnisses auf die Schaltfläche **Aktion konfigurieren**.
 
@@ -112,7 +111,7 @@ ht-degree: 0%
    >
    >Denken Sie daran, dass Sie dem standardmäßigen Angebots-XDM-Schema Attribute hinzugefügt haben, insbesondere die Marke, das Modell und die Ebene. Sie haben diese Attribute dann beim Erstellen der Angebote ausgefüllt. Sie fügen diese Attribute jetzt als Variablen hinzu, die mit Werten aus dem ausgewählten Angebot gefüllt werden. Das Feld trackingToken ist ein systemgenerierter Wert, der zum Tracking von Klicks und Impressionen verwendet wird.
 
-1. Platzieren Sie den Cursor zwischen den **&quot;**&quot; des „make“-Knotens. Fügen Sie den Marker des Angebots ein, indem Sie im Menü Entscheidungsrichtlinie zum Knoten **\_dep > Gerät >** navigieren.  Klicken Sie auf das Symbol **+** im Element **Make** und Sie sehen, dass es im Editor angezeigt wird.
+1. Platzieren Sie den Cursor zwischen den **&quot;**&quot; des „make“-Knotens. Fügen Sie den Marker des Angebots ein, indem Sie im Menü Entscheidungsrichtlinie zum Knoten **\_dep > Gerät >** navigieren.  Klicken Sie auf das Symbol **+** im Element **Make** und Sie sehen, dass es im Editor angezeigt wird. (Beachten Sie, dass der Mandantenname, der mit einem Unterstrich beginnt, für Ihre Umgebung unterschiedlich sein kann, in diesem Fall ist er _dep.)
 
    ![Erstellen Sie ein Attribut aus der Entscheidungsrichtlinie, die in den JSON-Editor gefüllt wird](assets/create-the-journey-populate-make-attribute.png)
 
@@ -134,11 +133,11 @@ ht-degree: 0%
 
    ![Journey-Arbeitsfläche nach der Rückkehr aus dem Code-basierten Erlebnis-Editor](assets/create-the-journey-return-to-canvas.png)
 
-1. Klicken Sie auf die blaue **Speichern**-Schaltfläche, um den CBE-Aktionsknoten zu speichern. Ihr Journey sieht nun wie folgt aus:
+1. Klicken Sie auf die blaue **Speichern**-Schaltfläche, um den Code-basierten Erlebnis-Aktionsknoten zu speichern. Ihr Journey sieht nun wie folgt aus:
 
    ![Journey-Arbeitsfläche mit dem abgeschlossenen CBE-Aktionsknoten](assets/create-the-journey-completed-canvas.png)
 
-1. Klicken Sie nach Abschluss des Journey oben rechts auf die blaue Schaltfläche **Veröffentlichen** und **Veröffentlichen** wenn das Bestätigungsfeld angezeigt wird. Nach ein oder zwei Augenblicken sehen Sie, dass Ihre Journey jetzt live ist!
+1. Klicken Sie nach Abschluss des Journey zunächst auf **Validieren** und anschließend oben rechts auf die Schaltfläche **Veröffentlichen** und anschließend wieder auf **Veröffentlichen**, wenn das Bestätigungsfeld angezeigt wird. Nach ein oder zwei Augenblicken sehen Sie, dass Ihre Journey jetzt live ist!
 
 ![Veröffentlicht und live iPhone 17 Journey abbrechen](assets/create-the-journey-published-live.png)
 

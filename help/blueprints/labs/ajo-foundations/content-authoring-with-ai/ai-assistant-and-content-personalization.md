@@ -1,27 +1,27 @@
 ---
-title: KI-Assistent und Personalisierung von Inhalten
-description: Verwenden Sie den KI-Assistenten von Adobe Journey Optimizer, um markeninterne Betreffzeilen zu generieren, E-Mail-Kopien und -Töne zu verfeinern und in E-Mail-Designer von Firefly generierte Bilder zu erstellen.
+title: KI-gestützte Personalisierung von Inhalten
+description: Verwenden Sie die KI von Adobe Journey Optimizer, um markeninterne Betreffzeilen zu generieren, E-Mail-Kopien und -Töne zu verfeinern und in E-Mail-Designer von Firefly generierte Bilder zu erstellen.
 doc-type: article
 solution: Experience Platform
 exl-id: 1f30c920-7b2b-4343-b663-ebbed1ae4709
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: 43a7d8153e8ad7e24162b9bb6c0d5bbcea784330
 workflow-type: tm+mt
-source-wordcount: '1341'
+source-wordcount: '1322'
 ht-degree: 5%
 ---
 
-# KI-Assistent und Personalisierung von Inhalten
+# KI-gestützte Personalisierung von Inhalten
 
-**Zweck:** Erfahren Sie, wie Sie mit dem KI-Assistenten von Adobe Journey Optimizer Betreffzeilen generieren, E-Mail-Text verfeinern, den Ton anpassen und markeninterne Firefly-Bilder direkt im E-Mail-Designer erstellen.
+**Zweck:** Erfahren Sie, wie Sie mit der KI von Adobe Journey Optimizer Betreffzeilen generieren, E-Mail-Text verfeinern, den Ton anpassen und markeninterne Firefly-Bilder direkt im E-Mail-Designer erstellen können.
 
 ## Lernziele
 
 Am Ende dieses Moduls haben Sie folgende Möglichkeiten:
 
-1. Verwenden Sie den KI-Assistenten, um Betreffzeilen und Pre-Header zu generieren.
+1. Verwenden Sie KI, um Betreffzeilen und Pre-Header zu generieren.
 1. Hero-Text, Beschreibungen, Ton und Messaging verfeinern.
 1. Wenden Sie KI-gesteuerte Neuformulierung, Zusammenfassung und Tonanpassungen an.
 1. Erzeugen von Bildern mit Adobe Firefly mit Referenz- und Markeneinstellungen.
@@ -29,7 +29,7 @@ Am Ende dieses Moduls haben Sie folgende Möglichkeiten:
 
 ## Einführung
 
-Der KI-Assistent in AJO hilft Ihnen beim Erstellen intelligenterer, markeninterner Inhalte.
+Die KI-Unterstützung in AJO hilft Ihnen beim Erstellen intelligenterer, markeninterner Inhalte.
 Er kann:
 
 - Betreffzeilen generieren
@@ -38,21 +38,21 @@ Er kann:
 - Erstellen von Markenbildern mit Firefly
 - Sicherstellen, dass alles mit den Richtlinien für die 5G-Verbindung übereinstimmt
 
-Für diese Übung verbessern Sie die E-Mail, die Sie mit dem KI-Assistenten erstellt haben.
+In dieser Übung verbessern Sie die mit KI erstellte E-Mail.
 
 >[!NOTE]
 >
->Der KI-Assistent ist **nicht deterministisch** was bedeutet, dass er bei jeder Verwendung etwas anderen Inhalt generieren kann. Was Sie während des Trainings sehen, stimmt möglicherweise nicht genau mit den Screenshots oder Beispielen in diesem Handbuch überein. Das ist okay - konzentrieren Sie sich darauf, den Prozess und die Konzepte zu erlernen, anstatt identische Ergebnisse zu erwarten.
+>KI ist **nicht deterministisch** was bedeutet, dass sie bei jeder Verwendung etwas anderen Inhalt generieren kann. Was Sie während des Trainings sehen, stimmt möglicherweise nicht genau mit den Screenshots oder Beispielen in diesem Handbuch überein. Das ist okay - konzentrieren Sie sich darauf, den Prozess und die Konzepte zu erlernen, anstatt identische Ergebnisse zu erwarten.
 
-## Erstellen einer E-Mail-Betreffzeile mit dem KI-Assistenten
+## Erstellen einer E-Mail-Betreffzeile mit KI
 
 1. Kehren Sie zur Kampagne zurück, indem Sie auf die Schaltfläche Zurück klicken, oder bearbeiten Sie die E-Mail, die Sie im vorherigen Modul erstellt haben. Im vorherigen Schritt können Sie auf die Registerkarte **Einstellungen** auf der rechten Seite klicken.
 2. Klicken Sie auf E-Mail-Container > Klicken Sie auf die Schaltfläche E-Mail bearbeiten .
 3. Klicken Sie auf die Registerkarte Inhalt und dann auf E-Mail-Text .
 4. Wählen Sie das Feld **Betreffzeile** aus.
-5. Klicken Sie auf das **KI-Assistenten-Symbol**. (siehe unten)
+5. Klicken Sie auf **KI-Symbol**. (siehe unten)
 
-   ![Symbol „KI-Assistent“ in der Symbolleiste des Betreffzeilenfelds](assets/ai-assistant-and-content-personalization-ai-assistant-icon.png)
+   ![KI-Symbol in der Symbolleiste des Betreffzeilenfelds](assets/ai-assistant-and-content-personalization-ai-assistant-icon.png)
 
 6. Sie werden feststellen, dass die Markenrichtlinie standardmäßig ausgewählt ist.
 7. Eingabeaufforderung eingeben:
@@ -63,7 +63,7 @@ Für diese Übung verbessern Sie die E-Mail, die Sie mit dem KI-Assistenten erst
 9. Überprüfen Sie die vier generierten Varianten.
 10. Wählen Sie die Variante mit der besten Alignment-Punktzahl aus und klicken Sie auf **Auswählen**.
 
-![Auswahl der am besten abgestimmten Betreffzeilenvariante im KI-Assistenten](assets/ai-assistant-and-content-personalization-select-subject-line-variant.png)
+![Auswahl der am besten ausgerichteten Betreffzeilenvariante aus der KI](assets/ai-assistant-and-content-personalization-select-subject-line-variant.png)
 
 >[!NOTE]
 >
@@ -79,13 +79,13 @@ Für diese Übung verbessern Sie die E-Mail, die Sie mit dem KI-Assistenten erst
    ![Schaltfläche „E-Mail-Textkörper bearbeiten“ im Campaign-Editor](assets/ai-assistant-and-content-personalization-edit-email-body-button.png)
 
 2. Klicken Sie auf die **Produkteinprägsame Zeile**.
-3. Öffnen Sie den KI-Assistenten durch Klicken auf **Erstellen und wählen Sie einen Text aus**
+3. Starten Sie die KI-Unterstützung, indem Sie auf **Erstellen und einen Text auswählen** klicken
 
-   ![Textoption zum Öffnen des KI-Assistenten generieren und auswählen](assets/ai-assistant-and-content-personalization-generate-and-select-text.png)
+   ![Textoption zum Öffnen von KI generieren und auswählen](assets/ai-assistant-and-content-personalization-generate-and-select-text.png)
 
 4. Wählen Sie **Dropdown-Liste „Richtlinien für die 5G** Markenbezeichnung Verbindung“.
 
-   ![Option „Verbindungs-5G-Markenrichtlinien“ im Dropdown-Menü des KI-Assistenten ausgewählt](assets/ai-assistant-and-content-personalization-brand-guidelines-dropdown.png)
+   ![Option „Verbindungs-5G-Markenrichtlinien“ im Dropdown-Menü „KI“ ausgewählt](assets/ai-assistant-and-content-personalization-brand-guidelines-dropdown.png)
 
 5. Eingabeaufforderung:
 
@@ -117,7 +117,7 @@ Dieses Mal testen Sie, wie KI dabei helfen kann, Probleme zu finden.
 
 2. Klicken Sie auf die Schaltfläche „Bewerten“, wie unten dargestellt.
 
-   ![Schaltfläche „Auswerten“ im Textfeld des KI-Assistenten](assets/ai-assistant-and-content-personalization-click-evaluate-button.png)
+   ![Schaltfläche „Auswerten“ im KI-Textbedienfeld](assets/ai-assistant-and-content-personalization-click-evaluate-button.png)
 
 3. Ihr Originalinhalt wird automatisch mit Ihrer Marke ausgewählt, wie in den Schritten 1 und 2 unten dargestellt. Klicken Sie auf **Auswerten**, um fortzufahren.
 
@@ -125,7 +125,7 @@ Dieses Mal testen Sie, wie KI dabei helfen kann, Probleme zu finden.
 
 4. Wie erwartet, bemerken Sie viele Fehler, die gegen die Markenrichtlinien verstoßen. Obwohl diese mit KI korrigiert werden können, überarbeiten Sie in diesem Fall die vorhandenen Materialien nicht. Stattdessen lassen Sie sie unverändert und erstellen neue Inhalte von Grund auf, die vollständig den Markenstandards entsprechen.
 
-   ![Ergebnisse der KI-Assistant-Auswertung, die Verstöße gegen Markenrichtlinien anzeigen](assets/ai-assistant-and-content-personalization-brand-guideline-errors.png)
+   ![Ergebnisse der KI-Bewertung zeigen Verstöße gegen Markenrichtlinien](assets/ai-assistant-and-content-personalization-brand-guideline-errors.png)
 
 5. Verwenden Sie den neuen Absatz, der für Sie mithilfe von KI generiert wurde, mit der folgenden Eingabeaufforderung. Sie können denselben Ansatz für den Beschreibungstext verwenden, indem Sie die unten stehende Eingabeaufforderung verwenden.
 
@@ -146,7 +146,7 @@ Ihre E-Mail sieht wie im folgenden Beispiel aus.
 
 ## Hinzufügen eines von Firefly generierten Bildes
 
-Bisher haben wir den KI-Assistenten in Betreffzeile und Text getestet. Was ist mit Bildern?
+Bisher haben wir die KI in Betreffzeile und Text getestet. Was ist mit Bildern?
 
 Bevor Sie sich mit der Generierung von KI-Bildern befassen, sollten Sie sich ansehen, welche Erlebnisse Sie erstellen können.
 
@@ -228,7 +228,7 @@ An dieser Stelle sollten Sie sich darauf verlassen, dass Sie die Inhaltserstellu
 
 ## Zusammenfassung
 
-Sie haben den KI-Assistenten erfolgreich verwendet, um:
+Sie haben die KI erfolgreich verwendet, um:
 
 - Betreffzeilen generieren
 - Hero-Text verfeinern

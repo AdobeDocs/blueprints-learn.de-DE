@@ -7,9 +7,9 @@ exl-id: fb556a27-5c73-4457-ae98-dba43d445c7f
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 689f227965176096ccd1785699de65046af4f3d3
+source-git-commit: 8d5a87f094e2fba7abd7f5a9acf8e9e775d9b534
 workflow-type: tm+mt
-source-wordcount: '371'
+source-wordcount: '748'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,25 @@ In den nächsten Schritten werden Sie alle Zeilen herausfiltern, die aufgrund ih
 
 
 
+## Dimensionsänderung hinzufügen
+
+1. Klicken Sie auf der Workflow-Arbeitsfläche nach der hinzugefügten Aufspaltungsbedingung auf das Symbol **+** und wählen Sie die Aktivität **Dimensionsänderung** aus
+
+   ![Fügen Sie die Aktivität Dimensionsänderung nach der Bedingung der Aufspaltung hinzu](assets/filter-the-lines-add-change-dimension-activity.png)
+
+2. Aktualisieren Sie die Eigenschaften der Dimensionsänderung wie unten beschrieben und klicken Sie auf **Bestätigen**:
+Bezeichnung: `Convert Line to Account`
+Neue Zielgruppendimension: `dep-rel: Customer Account`
+
+   ![Zieldimension bearbeiten](assets/filter-the-lines-add-edit-target-dimension.png)
+
+   ![Zieldimension bearbeiten](assets/filter-the-lines-add-select-target-dimension.png)
+
+
+
 ## Hinzufügen der SMS-Aktivität
 
-1. Klicken Sie auf der Workflow-Arbeitsfläche auf das Symbol **+** nach der hinzugefügten Bedingung für die Aufspaltung und wählen Sie die **Aktivität für mobile Nachrichten**
+1. Klicken Sie auf das Symbol **+**, nachdem Sie die Dimension „Ändern“ hinzugefügt haben, und wählen Sie die **Aktivität für mobile Nachrichten**
 
    ![Fügen Sie die Aktivität Nachricht für Mobilgeräte nach der Aufspaltungsbedingung hinzu](assets/filter-the-lines-add-sms-activity.png)
 
@@ -67,19 +83,63 @@ In den nächsten Schritten werden Sie alle Zeilen herausfiltern, die aufgrund ih
 
 
 
-2. Klicken Sie in der rechten Leiste auf die Schaltfläche Mobile-Nachricht bearbeiten , um mit der Konfiguration der SMS-Nachricht zu beginnen
+2. Klicken Sie in der rechten Leiste auf die Schaltfläche **Mobile Nachricht bearbeiten**, um mit der Konfiguration der SMS-Nachricht zu beginnen
 
-   ![Schaltfläche Mobile-Nachricht bearbeiten in der rechten Leiste](assets/filter-the-lines-edit-sms-button.png)
+   ![Schaltfläche Mobile-Nachricht bearbeiten in der rechten Leiste](assets/filter-the-lines-edit-sms-button-only.png)
 
 
 
 3. Klicken Sie in der oberen Navigationsleiste auf das Menüelement Aktionen und wählen Sie dann aus der Dropdown-Liste Mobile-Nachrichtenkonfiguration den zuvor erstellten Kanal aus.
 
-![SMS-Konfiguration zeigt den ausgewählten Kanal erfolgreich an](assets/filter-the-lines-sms-configuration-selected.png)
+![Dropdown-Liste „SMS-Konfiguration“ mit Fehlermeldung „Keine Ergebnisse“](assets/filter-the-lines-sms-configuration-no-results.png)
 
+>[!CAUTION]
+>
+>Oh nein 🫨!  Warum gibt es keine Ergebnisse?  Haben Sie Ihren SMS-Kanal nicht bereits eingerichtet?  Ist das Produkt kaputt?
+>
+>AUSFLIPPEN!!!!!!!!!
+
+
+
+## Ausbruchsmoment
+
+Die Kanalkonfiguration für SMS wurde bereits von Ihnen vorab eingerichtet und sieht derzeit so aus…
+
+![Die Konfiguration der Ausführungsdetails wird im Labor „SMS-Kanal konfigurieren“ eingerichtet](assets/configure-sms-channel-final-execution-details.png)
+
+**So liest du das:**
+
+- Versand einer Nachricht pro Zieldimension (d. h. Kundenkonto) auf der Anzahl der zugehörigen Datensätze, die in der sekundären Dimension (d. h. Kundenzeile) gefunden wurden
+- Jeden SMS-Versand unter Verwendung der in der sekundären Dimension (d. h. „Kundenzeile„) enthaltenen Mobiltelefonnummer ausführen
+
+Diese einzigartige Möglichkeit, viele Nachrichten an ein Profil zu senden, ist eine der Hauptfunktionen von Orchestrierten Kampagnen, die es von Journey unterscheidet. Ihre Umstellung, die zur Aktivität „Mobile Nachricht“ führt, ist jedoch auf das Kundenkonto festgelegt. Auf diese Weise können Sie sie zum Versandzeitpunkt wieder an das Echtzeit-Kundenprofil anbinden, sodass Versand- und Tracking-Informationen aus Nachrichten einem Profil zugeordnet werden.
+
+
+Wie bringt man das hier zum Laufen? Ändern Sie die Zielgruppe für die Nachrichtenausführung, sodass sie Ihrer Kanalkonfiguration 😀
+
+
+
+## Ziel ändern und SMS-Nachrichtenkonfiguration abschließen
+
+1. Klicken Sie auf die Schaltfläche Zurück im Bildschirm zur SMS-Bearbeitung
+
+   ![Zurück-Schaltfläche zum Verlassen des SMS-Bearbeitungsbildschirms](assets/filter-the-lines-exit-sms-editor.png)
+
+
+
+2. Wenn die Mobile-Nachrichtenaktivität ausgewählt ist, ändern Sie in der rechten Leiste zunächst die Option Zielauswahl von der Standardoption Eine Nachricht pro Profil zur Option **Eine Nachricht pro sekundärer Dimension** und klicken Sie dann zurück auf **Mobile-Nachricht bearbeiten**
+
+   ![Ändern Sie die Zielgruppe und bearbeiten Sie dann die Schaltfläche Mobile-Nachricht in der rechten Leiste](assets/filter-the-lines-edit-sms-button.png)
+
+
+
+3. Klicken Sie in der oberen Navigationsleiste auf den **Aktionen** und wählen Sie dann aus der Dropdown-Liste Mobile-Nachrichtenkonfiguration den zuvor erstellten Kanal aus.
+
+   ![SMS-Konfiguration zeigt den ausgewählten Kanal erfolgreich an](assets/filter-the-lines-sms-configuration-selected.png)
 
 
 
 ## Zusammenfassung
 
-Sie haben alle Zeilen herausgefiltert, die aufgrund des Opt-outs nicht mit einer SMS-Nachricht angesprochen werden durften, und eine SMS-Aktivität für diejenigen hinzugefügt, die angesprochen werden durften.
+Sie haben alle Zeilen herausgefiltert, die aufgrund des Opt-outs nicht zur Zielgruppenbestimmung mit einer SMS-Nachricht zugelassen werden konnten, die Dimension von Zeile zu Konto geändert und schließlich die SMS-Aktivität für diejenigen erfolgreich konfiguriert, die zur Zielgruppenbestimmung zugelassen wurden.
+Hoffentlich haben Sie auch eine sehr wichtige Sache gelernt - **Ihr Ziel muss mit der Kanalkonfiguration übereinstimmen, die Sie verwenden möchten**

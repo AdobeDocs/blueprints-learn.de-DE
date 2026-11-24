@@ -7,9 +7,9 @@ exl-id: 84be70f5-6c3b-40e2-ad38-ac737363f845
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: 89f451f2f0a0f078cd46a76bd7775cad1c11b46b
 workflow-type: tm+mt
-source-wordcount: '1414'
+source-wordcount: '1409'
 ht-degree: 0%
 ---
 
@@ -26,7 +26,7 @@ Am Ende dieses Moduls haben Sie folgende Möglichkeiten:
 - Laden Sie Informationen zu Markenrichtlinien aus einer PDF hoch und extrahieren Sie sie.
 - Überprüfen und verfeinern Sie die Markendetails auf den Registerkarten „Markenbezeichnung“, „Schreibstil“ und „Visueller Inhalt“.
 - Fügen Sie eine Ausschlussregel hinzu, um das Kopieren von Push-E-Mail-Schaltflächen zu vermeiden.
-- Veröffentlichen Sie die Marke so, dass sie Vorlagen, Fragmenten, dem KI-Assistenten und der Markenausrichtung zur Verfügung steht.
+- Veröffentlichen Sie die Marke so, dass sie für Vorlagen, Fragmente, KI und Markenausrichtung verfügbar ist.
 
 Datei herunterladen - [toolkit.zip](assets/toolkit.zip)
 
@@ -131,7 +131,7 @@ Die Registerkarte **Schreibstil** definiert, wie die Marke kommuniziert. Dazu ge
 
 ![Registerkarte „Schreibstil“ mit Definition von Markenton, Formulierungen und rechtlichen Regeln](assets/brand-management-writing-style-tab.png)
 
-Sie können Regeln in natürlicher Sprache hinzufügen und verfeinern und sie sogar nur auf bestimmte Kanäle wie E-Mail oder SMS anwenden. Dadurch erhalten Sie eine flexible, aber präzise Kontrolle darüber, wie der KI-Assistent und Inhaltsautoren schreiben sollen.
+Sie können Regeln in natürlicher Sprache hinzufügen und verfeinern und sie sogar nur auf bestimmte Kanäle wie E-Mail oder SMS anwenden. Dadurch erhalten Sie eine flexible, aber präzise Kontrolle darüber, wie KI- und Inhaltsautorinnen und -autoren schreiben sollten.
 
 ### Visueller Inhalt
 
@@ -223,9 +223,9 @@ Verbessern Sie als Nächstes die Marke, indem Sie eine Regel hinzufügen, die si
 
 7. Klicken Sie auf **Speichern**.
 
-Diese Regel gilt überall dort, wo KI-Assistent oder Autoren an einer E-Mail-Schaltflächenkopie arbeiten, wobei die CTAs mit dem Verbindungs-5G-Ton ausgerichtet bleiben.
+Diese Regel gilt überall dort, wo KI oder Autoren an einer E-Mail-Schaltflächenkopie arbeiten, sodass die CTAs auf den Verbindungs-5G-Ton abgestimmt bleiben.
 
-![Ausschlussregel für E-Mail-Schaltflächen angewendet für KI-Assistent und Autoren](assets/brand-management-email-button-exclusion-rule-applied.png)
+![Ausschlussregel für E-Mail-Schaltfläche für KI und Autoren angewendet](assets/brand-management-email-button-exclusion-rule-applied.png)
 
 >[!NOTE]
 >
@@ -264,6 +264,6 @@ In diesem Modul haben Sie folgende Möglichkeiten:
 - hat die Datei mit den Markenrichtlinien hochgeladen und AJO die Extraktion der wichtigsten Informationen ermöglicht.
 - hat die Registerkarten „Über die Marke“, „Schreibstil“ und „Visueller Inhalt“ überprüft und verfeinert.
 - Es wurde eine spezifische Ausschlussregel hinzugefügt, sodass E-Mail-Schaltflächen nie gepusht werden.
-- hat die Marke veröffentlicht, damit sie den KI-Assistenten, die Markenausrichtung, Vorlagen und Fragmente unterstützen kann.
+- Die Marke wurde veröffentlicht, damit sie für KI, Markenausrichtung, Vorlagen und Fragmente verwendet werden kann.
 
 Sie haben jetzt ein vollständig konfiguriertes und veröffentlichtes Markenprofil **Connection 5G**, das im Rest des Labors verwendet wird, um alle Inhalte markenintern zu halten.

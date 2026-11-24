@@ -7,9 +7,9 @@ exl-id: bf823714-7298-48fc-a18b-9bf2462ae52e
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: 6f54406bc0cda8e0fa5f028201a1ed1c2953e3cf
 workflow-type: tm+mt
-source-wordcount: '669'
+source-wordcount: '668'
 ht-degree: 0%
 ---
 
@@ -140,4 +140,4 @@ In diesem Modul haben Sie erfolgreich:
 - Aktualisierte Hero- und Produktbilder
 - Erweiterte Formatierung
 
-Sie können jetzt mit dem nächsten Modul fortfahren - **KI-Assistent und Personalisierung von Inhalten** in dem Sie KI verwenden, um Text zu verfeinern und Bilder automatisch zu generieren.
+Sie können jetzt mit dem nächsten Modul fortfahren - **KI-unterstützte Inhaltspersonalisierung** in dem Sie KI verwenden, um Text zu verfeinern und Bilder automatisch zu generieren.

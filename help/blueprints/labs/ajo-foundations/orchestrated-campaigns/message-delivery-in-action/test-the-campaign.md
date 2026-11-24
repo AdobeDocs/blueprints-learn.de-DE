@@ -7,9 +7,9 @@ exl-id: e77ae8ab-f18f-4683-8fdd-ba4f4629d96c
 product_v2:
   - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
     internal-label: Experience Platform
-source-git-commit: 1d6ba1444c119437eb8a86d5c4a1050d56d16023
+source-git-commit: 7c7ee72676fd17a248694548fb59ea87c52a293c
 workflow-type: tm+mt
-source-wordcount: '660'
+source-wordcount: '661'
 ht-degree: 0%
 ---
 
@@ -17,11 +17,11 @@ ht-degree: 0%
 
 ## Ziel
 
-In den nächsten Schritten führen Sie die Kampagne im Testmodus aus, um die Kampagnenfunktionen vor der Veröffentlichung der Kampagne wie erwartet zu bestätigen. In diesem Fall sendet der Testmodus keine E-Mails, aber er hilft, den gesamten Fluss zu überprüfen und Probleme frühzeitig zu identifizieren.
+Im nächsten Schritt führen Sie die Kampagne im Testmodus aus, um vor der Veröffentlichung der Kampagne zu bestätigen, dass die Kampagne wie erwartet funktioniert. In diesem Fall sendet der Testmodus keine E-Mails, aber er hilft, den gesamten Fluss zu überprüfen und Probleme frühzeitig zu identifizieren.
 
 ## Starten des Workflows
 
-1. Nachdem die beiden E-Mail-Flüsse konfiguriert wurden, sieht die Kampagne wie folgt aus. Klicken Sie auf **Start**, um die Kampagne im **Testmodus** auszuführen
+1. Nachdem die beiden E-Mail-Flüsse konfiguriert wurden, sieht die Kampagne wie folgt aus. Klicken Sie auf **Start**, um die Kampagne im Testmodus auszuführen
 
    ![Klicken Sie auf Start , um die Kampagne im Testmodus auszuführen](assets/test-the-campaign-click-start-test-mode.png)
 

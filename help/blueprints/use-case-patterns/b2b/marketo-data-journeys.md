@@ -193,7 +193,7 @@ order by
 
 #### E-Mail als Identität entfernen
 
-Wenn Sie nach der Analyse feststellen, dass E-Mail kein gültiges Feld ist, das als Identitätsfeld verwendet werden soll, kann das Personenschema geändert werden, um E-Mail als Identitätsfeld zu entfernen [1}](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/ui/fields/identity)
+Wenn Sie nach der Analyse feststellen, dass E-Mail kein gültiges Feld ist, das als Identitätsfeld verwendet werden soll, kann das Personenschema geändert werden, um E-Mail als Identitätsfeld zu entfernen [1&rbrace;](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/ui/fields/identity)
 
 #### Updates von Adobe Experience Platform blockieren
 

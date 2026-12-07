@@ -106,7 +106,7 @@ Die folgenden KPIs helfen, den Erfolg dieses Anwendungsfallmusters zu messen.
 Die folgenden Anwendungen werden verwendet, um dieses Anwendungsfallmuster zu implementieren.
 
 - **[!DNL Real-Time CDP]B2B edition** - Kernplattform für die Vereinheitlichung von Kontoprofilen, B2B-Identitätsauflösung, Evaluierung der Kontozielgruppe, B2B-spezifische Zielkonfiguration und Aktivierung der Kontozielgruppe
-- **[!DNL Adobe Experience Platform](AEP)** - Grundlegende Infrastruktur für B2B-XDM-Datenmodellierung, Datenaufnahme aus CRM- und Marketing-Automatisierungsquellen, Identity Service und Governance
+- **[!DNL Adobe Experience Platform] (AEP)** - Grundlegende Infrastruktur für B2B-XDM-Datenmodellierung, Datenaufnahme aus CRM- und Marketing-Automatisierungsquellen, Identity Service und Governance
 - **[!DNL Marketo Engage]** - Primäres Ziel der B2B-Marketing-Automatisierung für Lead-Nurture-Programme, Scoring und Kampagnenausführung, die von aktivierten Account-Zielgruppen gespeist werden
 
 ## Verwandte Dokumentation

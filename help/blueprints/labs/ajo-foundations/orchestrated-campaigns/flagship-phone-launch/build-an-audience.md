@@ -102,7 +102,7 @@ Jetzt ist es an der Zeit, die Logik der Zielgruppe mithilfe der im Schema gefund
 
 
 
-3. Beachten Sie die verschiedenen Werte. Du möchtest nur `Apple` und zum Glück hat es keine 100 verschiedenen Schreibweisen. Klicken Sie auf das Apple-Feld **1}, um es auszuwählen, und klicken Sie dann oben rechts auf das Select-Attribut und die Wertschaltfläche**.****
+3. Beachten Sie die verschiedenen Werte. Du möchtest nur `Apple` und zum Glück hat es keine 100 verschiedenen Schreibweisen. Klicken Sie auf das Apple-Feld **1&rbrace;, um es auszuwählen, und klicken Sie dann oben rechts auf das Select-Attribut und die Wertschaltfläche**.**&#x200B;**
 
    ![Apple-Wert mit Select-Attribut und Werteschaltfläche ausgewählt](assets/build-an-audience-select-apple-attribute-value.png)
 

@@ -20,36 +20,36 @@ In den nächsten Schritten erstellen Sie die Audience, die Sie für die Kampagne
 
 ## Hinzufügen der Aktivität „Zielgruppe aufbauen“
 
-1. Klicken Sie auf der Arbeitsfläche auf das Symbol **+** wählen Sie dann die Aktivität **Zielgruppe erstellen** aus, um sie zum Workflow hinzuzufügen
+1. Klicken Sie auf der Arbeitsfläche auf das Symbol **+** und wählen Sie dann die Aktivität **Zielgruppe aufbauen** aus, um sie zum Workflow hinzuzufügen
 
-   ![Fügen Sie die Aktivität Zielgruppe aufbauen zur Workflow-Arbeitsfläche hinzu](assets/build-an-audience-add-activity.png)
-
-
-
-2. In der rechten Leiste sehen Sie die Eigenschaften Zielgruppe erstellen . Aktualisieren Sie die Bezeichnung so, dass Folgendes angegeben wird: `Active Lines with Apple`
-
-![Zielgruppen-Kennzeichnung mit Apple auf „Aktive Zeilen erstellen“](assets/build-an-audience-set-label.png)
+   ![Hinzufügen der Aktivität „Zielgruppe aufbauen“ zur Workflow-Arbeitsfläche](assets/build-an-audience-add-activity.png)
 
 
-## Zielgruppendimension auswählen
+
+2. In der rechten Leiste sehen Sie die Eigenschaften Zielgruppe erstellen . Aktualisieren Sie die Bezeichnung so, dass sie Folgendes angibt: `Active Lines with Apple`
+
+![Zielgruppen-Kennzeichnung mit Apple auf „Aktive Zeilen“ setzen](assets/build-an-audience-set-label.png)
+
+
+## Select-Zielgruppendimension
 
 Der nächste Schritt besteht darin, die **Zielgruppendimension** auszuwählen (d. h. welche Tabelle Sie abfragen möchten). Führen Sie die folgenden Schritte aus:
 
-1. Klicken Sie im Feld **Zielgruppendimension** auf das Suchsymbol
+1. Klicken Sie auf das **Suchsymbol** im Feld Zielgruppendimension .
 
    ![Suchsymbol im Feld „Zielgruppendimension“](assets/build-an-audience-search-targeting-dimension.png)
 
-2. Suchen Sie im Popup nach der Tabelle mit dem Namen **dep-rel: Customer Line** und wählen Sie sie aus. Klicken Sie dann auf die Schaltfläche **Bestätigen**.
+2. Suchen Sie im Popup nach der Tabelle **dep-rel: customer line** und wählen Sie sie aus. Klicken Sie dann auf die Schaltfläche **Bestätigen**.
 
-![Wählen Sie die Tabelle dep-rel: customer line aus und klicken Sie auf Bestätigen](assets/build-an-audience-select-customer-line-table.png)
-
->[!NOTE]
->
->Merken Sie sich immer **Zielgruppendimension** jede Zielgruppe, die Sie erstellen. In den nächsten Schritten erfahren Sie mehr über die Bedeutung.
+![Select die Tabelle dep-rel: customer line und klicken Sie auf Confirm](assets/build-an-audience-select-customer-line-table.png)
 
 >[!NOTE]
 >
->Wenn Sie ein in Adobe erstelltes Schema auswählen, beachten Sie, dass das Schema mit -> *(caas) beginnt*. Dies ist lediglich ein Namespace, der auf die Tabellen im relationalen Speicher angewendet wird und für Campaign as a Service steht:)
+>Denken Sie immer an die **Zielgruppendimension** jeder Zielgruppe, die Sie erstellen. In den nächsten Schritten erfahren Sie mehr über die Bedeutung.
+
+>[!NOTE]
+>
+>Wenn Sie ein in Adobe erstelltes Schema auswählen, beachten Sie, dass das Schema mit -> *(caas)* beginnt. Dies ist lediglich ein Namespace, der auf die Tabellen im relationalen Speicher angewendet wird und für Campaign as a Service steht:)
 
 
 
@@ -61,7 +61,7 @@ Nachdem Sie nun Ihre Zielgruppendimension ausgewählt haben (welches relationale
 
    ![Schaltfläche „Zielgruppe erstellen“ in der rechten Leiste](assets/build-an-audience-click-create-audience.png)
 
-2. Klicken Sie anschließend auf die Schaltfläche **Bedingung hinzufügen**.
+2. Nächster Klick auf die Schaltfläche **Bedingung hinzufügen**
 
 ![Schaltfläche „Bedingung hinzufügen“ für die Zielgruppendefinition](assets/build-an-audience-click-add-condition.png)
 
@@ -77,11 +77,11 @@ Jetzt ist es an der Zeit, die Logik der Zielgruppe mithilfe der im Schema gefund
    - **Attribut**: `Active Line`
    - **Wert**: `true`
 
-   ![Bedingung 1 auf Aktive Zeile gleich „true“ gesetzt](assets/build-an-audience-condition-active-line-true.png)
+   ![Bedingung 1 auf „Aktive Zeile gleich wahr“ gesetzt](assets/build-an-audience-condition-active-line-true.png)
 
-2. Klicken Sie auf **Aktualisieren**-Symbol, um die qualifizierten Zahlen für die Bedingung anzuzeigen.
+2. Klicken Sie auf das Symbol **Aktualisieren**, um die für die Bedingung geltenden Zahlen anzuzeigen.
 
-![Aktualisierungssymbol mit einer qualifizierten Anzahl von 241 für Bedingung 1](assets/build-an-audience-condition-1-refresh-count.png)
+![Aktualisierungssymbol mit einer qualifizierten Anzahl von 241 für die Bedingung 1](assets/build-an-audience-condition-1-refresh-count.png)
 
 >[!TIP]
 >
@@ -91,20 +91,20 @@ Jetzt ist es an der Zeit, die Logik der Zielgruppe mithilfe der im Schema gefund
 
 ### Erstellen von #2
 
-1. Klicken Sie auf die **Bedingung hinzufügen** und wählen Sie das Schema **dep-rel:** **Product \[Lookup]** aus, indem Sie auf das Symbol **>** klicken
+1. Klicken Sie auf die Schaltfläche **Bedingung hinzufügen** und wählen Sie das Schema **dep-rel:** **Product \[Lookup]** aus, indem Sie auf das Symbol **>** klicken
 
-   ![Wählen Sie das Schema dep-rel: product [lookup] aus, indem Sie auf das Symbol > klicken](assets/build-an-audience-select-product-lookup-schema.png)
-
-
-2. Suchen Sie nach dem Feld **Make**, klicken Sie auf die drei Punkte und wählen Sie **Werteverteilung**
-
-   ![Option „Werteverteilung“ für das Feld „Make“](assets/build-an-audience-make-distribution-of-values.png)
+   ![Select the dep-rel: Product [Lookup] schema by click the > icon](assets/build-an-audience-select-product-lookup-schema.png)
 
 
+2. Suchen Sie nach dem Feld mit dem Namen **Make**, klicken Sie auf die drei Punkte und wählen Sie **Werteverteilung** aus
 
-3. Beachten Sie die verschiedenen Werte. Man will nur `Apple` und glücklicherweise hat es nicht 100 verschiedene Schreibweisen. Klicken Sie auf das Feld **Apple**, um es auszuwählen, und klicken Sie dann oben rechts auf **Attribut und Wert** auswählen“.
+   ![Option zur Werteverteilung für das Feld „Make“](assets/build-an-audience-make-distribution-of-values.png)
 
-   ![Apple-Wert mit der Schaltfläche „Attribut und Wert auswählen“ ausgewählt](assets/build-an-audience-select-apple-attribute-value.png)
+
+
+3. Beachten Sie die verschiedenen Werte. Du möchtest nur `Apple` und zum Glück hat es keine 100 verschiedenen Schreibweisen. Klicken Sie auf das Apple-Feld **1}, um es auszuwählen, und klicken Sie dann oben rechts auf das Select-Attribut und die Wertschaltfläche**.****
+
+   ![Apple-Wert mit Select-Attribut und Werteschaltfläche ausgewählt](assets/build-an-audience-select-apple-attribute-value.png)
 
    >[!NOTE]
    >
@@ -113,13 +113,13 @@ Jetzt ist es an der Zeit, die Logik der Zielgruppe mithilfe der im Schema gefund
 
 
 4. Das Feld `Make` wird automatisch zusammen mit den unten aufgeführten Bedingungen hinzugefügt.
-   - **Operator:** `Equal to`
+   - **Benutzer:** `Equal to`
    - **Wert:** `Apple`
-   - **Von Schreibweise abhängig:** `Enabled`
+   - **Groß-/Kleinschreibung beachten:** `Enabled`
 
-5. Klicken Sie auf **calculate-Symbol** und Sie sehen 85 als Ergebnis.
+5. Klicken Sie auf das Symbol **Berechnen**, und Sie sehen 85 als Ergebnis.
 
-![Bedingung 2 Berechnete Zählung von 85](assets/build-an-audience-condition-2-final-count.png)
+![Bedingung 2 berechnete Anzahl von 85](assets/build-an-audience-condition-2-final-count.png)
 
 >[!NOTE]
 >
@@ -129,9 +129,9 @@ Jetzt ist es an der Zeit, die Logik der Zielgruppe mithilfe der im Schema gefund
 
 ## Anzahl überprüfen
 
-1. Klicken Sie auf **Berechnen** in der rechten Leiste unter der Überschrift Zielgruppenprofile , um eine genaue Schätzung der Zielgruppengröße zu erhalten. Sie sehen **65** als **Endzählung**.
+1. Klicken Sie auf das Symbol **Berechnen** in der rechten Leiste unter der Überschrift Zielgruppenprofile , um eine genaue Schätzung der Zielgruppengröße zu erhalten. **65** wird als **endgültige Zählung** angezeigt.
 
-   ![Calculate-Symbol, das die endgültige Zielgruppengröße von 65 anzeigt](assets/build-an-audience-calculate-final-audience-size.png)
+   ![Symbol „Berechnen“ mit einer endgültigen Zielgruppengröße von 65](assets/build-an-audience-calculate-final-audience-size.png)
 
    >[!NOTE]
    >
@@ -139,13 +139,13 @@ Jetzt ist es an der Zeit, die Logik der Zielgruppe mithilfe der im Schema gefund
 
 
 
-2. Wenn Sie die endgültige Zählung von **65 sehen** klicken Sie oben rechts im Bildschirm auf die Schaltfläche **Bestätigen** und dann oben rechts auf die Schaltfläche **Speichern**, um Ihre Arbeit zu speichern.
+2. Falls die endgültige Zählung von **65** angezeigt wird, klicken Sie oben rechts im Bildschirm auf die Schaltfläche **Bestätigen** und dann oben rechts auf die Schaltfläche **Speichern**, um Ihre Arbeit zu speichern.
 
 
 
 ## Challenge
 
-Angenommen, Sie haben die letzte Bedingung so eingegeben, dass `Make` gleich `apple` (Kleinbuchstaben) war, und Sie haben die Konfigurationsoption für `Case sensitive` umgeschaltet `on`.  Dadurch würde die Anzahl der Bedingungen für den Datensatz gleich 0 sein.  Man hätte also 241 aktive Linien und 0, wobei die Marke Apfel ist.
+Angenommen, Sie haben für einen Moment die letzte Bedingung eingegeben, sodass `Make` gleich `apple` (in Kleinbuchstaben) war, und Sie haben die Konfigurationsoption für `Case sensitive` umgeschaltet `on`.  Dadurch würde die Anzahl der Bedingungen für den Datensatz gleich 0 sein.  Man hätte also 241 aktive Linien und 0, wobei die Marke Apfel ist.
 
 
 
@@ -157,7 +157,7 @@ Angenommen, Sie haben die letzte Bedingung so eingegeben, dass `Make` gleich `ap
 
 Es ist null. Weißt du, warum?
 
-![Erklärung, warum die endgültige Zählung bei null liegt](assets/build-an-audience-answer-zero-count-explanation.png)
+![Erklärung, warum die endgültige Zählung null ist](assets/build-an-audience-answer-zero-count-explanation.png)
 
 
 

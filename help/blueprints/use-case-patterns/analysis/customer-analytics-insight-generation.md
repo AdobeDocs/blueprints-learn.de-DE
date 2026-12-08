@@ -102,8 +102,8 @@ Die folgenden KPIs helfen, den Erfolg dieses Anwendungsfallmusters zu messen.
 
 Die folgenden Anwendungen werden in diesem Anwendungsfallmuster verwendet.
 
-- **[!DNL Customer Journey Analytics](CJA)** - Verbindungen, Datenansichten, Workspace-Analyse, geführte Analyse, berechnete Metriken, Dashboards, Zielgruppenveröffentlichung und Inhaltsanalyse
-- **[!DNL Adobe Experience Platform](AEP)** - Data Lake, Datensätze, XDM-Schemata, Profil- und Ereignisdaten, die CJA-Verbindungen nutzen
+- **[!DNL Customer Journey Analytics] (CJA)** - Verbindungen, Datenansichten, Workspace-Analyse, geführte Analyse, berechnete Metriken, Dashboards, Zielgruppenveröffentlichung und Inhaltsanalyse
+- **[!DNL Adobe Experience Platform] (AEP)** - Data Lake, Datensätze, XDM-Schemata, Profil- und Ereignisdaten, die CJA-Verbindungen nutzen
 
 ## Verwandte Dokumentation
 

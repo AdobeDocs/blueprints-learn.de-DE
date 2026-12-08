@@ -15,7 +15,7 @@ ht-degree: 3%
 ---
 # Generierung von Kundenanalysen und insight
 
-In diesem Handbuch wird das Anwendungsfallmuster der Kundenanalyse- und insight-Generierung beschrieben, das [!DNL Adobe Experience Platform] Datensätze mit [!DNL Customer Journey Analytics] verbindet, um Datenansichten, Freiformanalyse-Arbeitsbereiche, berechnete Metriken, Dashboards und mobile Scorecards zu erstellen und optional CJA-definierte Zielgruppen zur Aktivierung wieder in [!DNL Adobe Experience Platform] zu veröffentlichen.
+In diesem Handbuch wird das Anwendungsfallmuster für die Kundenanalyse- und insight-Generierung beschrieben, das [!DNL Adobe Experience Platform] Datensätze mit [!DNL Customer Journey Analytics] verbindet, um Datenansichten, Freiformanalyse-Arbeitsbereiche, berechnete Metriken, Dashboards und mobile Scorecards zu erstellen und optional CJA-definierte Zielgruppen zur Aktivierung wieder in [!DNL Adobe Experience Platform] zu veröffentlichen.
 
 Er wurde für Lösungsarchitekten, Marketing-Techniker und Implementierungstechniker entwickelt, die verstehen müssen, was dieses Muster bewirkt, welche Geschäftsziele es unterstützt, welche taktischen Anwendungsfälle es ermöglicht und welche Adobe-Anwendungen beteiligt sind.
 
@@ -23,7 +23,7 @@ Im Gegensatz zu anderen Mustern in der Taxonomie, die sich auf Aktivierung und I
 
 ## Anwendungsfallmuster
 
-**Generierung von Kundenanalysen und insight**
+Generierung von **Customer Analytics und insight**
 
 Erstellen Sie kanalübergreifende Analyse-Arbeitsbereiche, berechnete Metriken und Dashboards, um das Kundenverhalten und die Kampagnenleistung zu verstehen.
 
@@ -39,44 +39,44 @@ Das Muster richtet sich an mehrere Zielgruppen: Marketing-Analysten, die eine gr
 
 Die folgenden Geschäftsziele werden durch dieses Anwendungsfallmuster unterstützt.
 
-**Verbesserung von Analyse und Reporting**
+**Analyse und Reporting verbessern**
 
 Verbessern Sie die Reporting-Funktionen für schnellere, umsetzbarere Marketing-Einblicke durch einheitliche Dashboards und Self-Service-Tools.
 
-- **KPIs:**, Produktivität
+- **KPIs:** Effizienz, Produktivität
 
-Weitere [&#x200B; zu diesem Geschäftsziel finden Sie unter &#x200B;](/help/blueprints/business-objectives/analytics-insights/improve-analytics-reporting.md)Verbesserung von Analysen und Reporting“.
+Weitere Informationen zu diesem Geschäftsziel finden Sie unter [Verbesserung von Analysen und Reporting](/help/blueprints/business-objectives/analytics-insights/improve-analytics-reporting.md).
 
 **Datengesteuerte Entscheidungsfindung aktivieren**
 
 Ermöglichen Sie Teams durch Self-Service-Analysen, Echtzeit-Kundeneinblicke und KI-gestützte Prognosen eine Strategie.
 
-- **KPIs:**, Produktivität
+- **KPIs:** Effizienz, Produktivität
 
-Weitere [&#x200B; zu diesem Geschäftsziel finden Sie &#x200B;](/help/blueprints/business-objectives/analytics-insights/enable-data-driven-decision-making.md) „Datengesteuerte Entscheidungsfindung aktivieren“.
+Weitere Informationen zu diesem Geschäftsziel finden Sie unter [Datengesteuerte Entscheidungsfindung aktivieren](/help/blueprints/business-objectives/analytics-insights/enable-data-driven-decision-making.md).
 
-**Marketing-Attribution**
+**Marketing-Attribution verbessern**
 
 Die Auswirkungen von Marketing-Touchpoints, Kanälen und Kampagnen auf Konversions- und Umsatzergebnisse genau messen.
 
-- **KPIs:**, inkrementeller Umsatz
+- **KPIs:** Effizienz, inkrementeller Umsatz
 
-Weitere [&#x200B; zu diesem Geschäftsziel finden &#x200B;](/help/blueprints/business-objectives/analytics-insights/improve-marketing-attribution.md) unter „Marketing-Attribution verbessern“.
+Weitere Informationen zu diesem Geschäftsziel finden Sie unter [Marketing-Attribution verbessern](/help/blueprints/business-objectives/analytics-insights/improve-marketing-attribution.md).
 
 **Marketing-Ausgaben und -ROI optimieren**
 
 Optimieren Sie die Zuweisung von Marketing-Budgets, indem Sie verstehen, welche Kanäle und Kampagnen die höchste Rendite erbringen.
 
-- **KPIs:**, inkrementeller Umsatz
+- **KPIs:** Effizienz, inkrementeller Umsatz
 
-Weitere [&#x200B; zu diesem Geschäftsziel finden Sie unter &#x200B;](/help/blueprints/business-objectives/cost-efficiency/optimize-marketing-spend-roi.md) von Marketingausgaben und -renditen .
+Weitere Informationen zu diesem Geschäftsziel finden Sie unter [Marketing-Ausgaben und -ROI optimieren](/help/blueprints/business-objectives/cost-efficiency/optimize-marketing-spend-roi.md).
 
 ## Beispiele für taktische Anwendungsfälle
 
 Im Folgenden finden Sie Beispiele für taktische Anwendungsfälle, die mit diesem Muster implementiert werden können.
 
 - Dashboard zur Kampagnenleistung - Versandmetriken, Interaktionsraten, Konversion und Umsatzzuordnung für E-Mail-, SMS-, Push- und Paid-Media-Kampagnen
-- Fallout-Analyse für Kunden-Journey - Identifizieren Sie, wo Kundinnen und Kunden bei Käufen, Registrierungen oder Onboarding-Trichtern ablegen
+- Fallout-Analyse für Kunden-Journey - Identifizieren Sie, wo Kunden bei Kauf, Registrierung oder Onboarding-Trichtern abbrechen.
 - Kohortenbeibehaltungsanalyse - misst, wie gut verschiedene Akquise-Kohorten über Wochen, Monate und Quartale hinweg binden.
 - Attributionsmodellierung für Kanäle - Vergleichen Sie die Attribution für Erstkontakt, Letztkontakt, Linear und Zeitverfall, um zu verstehen, welche Kanäle Konversionen fördern
 - Analyse der Content-Performance - Ermitteln Sie, welche Inhalte nach Segment, Kanal und Lebenszyklusphase am meisten Resonanz finden
@@ -109,7 +109,7 @@ Die folgenden Anwendungen werden in diesem Anwendungsfallmuster verwendet.
 
 Die folgenden Ressourcen enthalten zusätzliche Informationen zu diesem Anwendungsfallmuster.
 
-### [!DNL Customer Journey Analytics] - Erste Schritte
+### [!DNL Customer Journey Analytics] — Erste Schritte
 
 - [Übersicht über CJA](https://experienceleague.adobe.com/de/docs/analytics-platform/using/cja-overview/cja-overview)
 - [CJA-Leitplanken](https://experienceleague.adobe.com/de/docs/analytics-platform/using/cja-admin/guardrails)

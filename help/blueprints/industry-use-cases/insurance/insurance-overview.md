@@ -17,7 +17,7 @@ ht-degree: 0%
 ---
 # Anwendungsfälle für Versicherungen
 
-Versicherungsunternehmen verwenden Adobe Experience Platform, um Daten über Policenmanagement-, Schadenersatzansprüche- und Interaktionssysteme hinweg zu vereinheitlichen und in jeder Phase der Kundenbeziehung personalisierte Mitteilungen bereitzustellen. Durch die Verbindung von Verhaltenssignalen mit Policys und Schadeninformationen können Versicherer Kunden proaktiv mit relevanten Angeboten, zeitnahen Service-Updates und aussagekräftigem Support ansprechen, der die Kundenbindung und den Wert während der gesamten Lebensdauer steigert.
+Versicherungsunternehmen verwenden Adobe Experience Platform, um Daten über Policenmanagement-, Schadenersatzansprüche- und Interaktionssysteme hinweg zu vereinheitlichen und in jeder Phase der Kundenbeziehung personalisierte Mitteilungen bereitzustellen. Durch die Verbindung von Verhaltenssignalen mit Policys und Schadeninformationen können Versicherer Kunden proaktiv mit relevanten Angeboten, zeitnahen Service-Updates und aussagekräftigem Support ansprechen, der die Kundenbindung und den Wert während der gesamten Lebensdauer fördert.
 
 ## Kampagnen zur Richtlinienverlängerung
 
@@ -29,7 +29,7 @@ Unternehmen, die personalisierte Kampagnen zur Erneuerung von Policys implementi
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Bei diesem Ansatz wird eine zeitgesteuerte Erneuerungssequenz erstellt, die von der ersten Benachrichtigung über eskalierende Erinnerungen und bei Bedarf über eine letzte Dringlichkeitsmeldung fortschreitet, wobei die Kadenz und das Angebot auf der Grundlage der Frage angepasst werden, ob der Versicherungsnehmer frühere Maßnahmen ergriffen hat. Dies ist das richtige Muster, wenn das Timing von einem Vertragsdatum und nicht von einem diskreten Kundenereignis gesteuert wird und die Geschäftsabsicht einen sequenziellen Fluss mit mehreren Nachrichten über 30 oder mehr Tage mit bedingter Verzweigung basierend auf Interaktion erfordert. Ereignisausgelöstes Messaging verarbeitet reaktive Antworten auf diskrete Ereignisse, kann jedoch nicht die kalenderbasierte Planungslogik oder Eskalationsabhängigkeiten berücksichtigen, die für eine Verlängerungskampagne erforderlich sind.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Bei diesem Ansatz wird eine zeitgesteuerte Erneuerungssequenz erstellt, die von der ersten Benachrichtigung über eskalierende Erinnerungen und bei Bedarf über eine letzte Dringlichkeitsmeldung fortschreitet, wobei die Kadenz und das Angebot auf der Grundlage der Frage angepasst werden, ob der Versicherungsnehmer frühere Maßnahmen ergriffen hat. Dies ist das richtige Muster, wenn das Timing von einem Vertragsdatum und nicht von einem diskreten Kundenereignis gesteuert wird und die Geschäftsabsicht einen sequenziellen Fluss mit mehreren Nachrichten über 30 oder mehr Tage mit bedingter Verzweigung basierend auf Interaktion erfordert. Ereignisausgelöstes Messaging verarbeitet reaktive Antworten auf diskrete Ereignisse, kann jedoch nicht die kalenderbasierte Planungslogik oder Eskalationsabhängigkeiten berücksichtigen, die für eine Verlängerungskampagne erforderlich sind.
 
 ### Technische Überlegungen
 
@@ -49,7 +49,7 @@ Personalisierte Crosssell-Empfehlungen steigern die Crosssell-Konversionsraten, 
 
 ### Implementieren
 
-Verwenden Sie das Muster {0[&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md)Offer Decisioning}. Die Echtzeit-Entscheidungsfindung bewertet die vorhandene Abdeckung, das Lebensstadium und die Verhaltenssignale jedes Kunden, um die relevanteste Produktempfehlung aus dem verfügbaren Katalog auszuwählen. Dies ist das richtige Muster, wenn die Produktauswahl Eignungsregeln, Underwriting-Richtlinien und regulatorische Eignungsanforderungen berücksichtigen muss - Einschränkungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur eine Rangliste der Verhaltensauffinität zu erstellen.
+Verwenden Sie das Muster [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). Die Echtzeit-Entscheidungsfindung bewertet die vorhandene Abdeckung, das Lebensstadium und die Verhaltenssignale jedes Kunden, um die relevanteste Produktempfehlung aus dem verfügbaren Katalog auszuwählen. Dies ist das richtige Muster, wenn die Produktauswahl Eignungsregeln, Underwriting-Richtlinien und regulatorische Eignungsanforderungen berücksichtigen muss - Einschränkungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur eine Rangliste der Verhaltensauffinität zu erstellen.
 
 ### Technische Überlegungen
 
@@ -69,7 +69,7 @@ Personalisierte Mitteilungen über Schadensfälle führen zu besseren Scores fü
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Der Schadenprozess ist ein mehrstufiges Erlebnis mit unterschiedlichen Phasen - Einreichung, Untersuchung, Anpassung und Abwicklung -, die jeweils maßgeschneiderte Kommunikation und adaptives Timing erfordern. Dies ist das richtige Muster, wenn der Anwendungsfall einen sequenziellen Fluss mit mehreren Nachrichten über Tage mit bedingter Verzweigung basierend auf Anspruchsstatusereignissen erfordert - eine einzelne ausgelöste Nachricht kann die Abhängigkeitslogik zwischen sequenziellen Anspruchsphasen nicht berücksichtigen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Der Schadenprozess ist ein mehrstufiges Erlebnis mit unterschiedlichen Phasen - Einreichung, Untersuchung, Anpassung und Abwicklung -, die jeweils maßgeschneiderte Kommunikation und adaptives Timing erfordern. Dies ist das richtige Muster, wenn der Anwendungsfall einen sequenziellen Fluss mit mehreren Nachrichten über Tage mit bedingter Verzweigung basierend auf Anspruchsstatusereignissen erfordert - eine einzelne ausgelöste Nachricht kann die Abhängigkeitslogik zwischen sequenziellen Anspruchsphasen nicht berücksichtigen.
 
 ### Technische Überlegungen
 
@@ -89,7 +89,7 @@ Personalisierte Kontaktaufnahme zur Risikovermeidung trägt zu einer verbesserte
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Risikopräventionsschulung ist am effektivsten als nachhaltige Multi-Touch-Journey, die im Laufe der Zeit relevante Anleitungen bietet und sich an die Kundeninteraktion und saisonalen Risikofaktoren anpasst. Dies ist das richtige Muster, wenn der Journey Inhalte über längere Zeiträume mit saisonalen Zeitplananpassungen und interaktionsbasierten Verzweigungen bereitstellen muss - ereignisgesteuertes Messaging kann keinen prädiktiven Zeitplan oder den mehrstufigen Kadenz bewältigen, der für eine nachhaltige Ausbildung erforderlich ist.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Risikopräventionsschulung ist am effektivsten als nachhaltige Multi-Touch-Journey, die im Laufe der Zeit relevante Anleitungen bietet und sich an die Kundeninteraktion und saisonalen Risikofaktoren anpasst. Dies ist das richtige Muster, wenn der Journey Inhalte über längere Zeiträume mit saisonalen Zeitplananpassungen und interaktionsbasierten Verzweigungen bereitstellen muss - ereignisgesteuertes Messaging kann keinen prädiktiven Zeitplan oder den mehrstufigen Kadenz bewältigen, der für eine nachhaltige Ausbildung erforderlich ist.
 
 ### Technische Überlegungen
 
@@ -105,11 +105,11 @@ Senden Sie personalisierte Benachrichtigungen über Richtlinienänderungen, Aktu
 
 ### Auswirkung auf den Betrieb
 
-Personalisierte Benachrichtigungen zu Richtlinienänderungen führen zu verbesserten Bestätigungsraten für Benachrichtigungen, reduzierten Anfragen beim Kundendienst und einem besseren Verständnis der Versicherungsnehmer insgesamt.
+Personalisierte Benachrichtigungen zu Richtlinienänderungen führen zu verbesserten Bestätigungsraten für Benachrichtigungen, weniger Anfragen an den Kundendienst und einem besseren Verständnis der Versicherungsnehmer insgesamt.
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Richtlinienänderungsereignisse aus dem Administrationssystem dienen als natürliche Trigger für sofortige, relevante Benachrichtigungen über den bevorzugten Kanal jedes Kunden. Dies ist das richtige Muster, wenn der Trigger ein Systemereignis (Richtlinienänderung) und kein Kundenverhalten ist und die erforderliche Kommunikation sofort und reaktiv erfolgt und keine nachhaltige Nurture-Sequenz ist.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Richtlinienänderungsereignisse aus dem Administrationssystem dienen als natürliche Trigger für sofortige, relevante Benachrichtigungen über den bevorzugten Kanal jedes Kunden. Dies ist das richtige Muster, wenn der Trigger ein Systemereignis (Richtlinienänderung) und kein Kundenverhalten ist und die erforderliche Kommunikation sofort und reaktiv erfolgt und keine nachhaltige Nurture-Sequenz ist.
 
 ### Technische Überlegungen
 
@@ -129,7 +129,7 @@ Recovery-Kampagnen zur Angebotsabbruch fördern verbesserte Quote-Abschlussraten
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Ein Zitatabbruch ist ein Verhaltensereignis, das die Trigger rechtzeitig verfolgen, solange das Interesse und die Absicht des potenziellen Kunden noch aktuell sind. Dies ist das richtige Muster, wenn ein diskretes Kundenverhalten (Abbruch) der Trigger ist und die erforderliche Reaktion die zeitabhängige Rückgewinnung ist - anstelle einer mehrstufigen Nurture-Sequenz oder einer komplexen Angebotsentscheidung.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Ein Zitatabbruch ist ein Verhaltensereignis, das die Trigger rechtzeitig verfolgen, solange das Interesse und die Absicht des potenziellen Kunden noch aktuell sind. Dies ist das richtige Muster, wenn ein diskretes Kundenverhalten (Abbruch) der Trigger ist und die erforderliche Reaktion die zeitabhängige Rückgewinnung ist - anstelle einer mehrstufigen Nurture-Sequenz oder einer komplexen Angebotsentscheidung.
 
 ### Technische Überlegungen
 
@@ -149,7 +149,7 @@ Personalisierte Rabatt- und Sparkommunikation sorgt für eine bessere Rabattnutz
 
 ### Implementieren
 
-Verwenden Sie das Muster {0[&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md)Offer Decisioning}. Die Echtzeit-Entscheidungsfindung bewertet die Berechtigung jedes Kunden für verfügbare Rabatte und wählt die wirkungsvollste Sparmöglichkeit aus, die er zum richtigen Zeitpunkt bieten kann. Dies ist das richtige Muster, wenn die Rabattauswahl Stackingbeschränkungen, regulatorische Einschränkungen und genaue versicherungsmathematische Berechnungen berücksichtigen muss - Einschränkungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur einfache Eignungsprüfungen durchzuführen.
+Verwenden Sie das Muster [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). Die Echtzeit-Entscheidungsfindung bewertet die Berechtigung jedes Kunden für verfügbare Rabatte und wählt die wirkungsvollste Sparmöglichkeit aus, die er zum richtigen Zeitpunkt bieten kann. Dies ist das richtige Muster, wenn die Rabattauswahl Stackingbeschränkungen, regulatorische Einschränkungen und genaue versicherungsmathematische Berechnungen berücksichtigen muss - Einschränkungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur einfache Eignungsprüfungen durchzuführen.
 
 ### Technische Überlegungen
 
@@ -169,14 +169,14 @@ Effektive Agent- und Broker-Koordinationskommunikation führt zu einer verbesser
 
 ### Implementieren
 
-Verwenden Sie das [Aktivierungsmuster für ausgehende Nachrichten &#x200B;](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md) Batch. Die Agentenkoordination wird am besten durch geplante Batch-Aktivierungen bereitgestellt, die Agenten regelmäßig mit priorisierten Kontaktlisten, Gesprächspunkten und empfohlenen Aktionen versorgen. Dies ist das richtige Muster, wenn die Zielgruppe groß und vordefiniert ist, der Versandzeitpunkt auf wiederkehrender Basis geplant wird und nicht ereignisgesteuert ist und keine Verzweigung oder Entscheidung in Echtzeit erforderlich ist.
+Verwenden Sie das Muster für die Aktivierung [ausgehender Batch-Nachrichten](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md). Die Agentenkoordination wird am besten durch geplante Batch-Aktivierungen bereitgestellt, die Agenten regelmäßig mit priorisierten Kontaktlisten, Gesprächspunkten und empfohlenen Aktionen versorgen. Dies ist das richtige Muster, wenn die Zielgruppe groß und vordefiniert ist, der Versandzeitpunkt auf wiederkehrender Basis geplant wird und nicht ereignisgesteuert ist und keine Verzweigung oder Entscheidung in Echtzeit erforderlich ist.
 
 ### Technische Überlegungen
 
 - Integration mit dem Agenten-Management-System, um präzise Agent-Kunden-Zuweisungen zu verwalten und sicherzustellen, dass die Kommunikation die richtige Beziehung widerspiegelt, insbesondere während Agentenübergängen.
-- Gestalten Sie die Datenaktivierung für das Agentenportal, damit Agenten eine konsolidierte Ansicht von Kundeneinblicken, bevorstehenden Erneuerungen und empfohlenen Aktionen erhalten, ohne rohe Verhaltensdaten verfügbar zu machen.
+- Gestalten Sie die Datenaktivierung für das Agentenportal, damit Agenten einen konsolidierten Überblick über Kundeneinblicke, bevorstehende Erneuerungen und empfohlene Aktionen erhalten, ohne rohe Verhaltensdaten verfügbar zu machen.
 - Wenden Sie Data-Governance-Kennzeichnungen an, um zu beschränken, welche Kundendatenelemente mit externen Brokerpartnern oder firmeneigenen Agenten geteilt werden, wobei die vertraglichen und regulatorischen Datenfreigabegrenzen zu beachten sind.
-- Implementieren Sie Feedback-Schleifen aus Agenten-Interaktionen wieder in das Kundenprofil, sodass Einblicke aus persönlichen oder Telefongesprächen die einheitliche Ansicht bereichern und die zukünftige Personalisierung verbessern.
+- Implementieren Sie Feedback-Schleifen aus Interaktionen mit Agenten wieder in das Kundenprofil, sodass Einblicke aus persönlichen oder Telefongesprächen die einheitliche Ansicht bereichern und die zukünftige Personalisierung verbessern.
 
 
 ## Reaktion auf Katastrophenfälle
@@ -189,7 +189,7 @@ Proaktive Kommunikation zur Reaktion auf Katastrophenereignisse verbessert die K
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Katastrophenereignis-Deklarationen dienen als hochprioritäre Trigger für eine sofortige, personalisierte Kontaktaufnahme zu allen Versicherungsnehmern im betroffenen geografischen Gebiet. Dies ist das richtige Muster, wenn der Trigger ein externes Ereignis mit hoher Priorität ist und die erforderliche Reaktion eine sofortige, umfassende geografische Reichweite mit zeitkritischen Informationen ist - und nicht etwa individuelle Kundenverhaltensmuster oder eine komplexe Sequenzierung.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Katastrophenereignis-Deklarationen dienen als hochprioritäre Trigger für eine sofortige, personalisierte Kontaktaufnahme zu allen Versicherungsnehmern im betroffenen geografischen Gebiet. Dies ist das richtige Muster, wenn der Trigger ein externes Ereignis mit hoher Priorität ist und die erforderliche Reaktion eine sofortige, umfassende geografische Reichweite mit zeitkritischen Informationen ist - und nicht etwa individuelle Kundenverhaltensmuster oder eine komplexe Sequenzierung.
 
 ### Technische Überlegungen
 
@@ -209,7 +209,7 @@ Durch die Personalisierung des Portals für Versicherungsnehmer werden messbare 
 
 ### Implementieren
 
-Verwenden Sie das [Verhaltens-](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md)). Verhaltenssignale aus authentifizierten Portal-Sitzungen - Nutzung des Abdeckungsrechners, Ansichten von Richtliniendokumenten, Statusprüfungen von Ansprüchen und Interaktion mit häufig gestellten Themen - trainieren ein Empfehlungsmodell, das dynamisch die relevantesten Inhalte und Tools für den aktuellen Kontext jedes Versicherungsnehmers aufzeigt. Dies ist das richtige Muster, wenn die Personalisierung durch implizite Verhaltenssignale innerhalb einer authentifizierten Sitzung gesteuert wird und das Ziel die Rangfolge der Relevanz eines Inhalts oder Ressourcenkatalogs ist - anstelle von Offer Decisioning, das eine geregelte Eignung und versicherungsmathematische Genehmigung erfordert, bevor ein Produktangebot unterbreitet wird, oder Cross-Channel with Decisioning, das bei der Koordinierung eines Produktangebots über mehrere Kanäle hinweg besser geeignet ist.
+Verwenden Sie das Muster der [Verhaltensempfehlung](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Verhaltenssignale aus authentifizierten Portal-Sitzungen - Nutzung des Abdeckungsrechners, Ansichten von Richtliniendokumenten, Statusprüfungen von Ansprüchen und Interaktion mit häufig gestellten Themen - trainieren ein Empfehlungsmodell, das dynamisch die relevantesten Inhalte und Tools für den aktuellen Kontext jedes Versicherungsnehmers aufzeigt. Dies ist das richtige Muster, wenn die Personalisierung durch implizite Verhaltenssignale innerhalb einer authentifizierten Sitzung gesteuert wird und das Ziel die Rangfolge der Relevanz eines Inhalts oder Ressourcenkatalogs ist - anstelle von Offer Decisioning, das eine geregelte Eignung und versicherungsmathematische Genehmigung erfordert, bevor ein Produktangebot unterbreitet wird, oder Cross-Channel with Decisioning, das bei der Koordinierung eines Produktangebots über mehrere Kanäle hinweg besser geeignet ist.
 
 ### Technische Überlegungen
 

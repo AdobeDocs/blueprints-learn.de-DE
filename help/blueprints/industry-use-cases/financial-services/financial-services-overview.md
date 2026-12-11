@@ -49,7 +49,7 @@ Personalisierte Produktempfehlungen steigern die Akzeptanzrate von Produkten und
 
 ### Implementieren
 
-Verwenden Sie das [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md)-Muster, um jeden Kunden anhand geeigneter Produktangebote in Echtzeit zu bewerten und die Empfehlungen nach Relevanz und Geschäftspriorität zu ordnen. Dies ist das richtige Muster, wenn bei der Angebotsauswahl finanzielle Eignungsregeln und regulatorische Eignungsbegrenzungen berücksichtigt werden müssen - Begrenzungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur eine Rangliste der verhaltensbezogenen Affinität zu erstellen.
+Verwenden Sie das Muster [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md), um jeden Kunden anhand geeigneter Produktangebote in Echtzeit zu bewerten und die Empfehlungen nach Relevanz und Geschäftspriorität zu ordnen. Dies ist das richtige Muster, wenn bei der Angebotsauswahl finanzielle Eignungsregeln und regulatorische Eignungsbegrenzungen berücksichtigt werden müssen - Begrenzungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur eine Rangliste der verhaltensbezogenen Affinität zu erstellen.
 
 ### Technische Überlegungen
 
@@ -69,11 +69,11 @@ Proaktive Maßnahmen zur Vermeidung von Abwanderungen tragen dazu bei, die Kunde
 
 ### Implementieren
 
-Verwenden Sie das [Cross-Channel-Journey mit Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster für Journey zur Kundenbindung von Triggern, wenn die Abwanderungsrisikowerte definierte Schwellenwerte überschreiten, mit eingebetteter Entscheidungsfindung, um das überzeugendste Kundenbindungsangebot auszuwählen. Dies ist das richtige Muster, wenn der Journey die Bereitstellung kanalübergreifend koordinieren muss, um doppelte Aufbewahrungsangebote zu verhindern, und wenn die Angebotsauswahl Risikobewertungsschwellen und geschäftliche Einschränkungen erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Echtzeit-Entscheidungsebene, die erforderlich ist, um das optimale Aufbewahrungsangebot pro Kunde auszuwählen.
+Verwenden Sie das [Cross-Channel-Journey mit Entscheidungsfindung](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster für die Journey der Trigger-Kundenbindung, wenn die Abwanderungsrisikowerte definierte Schwellenwerte überschreiten, mit eingebetteter Entscheidungsfindung, um das überzeugendste Kundenbindungsangebot auszuwählen. Dies ist das richtige Muster, wenn der Journey die Bereitstellung kanalübergreifend koordinieren muss, um doppelte Aufbewahrungsangebote zu verhindern, und wenn die Angebotsauswahl Risikobewertungsschwellen und geschäftliche Einschränkungen erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Echtzeit-Entscheidungsebene, die erforderlich ist, um das optimale Aufbewahrungsangebot pro Kunde auszuwählen.
 
 ### Technische Überlegungen
 
-- Übertragen Sie Account-Aktivitätstrends, den Verlauf von Service-Interaktionen und die Interaktionshäufigkeit in [!DNL Customer AI] Abwanderungsneigungsmodelle, um Risikobewertungen zu generieren.
+- Feed der Kontoaktivitätstrends, des Service-Interaktionsverlaufs und der Interaktionshäufigkeit in [!DNL Customer AI] Abwanderungsneigungsmodelle, um Risikobewertungen zu generieren.
 - Definieren Sie für Produktlinien spezifische Abwanderungsrisikoschwellen, da sich die Auskoppelungssignale für Girokonten von denen für Anlageportfolios unterscheiden.
 - Überprüfen Sie die Targeting- und Unterdrückungskriterien mit Ihren Rechts- und Datenschutz-Teams, um sicherzustellen, dass die geltenden Vorschriften für faire Kreditvergabe und Gleichbehandlung eingehalten werden, bevor Sie Aufbewahrungsangebote aktivieren.
 - Erstellen Sie eine Unterdrückungslogik, um Kundinnen und Kunden auszuschließen, die aufgrund von Betrug oder Compliance-Aktionen abwandern, wenn eine Bindung unangemessen wäre.
@@ -89,11 +89,11 @@ Personalisierte Dashboards steigern die Interaktionsraten und verbessern die Kun
 
 ### Implementieren
 
-Verwenden Sie das [Web-/App-Personalization für bekannte Besucher](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md), um in Echtzeit personalisierte Inhaltsbausteine, Produkt-Spotlights und finanzielle Einblicke in authentifizierten digitalen Erlebnissen bereitzustellen. Dies ist das richtige Muster, wenn die Personalisierung von Profilattributen und Kontoaktivitäten gesteuert wird und nicht von einem verhaltensbezogenen Affinitätsmodell, und wenn die Latenz von Untersekunden für das Benutzererlebnis entscheidend ist.
+Verwenden Sie das [Web-/App-Muster für bekannte Besucher](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md), um in Echtzeit personalisierte Inhaltsbausteine, Produkt-Spotlights und finanzielle Einblicke in authentifizierten digitalen Erlebnissen bereitzustellen. Dies ist das richtige Muster, wenn die Personalisierung von Profilattributen und Kontoaktivitäten gesteuert wird und nicht von einem verhaltensbezogenen Affinitätsmodell, und wenn die Latenz von Untersekunden für das Benutzererlebnis entscheidend ist.
 
 ### Technische Überlegungen
 
-- Nutzen Sie [!DNL Edge Network] für Personalisierungsentscheidungen im Sekundenbereich innerhalb authentifizierter Banksitzungen, bei denen sich die Latenz direkt auf das Benutzererlebnis auswirkt.
+- Nutzen Sie [!DNL Edge Network] für Personalisierungsentscheidungen innerhalb von Subsekunden in authentifizierten Bankensitzungen, bei denen sich die Latenz direkt auf das Benutzererlebnis auswirkt.
 - Aggregieren Sie Transaktionsdaten in vorab berechneten Profilattributen wie Ausgabenkategorien und Spartrends, um Berechnungen großer Datensätze in Echtzeit zu vermeiden.
 - Einhaltung von Barrierefreiheitsstandards und Sicherstellung, dass personalisierte Inhalte dieselben Offenlegungsanforderungen erfüllen wie statische Inhalte.
 - Koordinieren Sie die Personalisierungslogik zwischen Web- und mobilen Kanälen, damit Kunden unabhängig vom Gerät ein konsistentes Erlebnis sehen.
@@ -109,7 +109,7 @@ Durch Angebote, die über das gesamte Produktstadium hinweg ausgelöste Neuerung
 
 ### Implementieren
 
-Verwenden Sie das [Cross-Channel Journey mit Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster, um Lebensphasenindikatoren zu erkennen und Multi-Touch-Journey mit integrierter Angebotsauswahl zu orchestrieren, die auf jeden Meilenstein zugeschnitten ist. Dies ist das richtige Muster, wenn der Journey in wichtigen finanziellen Momenten die Bereitstellung kanalübergreifend koordinieren muss und wenn die Angebotsauswahl Eignungsprüfungen und Geschäftsregeln erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene, die erforderlich ist, um Compliance und Relevanz sicherzustellen.
+Verwenden Sie das Muster [Cross-Channel Journey with Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md), um Lebensphasenindikatoren zu erkennen und Multi-Touch-Journey mit eingebetteter Angebotsauswahl zu orchestrieren, die auf jeden Meilenstein zugeschnitten ist. Dies ist das richtige Muster, wenn der Journey in wichtigen finanziellen Momenten die Bereitstellung kanalübergreifend koordinieren muss und wenn die Angebotsauswahl Eignungsprüfungen und Geschäftsregeln erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene, die erforderlich ist, um Compliance und Relevanz sicherzustellen.
 
 ### Technische Überlegungen
 
@@ -129,7 +129,7 @@ Transaktionsbasierte Warnhinweise fördern ein starkes Engagement, verbessern da
 
 ### Implementieren
 
-Verwenden Sie das [ereignisgesteuertes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster, um in Echtzeit auf Transaktionsereignisse mit Warnhinweisen und kontextuell relevanten Empfehlungen zu reagieren. Dies ist das richtige Muster, wenn der Trigger eher ein Systemereignis als ein Kundenverhalten ist und wenn die erforderliche Kommunikation sofort und reaktiv statt einer nachhaltigen Pflegeresequenz erfolgt - die Warnungslatenz wirkt sich direkt auf die Sicherheitseffektivität aus.
+Verwenden Sie das Muster [Ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md), um in Echtzeit auf Transaktionsereignisse mit Warnhinweisen und kontextuell relevanten Empfehlungen zu reagieren. Dies ist das richtige Muster, wenn der Trigger eher ein Systemereignis als ein Kundenverhalten ist und wenn die erforderliche Kommunikation sofort und reaktiv statt einer nachhaltigen Pflegeresequenz erfolgt - die Warnungslatenz wirkt sich direkt auf die Sicherheitseffektivität aus.
 
 ### Technische Überlegungen
 
@@ -149,7 +149,7 @@ Abbruch-Recovery-Kampagnen verbessern die Abschlussraten von Anwendungen und erh
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster, um Anwendungsabbruchsereignisse und zeitnahe Folgenachrichten von Triggern zu erkennen, die häufige Abbruchgründe behandeln. Dies ist das richtige Muster, wenn eine diskrete Kundenaktion (Abbruch) der Trigger ist und die erforderliche Antwort eine zeitkritische Nachricht ist, die gesendet wird, bevor die Anwendungsdaten veraltet sind. Eine mehrstufige Sequenz kann die Dringlichkeit und das enge Wiederherstellungsfenster nicht berücksichtigen.
+Verwenden Sie das Muster [Ereignisgesteuertes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md), um Anwendungsabbruchsereignisse und zeitnahe Folgenachrichten von Triggern zu erkennen, die häufige Abbruchgründe behandeln. Dies ist das richtige Muster, wenn eine diskrete Kundenaktion (Abbruch) der Trigger ist und die erforderliche Antwort eine zeitkritische Nachricht ist, die gesendet wird, bevor die Anwendungsdaten veraltet sind. Eine mehrstufige Sequenz kann die Dringlichkeit und das enge Wiederherstellungsfenster nicht berücksichtigen.
 
 ### Technische Überlegungen
 
@@ -169,7 +169,7 @@ Personalisierte Anlageempfehlungen fördern die verstärkte Akzeptanz von Anlage
 
 ### Implementieren
 
-Verwenden Sie das [Verhaltens-Recommendations](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md)-Muster, um das Investitionsverhalten und die Präferenzen zu analysieren, und legen Sie dann relevante Portfolioempfehlungen über digitale Kanäle und Beratungs-Tools offen. Dies ist das richtige Muster, wenn der Elementsatz (das Anlageuniversum) groß ist und die Auswahl durch Verhaltensauffinität und Risikoausrichtung gesteuert wird - und nicht durch einen begrenzten Satz von Angeboten, die durch strenge Eignungsregeln oder Entscheidungen über die Eignungsprüfung allein geregelt sind.
+Verwenden Sie das Muster der [Verhaltensempfehlung](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md), um das Investitionsverhalten und die Präferenzen zu analysieren, und legen Sie dann relevante Portfolioempfehlungen über digitale Kanäle und Beratungs-Tools offen. Dies ist das richtige Muster, wenn der Elementsatz (das Anlageuniversum) groß ist und die Auswahl durch Verhaltensauffinität und Risikoausrichtung gesteuert wird - und nicht durch einen begrenzten Satz von Angeboten, die durch strenge Eignungsregeln oder Entscheidungen über die Eignungsprüfung allein geregelt sind.
 
 ### Technische Überlegungen
 
@@ -189,7 +189,7 @@ Personalisierte Warnhinweise zu Betrug verbessern die Reaktionsraten von Warnhin
 
 ### Implementieren
 
-Verwenden Sie das [ereignisgesteuertes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster, um über den bevorzugten Kanal jedes Kunden Betrugswarnungen mit kontextuellen Details zu senden, die die Bestätigung oder Anfechtung von Aktivitäten erleichtern. Dies ist das richtige Muster, wenn der Trigger eher ein Systemereignis als ein Kundenverhalten ist und wenn die erforderliche Kommunikation sofort und ohne Zeit für mehrstufige Sequenzen erfolgt - Warnungslatenz korreliert direkt mit dem finanziellen Verlustrisiko.
+Verwenden Sie das Muster [Ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md), um über den bevorzugten Kanal jedes Kunden Betrugswarnungen mit kontextuellen Details bereitzustellen, die die Bestätigung oder Anfechtung von Aktivitäten erleichtern. Dies ist das richtige Muster, wenn der Trigger eher ein Systemereignis als ein Kundenverhalten ist und wenn die erforderliche Kommunikation sofort und ohne Zeit für mehrstufige Sequenzen erfolgt - Warnungslatenz korreliert direkt mit dem finanziellen Verlustrisiko.
 
 ### Technische Überlegungen
 
@@ -209,7 +209,7 @@ Personalisierte Interaktion mit Treueprogrammen erhöht die Programmteilnahme un
 
 ### Implementieren
 
-Verwenden Sie das [Cross-Channel-Journey mit Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster, um die Treuekommunikation kanalübergreifend zu orchestrieren, mit eingebetteter Entscheidungsfindung, um die relevanteste Belohnung oder das relevanteste Angebot für jedes Mitglied auszuwählen. Dies ist das richtige Muster, wenn der Journey den Versand kanalübergreifend koordinieren muss, um Nachrichtenübermüdung und widersprüchliche Angebote zu verhindern, und wenn die Angebotsauswahl stufenbasierte Regeln und Mitgliederbeschränkungen erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene in Echtzeit, die erforderlich ist, um Treueregeln und differenzierte Mitgliederbehandlung zu respektieren.
+Verwenden Sie das Muster [Kanalübergreifende Journey mit Entscheidungsfindung](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md), um die Treuekommunikation kanalübergreifend zu orchestrieren, mit eingebetteter Entscheidungsfindung, um die relevanteste Belohnung oder das relevanteste Angebot für jedes Mitglied auszuwählen. Dies ist das richtige Muster, wenn der Journey den Versand kanalübergreifend koordinieren muss, um Nachrichtenübermüdung und widersprüchliche Angebote zu verhindern, und wenn die Angebotsauswahl stufenbasierte Regeln und Mitgliederbeschränkungen erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene in Echtzeit, die erforderlich ist, um Treueregeln und differenzierte Mitgliederbehandlung zu respektieren.
 
 ### Technische Überlegungen
 
@@ -229,7 +229,7 @@ Gezielte Hypotheken-Vorabgenehmigungskampagnen erhöhen die Bewerbungsraten und 
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster, um Hypothekenpotenziale durch eine Multi-Touch-Nurture-Sequenz zu führen, von der Bewusstseinsbildung bis zur Vorabgenehmigung und der Anpassung auf der Grundlage von Interaktions- und Qualifizierungssignalen. Dies ist das richtige Muster, wenn der Anwendungsfall einen sequenziellen, mehrfachen Nachrichtenfluss über eine erweiterte Zeitleiste mit bedingter Verzweigung basierend auf Interaktions- und Qualifizierungssignalen erfordert - eine einzelne ausgelöste Nachricht kann die adaptive Nurturing-Logik oder die Übergabe an formale Anwendungsprozesse nicht berücksichtigen.
+Verwenden Sie das [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster, um Hypothekenpotenziale durch eine Multi-Touch-Nurture-Sequenz von der Wahrnehmung bis zur Vorabgenehmigung zu führen und sie auf der Grundlage von Interaktions- und Qualifizierungssignalen anzupassen. Dies ist das richtige Muster, wenn der Anwendungsfall einen sequenziellen, mehrfachen Nachrichtenfluss über eine erweiterte Zeitleiste mit bedingter Verzweigung basierend auf Interaktions- und Qualifizierungssignalen erfordert - eine einzelne ausgelöste Nachricht kann die adaptive Nurturing-Logik oder die Übergabe an formale Anwendungsprozesse nicht berücksichtigen.
 
 ### Technische Überlegungen
 
@@ -249,7 +249,7 @@ Personalisierte Schulungsinhalte erhöhen die Interaktionsraten bei Inhalten und
 
 ### Implementieren
 
-Verwenden Sie das [Cross-Channel Journey with Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster, um eine kuratierte Sequenz von Schulungsinhalten kanalübergreifend bereitzustellen, wobei mithilfe von Decisioning Themen an die finanzielle Situation und Interessen jedes Kunden angepasst werden. Dies ist das richtige Muster, wenn der Journey die Bereitstellung kanalübergreifend mit progressiven Lernpfaden koordinieren muss und wenn die Themenauswahl Eignungsregeln erfordert, die auf dem Finanzprofil basieren - mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene, die erforderlich ist, um Inhalte an die finanzielle Situation des Kunden anzupassen oder Verstöße gegen Voraussetzungen zu verhindern.
+Verwenden Sie das Muster [Kanalübergreifende Journey mit Entscheidungsfindung](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md), um eine kuratierte Sequenz von Schulungsinhalten kanalübergreifend bereitzustellen, wobei mithilfe von Entscheidungsfindung Themen entsprechend der finanziellen Situation und den Interessen jedes Kunden abgestimmt werden. Dies ist das richtige Muster, wenn der Journey die Bereitstellung kanalübergreifend mit progressiven Lernpfaden koordinieren muss und wenn die Themenauswahl Eignungsregeln erfordert, die auf dem Finanzprofil basieren - mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene, die erforderlich ist, um Inhalte an die finanzielle Situation des Kunden anzupassen oder Verstöße gegen Voraussetzungen zu verhindern.
 
 ### Technische Überlegungen
 
@@ -269,7 +269,7 @@ Geführte Konversationsanalysen verbessern die Startraten für Produktanwendunge
 
 ### Implementieren
 
-Verwenden Sie das [Brand Concierge Conversational Experience](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md)-Muster. Dieser Ansatz stellt die Product Advisor Agent anhand der genehmigten Produktinhaltsbibliothek und Wissensdatenbank bereit und nutzt AEP Agent Orchestrator- und Echtzeit-Kundenprofildaten, um Kunden mithilfe eines Dialogfelds, das auf markengesteuerten, durch die Einhaltung überprüften Inhalten basiert, zu geeigneten Produkten zu führen. Dies ist das richtige Muster, wenn das Ziel eine interaktive, interaktive, interaktive, dialogorientierte Ermittlung ist, die Kunden dabei hilft, Finanzprodukte zu verstehen und selbst auszuwählen. Dies unterscheidet sich von ereignisgesteuertem Messaging, das einseitig ist und auf diskrete Kontoereignisse reagiert, und von personalisierten Web-Erlebnissen, die Produktinhalte passiv darstellen, ohne Kunden in einen qualifizierten Dialog einzubinden. Dies erfordert die Konfiguration von AEP Agent Orchestrator und Brand Governance.
+Verwenden Sie das Muster [Brand Concierge Conversational Experience](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Dieser Ansatz stellt die Product Advisor Agent anhand der genehmigten Produktinhaltsbibliothek und Wissensdatenbank bereit und nutzt AEP Agent Orchestrator- und Echtzeit-Kundenprofildaten, um Kunden mithilfe eines Dialogfelds, das auf markengesteuerten, durch die Einhaltung überprüften Inhalten basiert, zu geeigneten Produkten zu führen. Dies ist das richtige Muster, wenn das Ziel eine interaktive, interaktive, interaktive, dialogorientierte Ermittlung ist, die Kunden dabei hilft, Finanzprodukte zu verstehen und selbst auszuwählen. Dies unterscheidet sich von ereignisgesteuertem Messaging, das einseitig ist und auf diskrete Kontoereignisse reagiert, und von personalisierten Web-Erlebnissen, die Produktinhalte passiv darstellen, ohne Kunden in einen qualifizierten Dialog einzubinden. Dies erfordert die Konfiguration von AEP Agent Orchestrator und Brand Governance.
 
 ### Technische Überlegungen
 
@@ -289,7 +289,7 @@ Wenn Sie genau verstehen, wo Bewerber digitale Flüsse aufgeben und welche Verha
 
 ### Implementieren
 
-Verwenden Sie das [Muster Customer Analytics &amp; Insight Generation](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md) . Dieser Ansatz verbindet digitale Verhaltensdaten, CRM-Datensätze und Produktereignis-Streams mit Customer Journey Analytics, wo Fallout-Visualisierungen Abbruchschritte identifizieren und Unterschiede bei der Kohortenanalyse-Oberflächen-Bindung über Produktlinien und Akquise-Segmente hinweg aufzeigen. Dies ist das richtige Muster, wenn es darum geht, zu verstehen und zu diagnostizieren - zu analysieren, wo die Journey versagen und was die Abreibung antreibt - anstatt eine Audience für Unterdrückung zu aktivieren oder eine Retentionsmeldung auszulösen.
+Verwenden Sie das Muster [Customer Analytics und Insight Generation](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Dieser Ansatz verbindet digitale Verhaltensdaten, CRM-Datensätze und Produktereignis-Streams mit Customer Journey Analytics, wo Fallout-Visualisierungen Abbruchschritte identifizieren und Unterschiede bei der Kohortenanalyse-Oberflächen-Bindung über Produktlinien und Akquise-Segmente hinweg aufzeigen. Dies ist das richtige Muster, wenn es darum geht, zu verstehen und zu diagnostizieren - zu analysieren, wo die Journey versagen und was die Abreibung antreibt - anstatt eine Audience für Unterdrückung zu aktivieren oder eine Retentionsmeldung auszulösen.
 
 ### Technische Überlegungen
 
@@ -328,7 +328,7 @@ Finanzdienstleister mit Cross-Channel Journey Analytics verkürzen die Time-to-i
 
 ### Implementieren
 
-Verwenden Sie das Muster [Kundenanalyse und Insight-Generierung](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md) um Ereignis-Streams aus allen digitalen und Offline-Kanälen zu einem einheitlichen Analysedatensatz zusammenzufügen und dann Arbeitsbereich-Visualisierungen zu erstellen, die Journey-Flüsse, funnel-Abbrüche und Attributionsmodelle verfügbar machen. Dies ist das richtige Muster, wenn die Hauptanforderung nicht die Echtzeit-Aktivierung, sondern analytische insight und Visualisierung ist. Die Daten werden für Entscheidungen verwendet, anstatt für kundenorientierte Trigger-Aktionen.
+Verwenden Sie das Muster aus [Customer Analytics und Insight Generation](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md), um Ereignis-Streams aus allen digitalen und Offline-Kanälen zu einem einheitlichen Analysedatensatz zusammenzufügen, und erstellen Sie dann Workspace-Visualisierungen, die Journey-Flüsse, funnel-Abbrüche und Attributionsmodelle verfügbar machen. Dies ist das richtige Muster, wenn die Hauptanforderung nicht die Echtzeit-Aktivierung, sondern analytische insight und Visualisierung ist. Die Daten werden für Entscheidungen verwendet, anstatt für kundenorientierte Trigger-Aktionen.
 
 ### Technische Überlegungen
 

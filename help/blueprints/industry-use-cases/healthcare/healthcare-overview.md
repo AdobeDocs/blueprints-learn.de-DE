@@ -32,7 +32,7 @@ Unternehmen, die automatisierte Terminerinnerungen implementieren, sehen messbar
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Terminerstellung und Aktualisierungsereignisse aus dem Terminplanungssystem dienen als natürliche Trigger für zeitnahe, relevante Erinnerungsnachrichten. Dies ist das richtige Muster, wenn ein diskretes Terminereignis der Trigger ist und die erforderliche Reaktion eine einzige, zeitkritische Benachrichtigung ist - anstelle einer anhaltenden Interaktionssequenz, da Patienten eine sofortige Bestätigung ohne nachfolgende Schritte benötigen.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Terminerstellung und Aktualisierungsereignisse aus dem Terminplanungssystem dienen als natürliche Trigger für zeitnahe, relevante Erinnerungsnachrichten. Dies ist das richtige Muster, wenn ein diskretes Terminereignis der Trigger ist und die erforderliche Reaktion eine einzige, zeitkritische Benachrichtigung ist - anstelle einer anhaltenden Interaktionssequenz, da Patienten eine sofortige Bestätigung ohne nachfolgende Schritte benötigen.
 
 ### Technische Überlegungen
 
@@ -52,7 +52,7 @@ Personalisierte Kampagnen zur Einhaltung von Medikamenten tragen dazu bei, die E
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Die Einhaltung der Medikation erfordert einen anhaltenden Multi-Touch-Ansatz mit eskalierenden Erinnerungen, Touchpoints zur Aufklärung und Follow-up-Check-ins im Verlauf eines Behandlungsplans. Dies ist das richtige Muster, da das Medikamentenmanagement einen sequenziellen Fluss mit mehreren Nachrichten über Tage oder Wochen mit bedingter Verzweigung basierend auf Nachfüllereignissen und Interaktionssignalen erfordert - eine einzelne ausgelöste Nachricht kann die Abhängigkeitslogik zwischen Bildungsschritten und Eskalationspfaden nicht berücksichtigen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Die Einhaltung der Medikation erfordert einen anhaltenden Multi-Touch-Ansatz mit eskalierenden Erinnerungen, Touchpoints zur Aufklärung und Follow-up-Check-ins im Verlauf eines Behandlungsplans. Dies ist das richtige Muster, da das Medikamentenmanagement einen sequenziellen Fluss mit mehreren Nachrichten über Tage oder Wochen mit bedingter Verzweigung basierend auf Nachfüllereignissen und Interaktionssignalen erfordert - eine einzelne ausgelöste Nachricht kann die Abhängigkeitslogik zwischen Bildungsschritten und Eskalationspfaden nicht berücksichtigen.
 
 ### Technische Überlegungen
 
@@ -72,7 +72,7 @@ Proaktive Präventionsarbeit führt zu besseren Abschlussraten in der Präventiv
 
 ### Implementieren
 
-Verwenden Sie das [Aktivierungsmuster für ausgehende Nachrichten &#x200B;](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md) Batch. Erinnerungen zur Vorsorge werden am besten über geplante Batch-Kampagnen bereitgestellt, die die Eignung des Patienten regelmäßig anhand klinischer Richtlinien bewerten. Dies ist das richtige Muster, wenn die Zielgruppe durch klinische Richtlinienkriterien vordefiniert ist, der Bereitstellungszeitpunkt eher in einem regelmäßigen Rhythmus als ereignisgesteuert geplant wird und keine Verzweigung oder Entscheidung in Echtzeit erforderlich ist.
+Verwenden Sie das Muster für die Aktivierung [ausgehender Batch-Nachrichten](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md). Erinnerungen zur Vorsorge werden am besten über geplante Batch-Kampagnen bereitgestellt, die die Eignung des Patienten regelmäßig anhand klinischer Richtlinien bewerten. Dies ist das richtige Muster, wenn die Zielgruppe durch klinische Richtlinienkriterien vordefiniert ist, der Bereitstellungszeitpunkt eher in einem regelmäßigen Rhythmus als ereignisgesteuert geplant wird und keine Verzweigung oder Entscheidung in Echtzeit erforderlich ist.
 
 ### Technische Überlegungen
 
@@ -92,7 +92,7 @@ Automatisierte Follow-up-Kampagnen nach der Visite führen zu besseren Antwortra
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Besuchsabschlussereignisse aus dem elektronischen Patientendatensystem bieten einen natürlichen, zeitnahen Trigger für die Nachfolgekommunikation, die auf den jeweiligen Begegnungstyp zugeschnitten ist. Dies ist das richtige Muster, wenn ein diskretes Besuchsereignis der Trigger ist und die erforderliche Antwort eine sofortige Nachbereitung ist, die auf den jeweiligen Begegnungstyp zugeschnitten ist - und nicht auf eine mehrstufige Sequenz, da jeder Besuch seinen eigenen unabhängigen Nachverfolgungsbedarf erzeugt.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Besuchsabschlussereignisse aus dem elektronischen Patientendatensystem bieten einen natürlichen, zeitnahen Trigger für die Nachfolgekommunikation, die auf den jeweiligen Begegnungstyp zugeschnitten ist. Dies ist das richtige Muster, wenn ein diskretes Besuchsereignis der Trigger ist und die erforderliche Antwort eine sofortige Nachbereitung ist, die auf den jeweiligen Begegnungstyp zugeschnitten ist - und nicht auf eine mehrstufige Sequenz, da jeder Besuch seinen eigenen unabhängigen Nachverfolgungsbedarf erzeugt.
 
 ### Technische Überlegungen
 
@@ -112,7 +112,7 @@ Automatisiertes Onboarding neuer Journey für Patienten trägt dazu bei, die Por
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Das Onboarding von Patienten ist ein von Natur aus sequenzieller, mehrstufiger Prozess, bei dem jede Kommunikation auf der vorherigen aufbaut und sich daran anpasst, ob der Patient wichtige Aktionen abgeschlossen hat. Dies ist das richtige Muster, da das Onboarding einen sequenziellen, abhängigen Fluss über mehrere Tage mit Verzweigungen basierend auf Patientenaktionen (Portalaktivierung, Formularvervollständigung) erfordert - ein einzelner Nachrichten- oder Batch-Ansatz kann die Interdependenzen zwischen den Schritten nicht berücksichtigen oder sich an den progressiven Abschluss anpassen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Das Onboarding von Patienten ist ein von Natur aus sequenzieller, mehrstufiger Prozess, bei dem jede Kommunikation auf der vorherigen aufbaut und sich daran anpasst, ob der Patient wichtige Aktionen abgeschlossen hat. Dies ist das richtige Muster, da das Onboarding einen sequenziellen, abhängigen Fluss über mehrere Tage mit Verzweigungen basierend auf Patientenaktionen (Portalaktivierung, Formularvervollständigung) erfordert - ein einzelner Nachrichten- oder Batch-Ansatz kann die Interdependenzen zwischen den Schritten nicht berücksichtigen oder sich an den progressiven Abschluss anpassen.
 
 ### Technische Überlegungen
 
@@ -132,7 +132,7 @@ Durch die Bereitstellung personalisierter Gesundheitsinhalte werden höhere Inte
 
 ### Implementieren
 
-Verwenden Sie das [Cross-Channel Journey mit Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster. Die Bereitstellung von Gesundheitsinhalten profitiert von der Echtzeit-Entscheidungsfindung , die den relevantesten Inhalt für jeden Patienten basierend auf seinen Bedingungen, Vorlieben und vergangenen Interaktionen auswählt, die über seinen bevorzugten Kanal bereitgestellt werden. Dies ist das richtige Muster, wenn bei der Inhaltsauswahl die Patientenbedingungen, Einverständnisvoreinstellungen und Kanalvoreinstellungen berücksichtigt werden müssen, während eine doppelte oder ermüdende Bereitstellung verhindert werden muss - eine mehrstufige Orchestrierung allein bietet nicht die Echtzeit-Entscheidungsebene, die erforderlich ist, um dynamische Inhaltsinventare an die individuellen Bedürfnisse des Patienten anzupassen.
+Verwenden Sie das Muster [Cross-Channel Journey mit Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md). Die Bereitstellung von Gesundheitsinhalten profitiert von der Echtzeit-Entscheidungsfindung , die den relevantesten Inhalt für jeden Patienten basierend auf seinen Bedingungen, Vorlieben und vergangenen Interaktionen auswählt, die über seinen bevorzugten Kanal bereitgestellt werden. Dies ist das richtige Muster, wenn bei der Inhaltsauswahl die Patientenbedingungen, Einverständnisvoreinstellungen und Kanalvoreinstellungen berücksichtigt werden müssen, während eine doppelte oder ermüdende Bereitstellung verhindert werden muss - eine mehrstufige Orchestrierung allein bietet nicht die Echtzeit-Entscheidungsebene, die erforderlich ist, um dynamische Inhaltsinventare an die individuellen Bedürfnisse des Patienten anzupassen.
 
 ### Technische Überlegungen
 
@@ -152,7 +152,7 @@ Automatisierte Benachrichtigungen zu Laborergebnissen tragen dazu bei, höhere E
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Die Verfügbarkeit von Laborergebnissen ist ein diskretes Ereignis, das eine sofortige, einmalige Benachrichtigung über den bevorzugten Kanal des Patienten erfordert. Dies ist das richtige Muster, wenn ein diskretes Laborergebnisereignis der Trigger ist und die erforderliche Reaktion eine einzige, sofortige Benachrichtigung ist - anstelle einer Sequenz mit mehreren Nachrichten, da die Patienten einen sofortigen Alarm benötigen, um ihr Portal ohne zusätzliche Folgenachrichten zu überprüfen.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Die Verfügbarkeit von Laborergebnissen ist ein diskretes Ereignis, das eine sofortige, einmalige Benachrichtigung über den bevorzugten Kanal des Patienten erfordert. Dies ist das richtige Muster, wenn ein diskretes Laborergebnisereignis der Trigger ist und die erforderliche Reaktion eine einzige, sofortige Benachrichtigung ist - anstelle einer Sequenz mit mehreren Nachrichten, da die Patienten einen sofortigen Alarm benötigen, um ihr Portal ohne zusätzliche Folgenachrichten zu überprüfen.
 
 ### Technische Überlegungen
 
@@ -164,7 +164,7 @@ Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-pa
 
 ## Überprüfung des Versicherungsschutzes
 
-Proaktive Verifizierung und Kommunikation der Informationen zum Versicherungsschutz mit den Patienten vor deren Termin, um Überraschungen bei der Abrechnung zu vermeiden und das allgemeine Patientenerlebnis zu verbessern. Klare Kommunikation im Voraus schafft Vertrauen und verringert Streitigkeiten über die Abrechnung nach einem Besuch.
+Proaktive Verifizierung und Kommunikation der Informationen zum Versicherungsschutz mit den Patienten vor deren Termin, um Überraschungen bei der Abrechnung zu reduzieren und das allgemeine Patientenerlebnis zu verbessern. Klare Kommunikation im Voraus schafft Vertrauen und verringert Streitigkeiten über die Abrechnung nach einem Besuch.
 
 ### Auswirkung auf den Betrieb
 
@@ -172,7 +172,7 @@ Die proaktive Überprüfung des Versicherungsschutzes führt zu besseren Bestät
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Termintermine dienen als Trigger, um eine Abdeckungsprüfung einzuleiten und dem Patienten vor dem Besuch Ergebnisse zu kommunizieren. Dies ist das richtige Muster, wenn ein diskretes Terminplanungsereignis der Trigger ist und die erforderliche Reaktion eine einzige, zeitkritische Benachrichtigung über die Abdeckung ist - anstelle einer mehrstufigen Interaktionssequenz, da der Patient vor seinem Termin eine eindeutige Nachricht benötigt.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Termintermine dienen als Trigger, um eine Abdeckungsprüfung einzuleiten und dem Patienten vor dem Besuch Ergebnisse zu kommunizieren. Dies ist das richtige Muster, wenn ein diskretes Terminplanungsereignis der Trigger ist und die erforderliche Reaktion eine einzige, zeitkritische Benachrichtigung über die Abdeckung ist - anstelle einer mehrstufigen Interaktionssequenz, da der Patient vor seinem Termin eine eindeutige Nachricht benötigt.
 
 ### Technische Überlegungen
 
@@ -192,7 +192,7 @@ Personalisierte Erinnerungen zu Terminen im Telehealth-Bereich helfen dabei, die
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Terminplanungsereignisse für Telemedizintermine bieten einen natürlichen Trigger für rechtzeitige Erinnerungen, die Verbindungsdetails und Anleitungen zur Vorbereitung enthalten. Dies ist das richtige Muster, wenn ein diskretes Telemedizintereignis der Trigger ist und die erforderliche Reaktion eine einzige, sofortige Erinnerung mit technischer Anleitung ist - und nicht eine mehrstufige Abfolge, da Patienten klare Anweisungen vor der Verabredung benötigen, ohne dass eine nachfolgende Meldung erfolgt.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Terminplanungsereignisse für Telemedizintermine bieten einen natürlichen Trigger für rechtzeitige Erinnerungen, die Verbindungsdetails und Anleitungen zur Vorbereitung enthalten. Dies ist das richtige Muster, wenn ein diskretes Telemedizintereignis der Trigger ist und die erforderliche Reaktion eine einzige, sofortige Erinnerung mit technischer Anleitung ist - und nicht eine mehrstufige Abfolge, da Patienten klare Anweisungen vor der Verabredung benötigen, ohne dass eine nachfolgende Meldung erfolgt.
 
 ### Technische Überlegungen
 
@@ -212,7 +212,7 @@ Personalisierte Kampagnen zur Interaktion mit Wellness-Programmen führen zu hö
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Wellness-Programme sind nachhaltige Interaktionserlebnisse mit mehreren Meilensteinen, Herausforderungen und Belohnungs-Touchpoints, für die eine adaptive Orchestrierung auf der Grundlage der Patientenbeteiligung und des Fortschritts erforderlich ist. Dies ist das richtige Muster, da Wellness-Programme einen sequenziellen Fluss mit mehreren Nachrichten über einen längeren Zeitraum mit bedingter Verzweigung basierend auf Teilnahme-Meilensteinen und Interaktionsmustern erfordern - ereignisgesteuertes Messaging kann die nachhaltige, adaptive Orchestrierung nicht bewältigen, die erforderlich ist, um Herausforderungen und Belohnungen auf der Grundlage der kontinuierlichen Fortschrittsverfolgung anzupassen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Wellness-Programme sind nachhaltige Interaktionserlebnisse mit mehreren Meilensteinen, Herausforderungen und Belohnungs-Touchpoints, für die eine adaptive Orchestrierung auf der Grundlage der Patientenbeteiligung und des Fortschritts erforderlich ist. Dies ist das richtige Muster, da Wellness-Programme einen sequenziellen Fluss mit mehreren Nachrichten über einen längeren Zeitraum mit bedingter Verzweigung basierend auf Teilnahme-Meilensteinen und Interaktionsmustern erfordern - ereignisgesteuertes Messaging kann die nachhaltige, adaptive Orchestrierung nicht bewältigen, die erforderlich ist, um Herausforderungen und Belohnungen auf der Grundlage der kontinuierlichen Fortschrittsverfolgung anzupassen.
 
 ### Technische Überlegungen
 
@@ -232,7 +232,7 @@ Eine effektive Koordinationskommunikation zwischen Betreuungsteams führt zu ein
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Die Koordination des Betreuungsteams umfasst mehrere Stakeholder und fortlaufende Kommunikationsflüsse, die sich auf der Grundlage von Meilensteinen des Behandlungsplans, Änderungen des Patientenstatus und Maßnahmen des Anbieters anpassen müssen. Dies ist das richtige Muster, da die Koordinierung der Versorgung adaptive, mehrstufige Messaging-Flüsse erfordert, die sich auf der Grundlage von Meilensteinen des Behandlungsplans und Anbieteraktionen über mehrere Stakeholder hinweg verzweigen - eine einzige Nachricht oder ein einfacheres Muster kann nicht die komplexen gegenseitigen Abhängigkeiten und rollenbasierten Weiterleitungen von Nachrichten berücksichtigen, die für klinische Teams erforderlich sind.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Die Koordination des Betreuungsteams umfasst mehrere Stakeholder und fortlaufende Kommunikationsflüsse, die sich auf der Grundlage von Meilensteinen des Behandlungsplans, Änderungen des Patientenstatus und Maßnahmen des Anbieters anpassen müssen. Dies ist das richtige Muster, da die Koordinierung der Versorgung adaptive, mehrstufige Messaging-Flüsse erfordert, die sich auf der Grundlage von Meilensteinen des Behandlungsplans und Anbieteraktionen über mehrere Stakeholder hinweg verzweigen - eine einzige Nachricht oder ein einfacheres Muster kann nicht die komplexen gegenseitigen Abhängigkeiten und rollenbasierten Weiterleitungen von Nachrichten berücksichtigen, die für klinische Teams erforderlich sind.
 
 ### Technische Überlegungen
 
@@ -252,12 +252,12 @@ Wenn man weiß, wo Patienten die Versorgungswege abbrechen und welche Mitglieder
 
 ### Implementieren
 
-Verwenden Sie das [Muster Customer Analytics &amp; Insight Generation](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md) . Dieser Ansatz verbindet Web- und Portal-Verhaltensdaten, Termindatensätze und Pflegeanfragedaten mit Customer Journey Analytics, wo die Fallout-Analyse den Abbruch bei jedem Zeitplan- oder Pflegeschritt misst und die Kohortenanalyse identifiziert, welche Mitgliedersegmente die niedrigsten Pflege-Compliance-Raten haben. Wenn das Ziel in der Generierung und Populationsanalyse von insight besteht, ist dies das richtige Muster - zu verstehen, wo die Journey aufbrechen und wer am meisten gefährdet ist - anstatt eine Kontaktaufnahme auszulösen oder eine Unterdrückungsliste zu aktivieren.
+Verwenden Sie das Muster [Customer Analytics und Insight Generation](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Dieser Ansatz verbindet Web- und Portal-Verhaltensdaten, Termindatensätze und Pflegeanfragedaten mit Customer Journey Analytics, wo die Fallout-Analyse den Abbruch bei jedem Zeitplan- oder Pflegeschritt misst und die Kohortenanalyse identifiziert, welche Mitgliedersegmente die niedrigsten Pflege-Compliance-Raten haben. Wenn das Ziel in der Generierung und Populationsanalyse von insight besteht, ist dies das richtige Muster - zu verstehen, wo die Journey aufbrechen und wer am meisten gefährdet ist - anstatt eine Kontaktaufnahme auszulösen oder eine Unterdrückungsliste zu aktivieren.
 
 ### Technische Überlegungen
 
 - Termins- und Anspruchsdaten aus klinischen Systemen müssen vor der Aufnahme in AEP HIPAA-konformen XDM-Schemata zugeordnet werden. Außerdem müssen Datennutzungskennzeichnungen angewendet werden, um den Zugriff auf geschützte Gesundheitsinformationen in CJA-Datenansichten zu beschränken.
-- Patienten- oder Mitgliedsidentifikatoren im Web-Portal, im Zeitplansystem und in der EHR müssen in eine konsistente Personen-ID in der CJA-Verbindung aufgelöst werden, um eine kohärente systemübergreifende Journey-Ansicht zu erstellen, ohne Einzelpersonen zu duplizieren.
+- Patienten- oder Abonnenten-IDs im Web-Portal, im Zeitplansystem und in der EHR müssen zu einer konsistenten Personen-ID in der CJA-Verbindung aufgelöst werden, um eine kohärente systemübergreifende Journey-Ansicht zu erstellen, ohne Einzelpersonen zu duplizieren.
 - Die Pflegelückenanalyse erfordert Suchdatensätze, die klinische Richtliniendefinitionen codieren - z. B. empfohlene Vorsorgeintervalle nach Alter und Zustand -, damit aus CJA abgeleitete Felder Mitglieder kennzeichnen können, die die empfohlene Behandlung nicht innerhalb des Richtlinienfensters abgeschlossen haben.
 - Planung Die funnel-Analyse sollte sowohl abgeschlossene als auch abgebrochene Planungssitzungen erfassen, einschließlich Ausgangspunkte in mehrstufigen Planungsflüssen, damit Reibungspunkte auf Schrittebene und nicht als aggregierte Abbruchraten sichtbar sind.
 
@@ -272,7 +272,7 @@ Die Personalisierung des Patientenportalerlebnisses auf der Grundlage des Intera
 
 ### Implementieren
 
-Verwenden Sie das [Verhaltens-](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md)). In-Session-Verhaltenssignalen aus dem authentifizierten Portal - einschließlich Seitenansichten der Inhalte, Nutzung von Gesundheitstools, Interaktion mit FAQ-Themen und Terminplanung - wird ein Empfehlungsmodell trainiert, das die relevantesten Ressourcen für jeden Patienten basierend auf dem, was er aktiv untersucht, aufzeigt, ohne dass klinische Daten als Eingabe erforderlich sind. Dies ist das richtige Muster, wenn die Personalisierung durch implizite Verhaltenssignale innerhalb einer authentifizierten Sitzung gesteuert wird und das Ziel das Ranking der Relevanz eines Inhalts und eines Ressourcenkatalogs ist - anstelle einer geregelten Eignungsentscheidung, die besser geeignet ist, wenn klinische Kriterien bewerten müssen, was ein Patient sieht.
+Verwenden Sie das Muster der [Verhaltensempfehlung](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). In-Session-Verhaltenssignalen aus dem authentifizierten Portal - einschließlich Seitenansichten der Inhalte, Nutzung von Gesundheitstools, Interaktion mit FAQ-Themen und Terminplanung - wird ein Empfehlungsmodell trainiert, das die relevantesten Ressourcen für jeden Patienten basierend auf dem, was er aktiv untersucht, aufzeigt, ohne dass klinische Daten als Eingabe erforderlich sind. Dies ist das richtige Muster, wenn die Personalisierung durch implizite Verhaltenssignale innerhalb einer authentifizierten Sitzung gesteuert wird und das Ziel das Ranking der Relevanz eines Inhalts und eines Ressourcenkatalogs ist - anstelle einer geregelten Eignungsentscheidung, die besser geeignet ist, wenn klinische Kriterien bewerten müssen, was ein Patient sieht.
 
 ### Technische Überlegungen
 
@@ -291,7 +291,7 @@ Gesundheitsorganisationen mit automatisierten Erinnerungsprogrammen für Termine
 
 ### Implementieren
 
-Verwenden Sie das [Ereignisgesteuerte Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster, um auf Terminplanungsereignisse mit zeitnahen, personalisierten Erinnerungen zu reagieren, die in optimalen Intervallen vor dem Termindatum stattfinden. Dies ist das richtige Muster, wenn die Kommunikation durch ein bestimmtes Patienteninteraktionsereignis ausgelöst wird und die Reaktion eine zeitabhängige, individualisierte Nachricht ist - und keine mehrwöchige Pflegesequenz oder komplexe Angebotsauswahl.
+Verwenden Sie das Muster [Ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md), um auf Terminplanungsereignisse mit zeitnahen, personalisierten Erinnerungen zu reagieren, die in optimalen Intervallen vor dem Termindatum stattfinden. Dies ist das richtige Muster, wenn die Kommunikation durch ein bestimmtes Patienteninteraktionsereignis ausgelöst wird und die Reaktion eine zeitabhängige, individualisierte Nachricht ist - und keine mehrwöchige Pflegesequenz oder komplexe Angebotsauswahl.
 
 ### Technische Überlegungen
 

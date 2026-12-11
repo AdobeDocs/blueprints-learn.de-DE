@@ -29,7 +29,7 @@ curl -X POST 'https://ims-na1.adobelogin.com/ims/token/v3?client_id={CLIENT_ID}'
 
 >[!NOTE]
 >
->Erfahren Sie mehr über den e2e-Prozess zum Erstellen des Entwicklerprojekts mit OAuth-Server-zu-Server-Anmeldeinformationen [hier](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation/#generate-access-tokens). Für das Bootcamp wird dieser Schritt absichtlich vereinfacht.
+>Weitere Informationen zum e2e-Prozess zum Erstellen des Entwicklerprojekts mit OAuth-Server-zu-Server-Anmeldeinformationen [hier](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation/#generate-access-tokens). Für das Bootcamp wird dieser Schritt absichtlich vereinfacht.
 
 
 
@@ -37,23 +37,23 @@ curl -X POST 'https://ims-na1.adobelogin.com/ims/token/v3?client_id={CLIENT_ID}'
 
 Jede Anfrage an einen Adobe-Service muss das Zugriffstoken in der Autorisierungs-Kopfzeile zusammen mit dem Client-Geheimnis enthalten, das bei der Erstellung des Entwicklerprojekts generiert wurde. Darüber hinaus benötigen Experience Platform und die zugehörigen Programme bei jeder Anfrage zwei weitere Header-Parameter.
 
-- `x-gw-ims-org-id` - Dieser Parameter gibt den `IMS Org` an, zu dem die Anfrage gehört, und stellt sicher, dass die Verarbeitung der Anfragen in die entsprechende SaaS-Umgebung aufgelöst wird
+- `x-gw-ims-org-id` - Dieser Parameter gibt die `IMS Org` an, zu der die Anfrage gehört, und stellt sicher, dass die Verarbeitung der Anfragen in die entsprechende SaaS-Umgebung aufgelöst wird
 - `x-sandbox-name` - Dieser Parameter gibt an, welche Sandbox die Anfrage in der Experience Platform verarbeiten soll
 
 Nachdem Sie nun ein wenig darüber wissen, wie Adobe seine APIs sichert und was für die Zusammenarbeit mit ihnen erforderlich ist, verwenden Sie sie jetzt.
 
 >[!CAUTION]
 >
->Wenn Sie den `x-sandbox-name` nicht angeben, schlägt die Anfrage nicht fehl. Stattdessen wird die Anfrage standardmäßig in die `default`-Sandbox übertragen, die automatisch mit jeder Experience Platform-Umgebung bereitgestellt wird
+>Wenn Sie den Parameter `x-sandbox-name` nicht angeben, schlägt die Anfrage nicht fehl. Stattdessen wird die Anfrage standardmäßig in die Sandbox `default` verschoben, die automatisch mit jeder Experience Platform-Umgebung bereitgestellt wird
 
 >[!NOTE]
 >
->Dieses Bootcamp enthält ein Entwicklerprojekt und eine Postman-Umgebungsdatei mit allen notwendigen Werten, um ein `access_token` anzufordern. Diese Umgebungsdatei haben Sie in den vorherigen Schritten des Labors hochgeladen
+>Dieses Bootcamp enthält ein Entwicklerprojekt und eine Postman-Umgebungsdatei mit allen erforderlichen Werten, um eine `access_token` anzufordern. Diese Umgebungsdatei haben Sie in den vorherigen Schritten des Labors hochgeladen
 
 ## Mit Postman authentifizieren
 
 1. Starten Sie Postman, navigieren Sie zum Verzeichnis mit dem Titel `IMS Authenticate` und öffnen Sie die Anfrage durch Klicken darauf
-1. Als Nächstes sehen Sie in der oberen rechten Ecke von Postman ein Dropdown-Menü Umgebung . Wählen Sie die `AEP Bootcamp` aus der Dropdown-Liste aus
+1. Als Nächstes sehen Sie in der oberen rechten Ecke von Postman ein Dropdown-Menü Umgebung . Select der Umgebung `AEP Bootcamp` aus der Dropdown-Liste
 1. Führen Sie nun den Aufruf aus, indem Sie auf die Schaltfläche „Senden“ klicken
 
 ![Postman-Anfrage nach dem Senden des IMS-Authentifizierungsaufrufs zum Generieren eines Zugriffs-Tokens](assets/access-token-execute-ims-authenticate-request.png)
@@ -74,11 +74,11 @@ Erfolgreiche Antwort
 }
 ```
 
-`token_type` - ist immer vom Typ Träger
+`token_type` - ist immer vom Typ Bearer
 
-`access_token` - Prüft die Autorisierung und ist in der Autorisierungskopfzeile aller API-Aufrufe erforderlich
+`access_token` - beweist die Autorisierung und ist in der Autorisierungskopfzeile aller API-Aufrufe erforderlich
 
-`expires_in` - Millisekunden, bis das Zugriffstoken abläuft (heute 24-stündiger Gültigkeitszeitraum)
+`expires_in` - Millisekunden, bis das Zugriffs-Token abläuft (Gültigkeitszeitraum von heute 24 Stunden)
 
 >[!SUCCESS]
 >
@@ -90,7 +90,7 @@ Erfolgreiche Antwort
 
 ### Ungültiges Token
 
-Dieser Fehler tritt auf, wenn die `private_key` in Ihrer Umgebungsdatei fehlerhaft oder nicht mehr gültig ist. Wenn dieser Fehler angezeigt wird, müssen Sie den gesamten Schlüssel einschließlich der Zeilenumbrüche kopiert haben
+Dieser Fehler tritt auf, wenn die Datei `private_key` in Ihrer Umgebung fehlerhaft oder nicht mehr gültig ist. Wenn dieser Fehler angezeigt wird, müssen Sie den gesamten Schlüssel einschließlich der Zeilenumbrüche kopiert haben
 
 Beispiel:
 
@@ -112,10 +112,10 @@ some uber long varchar set is here
 
 Dieser Fehler tritt auf, wenn Sie vergessen haben, Ihre Postman-Umgebung aus der Dropdown-Liste festzulegen
 
-![IMS_ORG nicht in aktiver Umgebung gefunden - Fehler, wenn keine Postman-Umgebung ausgewählt ist](assets/access-token-forgot-to-select-postman-environment.png)
+Fehler ![IMS_ORG nicht in aktiver Umgebung gefunden, wenn keine Postman-Umgebung ausgewählt ist](assets/access-token-forgot-to-select-postman-environment.png)
 
 >[!NOTE]
 >
 >Vergessen Sie nicht, beim Ausführen von API-Aufrufen Ihre Postman-Umgebung einzurichten
 >
->![Auswählen der AEP Bootcamp-Umgebung aus der Dropdown-Liste &quot;Postman-Umgebung“](assets/access-token-set-postman-environment.png)
+>![Auswählen der AEP-Bootcamp-Umgebung aus der Dropdown-Liste &quot;Postman-Umgebung“](assets/access-token-set-postman-environment.png)

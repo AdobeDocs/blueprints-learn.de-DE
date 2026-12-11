@@ -29,7 +29,7 @@ Einzelhändler sehen verbesserte Clickthrough- und Konversionsraten, wenn sie pe
 
 ### Implementieren
 
-Verwenden Sie das [Verhaltens-](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md)). Dieser Ansatz nutzt KI-gesteuerte Empfehlungsmodelle, die kontinuierlich aus Kundeninteraktionen lernen, um für jede Person die relevantesten Produkte zu ermitteln. Dies ist das richtige Muster, wenn der Elementsatz groß ist und sich ständig ändert und die Auswahl von der Verhaltensauffinität gesteuert wird - und nicht von einem begrenzten Satz von Angeboten, die von Eignungsregeln geregelt werden.
+Verwenden Sie das Muster der [Verhaltensempfehlung](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Dieser Ansatz nutzt KI-gesteuerte Empfehlungsmodelle, die kontinuierlich aus Kundeninteraktionen lernen, um für jede Person die relevantesten Produkte zu ermitteln. Dies ist das richtige Muster, wenn der Elementsatz groß ist und sich ständig ändert und die Auswahl von der Verhaltensauffinität gesteuert wird - und nicht von einem begrenzten Satz von Angeboten, die von Eignungsregeln geregelt werden.
 
 ### Technische Überlegungen
 
@@ -41,7 +41,7 @@ Verwenden Sie das [Verhaltens-](/help/blueprints/use-case-patterns/personalizati
 
 ## Inventarbasierte Dringlichkeitskampagnen
 
-Trigger-Echtzeitwarnungen und -kampagnen, wenn der Produktbestand niedrig ist, wodurch eine Dringlichkeit entsteht und zum sofortigen Kauf ermutigt wird. Kunden, die sehen, dass nur noch wenige Artikel übrig sind, sind motiviert, schnell zu handeln, anstatt ihre Entscheidung zu verzögern.
+Trigger-Echtzeit-Warnhinweise und -Kampagnen bei niedrigem Produktbestand, wodurch die Dringlichkeit erhöht und zum sofortigen Kauf ermutigt wird. Kunden, die sehen, dass nur noch wenige Artikel übrig sind, sind motiviert, schnell zu handeln, anstatt ihre Entscheidung zu verzögern.
 
 ### Auswirkung auf den Betrieb
 
@@ -49,7 +49,7 @@ Dringlichkeitskampagnen mit geringem Bestand fördern eine verbesserte Konversio
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Dieser Ansatz reagiert auf Inventarschwellenwertereignisse und aktiviert automatisch die Dringlichkeitsnachrichten, wenn die Lagerbestände unter definierte Grenzwerte fallen. Dies ist das richtige Muster, wenn der Trigger eher ein Systemereignis als ein Kundenverhalten ist und die erforderliche Kommunikation sofort und reaktiv erfolgt und keine nachhaltige Nurture-Sequenz ist.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Dieser Ansatz reagiert auf Inventarschwellenwertereignisse und aktiviert automatisch die Dringlichkeitsnachrichten, wenn die Lagerbestände unter definierte Grenzwerte fallen. Dies ist das richtige Muster, wenn der Trigger eher ein Systemereignis als ein Kundenverhalten ist und die erforderliche Kommunikation sofort und reaktiv erfolgt und keine nachhaltige Nurture-Sequenz ist.
 
 ### Technische Überlegungen
 
@@ -68,7 +68,7 @@ Gut ausgeführte Crosssell- und Upsell-Strategien erhöhen den durchschnittliche
 
 ### Implementieren
 
-Verwenden Sie das Muster {0[&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md)Offer Decisioning}. Dieser Ansatz verwendet eine zentralisierte Entscheidungslogik, um alle verfügbaren Angebote zu bewerten und die beste Crosssell- oder Upsell-Option für jeden Kunden und Kontext auszuwählen. Dies ist das richtige Muster, wenn bei der Angebotsauswahl Gewinnspannen, Lagerverfügbarkeit und Produktbeziehungsregeln berücksichtigt werden müssen - geschäftliche Einschränkungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur eine Rangliste der verhaltensbezogenen Affinität zu erstellen.
+Verwenden Sie das Muster [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). Dieser Ansatz verwendet eine zentralisierte Entscheidungslogik, um alle verfügbaren Angebote zu bewerten und die beste Crosssell- oder Upsell-Option für jeden Kunden und Kontext auszuwählen. Dies ist das richtige Muster, wenn bei der Angebotsauswahl Gewinnspannen, Lagerverfügbarkeit und Produktbeziehungsregeln berücksichtigt werden müssen - geschäftliche Einschränkungen, die eine geregelte Entscheidungslogik erfordern, anstatt nur eine Rangliste der verhaltensbezogenen Affinität zu erstellen.
 
 ### Technische Überlegungen
 
@@ -87,7 +87,7 @@ Warnhinweise zu Preisrückgängen führen zu höheren Konversionsraten bei den E
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Dieser Ansatz reagiert auf Produktpreisänderungsereignisse und ordnet sie mit Kundeninteressensignalen ab, um zeitnahe Benachrichtigungen zu liefern. Dies ist das richtige Muster, wenn es sich bei dem Trigger um ein Katalogsystemereignis handelt und das Versandfenster zeitkritisch ist. Ein nachhaltiges Journey würde zu langsam sein und über die ursprüngliche Benachrichtigung hinaus ist kein mehrstufiges Follow-up erforderlich.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Dieser Ansatz reagiert auf Produktpreisänderungsereignisse und ordnet sie mit Kundeninteressensignalen ab, um zeitnahe Benachrichtigungen zu liefern. Dies ist das richtige Muster, wenn es sich bei dem Trigger um ein Katalogsystemereignis handelt und das Versandfenster zeitkritisch ist. Ein nachhaltiges Journey würde zu langsam sein und über die ursprüngliche Benachrichtigung hinaus ist kein mehrstufiges Follow-up erforderlich.
 
 ### Technische Überlegungen
 
@@ -106,7 +106,7 @@ Reminder-Programme für Nachschublieferungen fördern verbesserte Wiederholungsr
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Diese wiederkehrende geplante Journey verwendet Prognosen zur Kaufhäufigkeit, um Erinnerungen zum optimalen Zeitpunkt zu senden, bevor ein Kunde wahrscheinlich eine Nachfüllung benötigt. Dies ist das richtige Muster, wenn es kein diskretes Auslöseereignis gibt und die Zeitplanung anhand von Kauffrequenzmodellen berechnet werden muss, die dynamisch neu kalibriert werden. Durch ereignisgesteuerte Nachrichten können keine prädiktiven Zeitplanungs- oder Zeitplananpassungen verarbeitet werden, wenn Kunden vorzeitig oder zu spät neu anordnen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Diese wiederkehrende geplante Journey verwendet Prognosen zur Kaufhäufigkeit, um Erinnerungen zum optimalen Zeitpunkt zu senden, bevor ein Kunde wahrscheinlich eine Nachfüllung benötigt. Dies ist das richtige Muster, wenn es kein diskretes Auslöseereignis gibt und die Zeitplanung anhand von Kauffrequenzmodellen berechnet werden muss, die dynamisch neu kalibriert werden. Durch ereignisgesteuerte Nachrichten können keine prädiktiven Zeitplanungs- oder Zeitplananpassungen verarbeitet werden, wenn Kunden vorzeitig oder zu spät neu anordnen.
 
 ### Technische Überlegungen
 
@@ -117,7 +117,7 @@ Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-
 
 ## Personalisierte Kategorieseiten
 
-Kategorieseiten dynamisch personalisieren, um zunächst die relevantesten Produkte basierend auf den Vorlieben, früheren Käufen und dem Browserverhalten jedes Kunden anzuzeigen. Wenn Käufer oben auf der Seite Produkte sehen, die ihrem Geschmack entsprechen, entdecken sie, was sie schneller möchten, und konvertieren zu höheren Raten.
+Kategorieseiten dynamisch personalisieren, um zuerst die relevantesten Produkte basierend auf den Vorlieben, früheren Käufen und dem Browserverhalten jedes Kunden anzuzeigen. Wenn Käufer oben auf der Seite Produkte sehen, die ihrem Geschmack entsprechen, entdecken sie, was sie schneller möchten, und konvertieren zu höheren Raten.
 
 ### Auswirkung auf den Betrieb
 
@@ -125,14 +125,14 @@ Personalisierte Kategorieseiten fördern die Interaktion mit Kategorieseiten und
 
 ### Implementieren
 
-Verwenden Sie das [Verhaltens-](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md)). Bei diesem Ansatz werden Auswahlstrategien und Rangfolgemodelle verwendet, um Produkte auf Kategorieseiten basierend auf dem Profil jedes Besuchers und dem Echtzeitverhalten neu anzuordnen. Dies ist das richtige Muster, wenn die Aufgabe eine große, offene Produktgruppe mithilfe von verhaltensbezogenen Affinitätssignalen nach Rang ordnet. Die Angebotsentscheidung ist hier nicht geeignet, da es keine Eignungsregeln oder Geschäftsbeschränkungen gibt, die einschränken, welche Produkte angezeigt werden.
+Verwenden Sie das Muster der [Verhaltensempfehlung](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Bei diesem Ansatz werden Auswahlstrategien und Rangfolgemodelle verwendet, um Produkte auf Kategorieseiten basierend auf dem Profil jedes Besuchers und dem Echtzeitverhalten neu anzuordnen. Dies ist das richtige Muster, wenn die Aufgabe eine große, offene Produktgruppe mithilfe von verhaltensbezogenen Affinitätssignalen nach Rang ordnet. Die Angebotsentscheidung ist hier nicht geeignet, da es keine Eignungsregeln oder Geschäftsbeschränkungen gibt, die einschränken, welche Produkte angezeigt werden.
 
 ### Technische Überlegungen
 
 - Das Produkt-Ranking muss schnell genug ausgeführt werden, um wahrgenommene Seitenladeverzögerungen zu vermeiden. Häufig ist eine Server-seitige Personalisierung oder Edge-basierte Entscheidungsfindung für Kategorieseiten mit Hunderten von Produkten erforderlich.
 - Die Personalisierungslogik sollte individuelle Präferenzen mit Merchandising-Regeln kombinieren, um sicherzustellen, dass beworbene Produkte, Neuankömmlinge und saisonale Artikel weiterhin angemessene Sichtbarkeit erhalten.
 - Es sollte eine Infrastruktur für A/B-Tests vorhanden sein, um die Umsatzauswirkungen von personalisierter Sortierung gegenüber standardmäßigen Merchandising-Regeln laufend zu messen.
-- [!DNL Experience Platform] Web SDK-Implementierung muss Kategorieseiteninteraktionen (Bildlauftiefe, Produktklicks, Filternutzung) erfassen, um die Rangfolgemodelle kontinuierlich zu verfeinern.
+- Die [!DNL Experience Platform] Web SDK-Implementierung muss Kategorieseiteninteraktionen (Bildlauftiefe, Produktklicks, Filternutzung) erfassen, um die Rangfolgemodelle kontinuierlich zu verfeinern.
 
 ## Follow-up-Kampagnen nach dem Kauf
 
@@ -144,7 +144,7 @@ Effektive Kampagnen nach dem Kauf steigern die Übermittlungsraten für Überpr�
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster. Dieser mehrstufige Post-Purchase-Fluss verwendet eine Verzweigungslogik, um Folgenachrichten auf der Grundlage von Produkttyp, Kundensegment und Interaktion mit früheren E-Mails der Serie anzupassen. Dies ist das richtige Muster, da die Nachverfolgung mehrere Tage dauert, vom Erfüllungsstatus abhängt und Verzweigungen basierend auf Produktkategorie und Rückgabeereignissen aufweist. Eine einzelne ausgelöste Nachricht kann die erforderliche bedingte Logik in der gesamten Zeitleiste nach dem Kauf nicht unterstützen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Dieser mehrstufige Post-Purchase-Fluss verwendet eine Verzweigungslogik, um Folgenachrichten auf der Grundlage von Produkttyp, Kundensegment und Interaktion mit früheren E-Mails der Serie anzupassen. Dies ist das richtige Muster, da die Nachverfolgung mehrere Tage dauert, vom Erfüllungsstatus abhängt und Verzweigungen basierend auf Produktkategorie und Rückgabeereignissen aufweist. Eine einzelne ausgelöste Nachricht kann die erforderliche bedingte Logik in der gesamten Zeitleiste nach dem Kauf nicht unterstützen.
 
 ### Technische Überlegungen
 
@@ -163,14 +163,14 @@ VIP-Programme generieren ein starkes Engagement von erstklassigen Kunden und ver
 
 ### Implementieren
 
-Verwenden Sie das [Cross-Channel Journey mit Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster. Bei diesem Ansatz wird die Journey-Orchestrierung mit der Echtzeit-Entscheidungsfindung für die Angebotsauswahl kombiniert, sodass jeder VIP-Kunde über jeden Kanal hinweg das relevanteste Exklusivangebot erhält. Dies ist das richtige Muster, wenn die Journey die Bereitstellung kanalübergreifend koordinieren muss, um doppelte Angebote zu verhindern, und wenn die Angebotsauswahl Eignungsregeln und geschäftliche Einschränkungen erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene in Echtzeit, die erforderlich ist, um zu steuern, welches exklusive Angebot jede VIP erhält.
+Verwenden Sie das Muster [Cross-Channel Journey mit Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md). Bei diesem Ansatz wird die Journey-Orchestrierung mit der Echtzeit-Entscheidungsfindung für die Angebotsauswahl kombiniert, sodass jeder VIP-Kunde über jeden Kanal hinweg das relevanteste Exklusivangebot erhält. Dies ist das richtige Muster, wenn die Journey die Bereitstellung kanalübergreifend koordinieren muss, um doppelte Angebote zu verhindern, und wenn die Angebotsauswahl Eignungsregeln und geschäftliche Einschränkungen erfordert - eine mehrstufige Orchestrierung allein bietet nicht die Entscheidungsebene in Echtzeit, die erforderlich ist, um zu steuern, welches exklusive Angebot jede VIP erhält.
 
 ### Technische Überlegungen
 
 - VIP-Segmentierungskriterien müssen mithilfe von Metriken für Neuigkeit, Häufigkeit und Geldwert klar definiert werden. Segmente sollten häufig genug aktualisiert werden, um Kunden zu erfassen, die sich kürzlich qualifiziert oder disqualifiziert haben.
 - Exklusive Angebote müssen an der Einlösungsstelle (Web, App, Store) durchgesetzt werden, um zu verhindern, dass Nicht-VIP-Kunden auf sie zugreifen. Dies erfordert die Integration in Werbe- und Preissysteme.
 - Die Kanalpräferenzen variieren erheblich zwischen hochwertigen Kundinnen und Kunden. Einige bevorzugen E-Mails, andere reagieren auf App-Benachrichtigungen oder Briefpost, sodass die Journey Versandkanäle auf der Grundlage früherer Interaktionen anpassen sollte.
-- [!DNL Journey Optimizer] Entscheidungsfindung muss kanalübergreifend koordiniert werden, um zu verhindern, dass ein VIP-Kunde dasselbe Angebot gleichzeitig per E-Mail, Push-Benachrichtigung und SMS erhält.
+- [!DNL Journey Optimizer] Die Entscheidungsfindung muss kanalübergreifend koordiniert werden, um zu verhindern, dass eine VIP-Kundin oder ein Kunde dasselbe Angebot gleichzeitig per E-Mail, Push und SMS erhält.
 
 
 ## Nicht vorrätige Benachrichtigungen
@@ -183,7 +183,7 @@ Backin-Stock-Benachrichtigungen erzielen hohe Konversionsraten unter den Abonnen
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster. Dieser Ansatz ermöglicht den Trigger von Benachrichtigungen zu Back-in-Stock-Ereignissen, indem Inventaraktualisierungen mit der Anmeldung bei Kundenbenachrichtigungen abgeglichen werden, um zeitnahe Warnhinweise zu liefern. Dies ist das richtige Muster, da es sich bei dem Trigger um ein diskretes Inventarsystemereignis handelt, die Bereitstellung zeitkritisch ist (das Inventar kann schnell wieder ausverkauft sein) und die Kommunikation eine einzige Benachrichtigung und keine fortlaufende Journey ist.
+Verwenden Sie das Muster für [ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Dieser Ansatz ermöglicht den Trigger von Benachrichtigungen zu Back-in-Stock-Ereignissen, indem Inventaraktualisierungen mit der Anmeldung bei Kundenbenachrichtigungen abgeglichen werden, um zeitnahe Warnhinweise zu liefern. Dies ist das richtige Muster, da es sich bei dem Trigger um ein diskretes Inventarsystemereignis handelt, die Bereitstellung zeitkritisch ist (das Inventar kann schnell wieder ausverkauft sein) und die Kommunikation eine einzige Benachrichtigung und kein fortlaufendes Journey ist.
 
 ### Technische Überlegungen
 
@@ -202,7 +202,7 @@ Einzelhändler, die geführte dialogorientierte Entdeckungen einsetzen, sehen im
 
 ### Implementieren
 
-Verwenden Sie das [Brand Concierge Conversational Experience](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md)-Muster. Dieser Ansatz stellt die Product Advisor Agent anhand eines strukturierten Produktkatalogs bereit und verwendet AEP Agent Orchestrator- und Echtzeit-Kundenprofildaten, um markensichere, personalisierte Produktempfehlungen über einen natürlichen Dialog zu generieren. Dies ist das richtige Muster, wenn das Ziel in einer interaktiven, interaktiven, interaktiven, dialogorientierten Entdeckung besteht, die von kundenspezifischen Anforderungen gesteuert wird. Dies unterscheidet sich von ereignisgesteuertem Messaging, das einseitig ist und auf eine bestimmte Aktion reagiert, und von personalisierten Web-Erlebnissen, die Empfehlungen passiv anzeigen, anstatt Kundinnen und Kunden in Gespräche einzubinden. Dies erfordert die Konfiguration von AEP Agent Orchestrator und Brand Governance.
+Verwenden Sie das Muster [Brand Concierge Conversational Experience](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Dieser Ansatz stellt die Product Advisor Agent anhand eines strukturierten Produktkatalogs bereit und verwendet AEP Agent Orchestrator- und Echtzeit-Kundenprofildaten, um markensichere, personalisierte Produktempfehlungen über einen natürlichen Dialog zu generieren. Dies ist das richtige Muster, wenn das Ziel in einer interaktiven, interaktiven, interaktiven, dialogorientierten Entdeckung besteht, die von kundenspezifischen Anforderungen gesteuert wird. Dies unterscheidet sich von ereignisgesteuertem Messaging, das einseitig ist und auf eine bestimmte Aktion reagiert, und von personalisierten Web-Erlebnissen, die Empfehlungen passiv anzeigen, anstatt Kunden in Gespräche einzubinden. Dies erfordert die Konfiguration von AEP Agent Orchestrator und Brand Governance.
 
 ### Technische Überlegungen
 
@@ -222,7 +222,7 @@ Marketing-Teams für den Einzelhandel, die von der Letztkontakt- zur Multi-Touch
 
 ### Implementieren
 
-Verwenden Sie das [Muster Customer Analytics &amp; Insight Generation](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md) . Dieser Ansatz verbindet Online- und Offline-Ereignisdaten - Web-Klicks, E-Mail-Interaktionen, Treuetransaktionen und Point-of-Sale-Datensätze - mit Customer Journey Analytics, wo Attributionsmodelle über den gesamten Kaufpfad konfiguriert und verglichen werden können. Dies ist das richtige Muster, wenn es darum geht, Zielgruppen zu messen und insight über eine komplexe Multi-Channel-Journey zu generieren, anstatt Zielgruppen zu aktivieren oder Nachrichten auszulösen, und wenn die Analyse Customer Journey Analytics statt eines CDP- oder Kampagnenorchestrierungs-Tools erfordert.
+Verwenden Sie das Muster [Customer Analytics und Insight Generation](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Dieser Ansatz verbindet Online- und Offline-Ereignisdaten - Web-Klicks, E-Mail-Interaktionen, Treuetransaktionen und Point-of-Sale-Datensätze - mit Customer Journey Analytics, wo Attributionsmodelle über den gesamten Kaufpfad konfiguriert und verglichen werden können. Dies ist das richtige Muster, wenn es darum geht, Zielgruppen zu messen und insight über eine komplexe Multi-Channel-Journey zu generieren, anstatt Zielgruppen zu aktivieren oder Nachrichten auszulösen, und wenn die Analyse Customer Journey Analytics statt eines CDP- oder Kampagnenorchestrierungs-Tools erfordert.
 
 ### Technische Überlegungen
 
@@ -241,7 +241,7 @@ Einzelhändler, die hochwertige First-Party-Zielgruppen aktivieren, sehen verbes
 
 ### Implementieren
 
-Verwenden Sie das Muster [Audience Activation to Destinations](/help/blueprints/use-case-patterns/audience-building-activation/audience-activation-to-destinations.md), um die Zielgruppenzugehörigkeit anhand von einheitlichen Profilen zu bewerten und Segmente für verbundene Paid-Media-Ziele auf geplanter oder Streaming-Basis zu veröffentlichen. Dies ist das richtige Muster, wenn die Hauptanforderung die Segmentveröffentlichung in externen Systemen ist und nicht orchestriertes Messaging oder Echtzeit-Entscheidungsfindung.
+Verwenden Sie das Muster für [Audience Activation zu Zielen](/help/blueprints/use-case-patterns/audience-building-activation/audience-activation-to-destinations.md), um die Zielgruppenzugehörigkeit mit einheitlichen Profilen zu bewerten und Segmente für verbundene Paid-Media-Ziele nach Zeitplan oder Streaming zu veröffentlichen. Dies ist das richtige Muster, wenn die Hauptanforderung die Segmentveröffentlichung in externen Systemen ist und nicht orchestriertes Messaging oder Echtzeit-Entscheidungsfindung.
 
 ### Technische Überlegungen
 
@@ -260,7 +260,7 @@ Die Unterdrückung bestehender Kunden aus Akquise-Kampagnen reduziert die versch
 
 ### Implementieren
 
-Verwenden Sie das Muster [Audience Activation to Destinations](/help/blueprints/use-case-patterns/audience-building-activation/audience-activation-to-destinations.md), um Ausschlusszielgruppen - aktuelle Käufer, aktive Abonnenten, hochwertige Kunden - regelmäßig für jedes Paid-Media-Ziel zu veröffentlichen. Dies ist das richtige Muster, wenn das Ziel die Segmentveröffentlichung zur Unterdrückung ist, anstatt eine kundenorientierte Journey zu orchestrieren.
+Verwenden Sie das Muster für [Audience Activation zu Zielen](/help/blueprints/use-case-patterns/audience-building-activation/audience-activation-to-destinations.md), um Ausschlusszielgruppen - aktuelle Käufer, aktive Abonnenten, hochwertige Kunden - regelmäßig für jedes Paid-Media-Ziel zu veröffentlichen. Dies ist das richtige Muster, wenn das Ziel die Segmentveröffentlichung zur Unterdrückung ist, anstatt eine kundenorientierte Journey zu orchestrieren.
 
 ### Technische Überlegungen
 
@@ -272,7 +272,7 @@ Verwenden Sie das Muster [Audience Activation to Destinations](/help/blueprints/
 
 ## Personalisierte Web-Erlebnisse für bekannte Besucher
 
-Stellen Sie authentifizierten Website-Besuchern personalisierte Hero-Banner, Produktempfehlungen und Werbeinhalte basierend auf ihrem Echtzeit-Profil, ihrer Segmentzugehörigkeit und ihrem Verhaltensverlauf bereit. Wenn wiederkehrende Kundinnen und Kunden Erlebnisse sehen, die auf ihren Treuestatus, ihren Kaufverlauf und ihre Voreinstellungen zugeschnitten sind, verbessern sich die Interaktionsraten und die Konversionsraten im Vergleich zu generischen Homepage-Erlebnissen erheblich.
+Stellen Sie authentifizierten Website-Besuchern personalisierte Hero-Banner, Produktempfehlungen und Werbeinhalte basierend auf ihrem Echtzeit-Profil, ihrer Segmentzugehörigkeit und ihrem Verhaltensverlauf bereit. Bei zurückkehrenden Kundinnen und Kunden sehen Erlebnisse, die auf ihren Treuestatus, ihren Kaufverlauf und ihre Voreinstellungen zugeschnitten sind, Interaktionsraten und Konversionsraten verbessern sich erheblich im Vergleich zu generischen Homepage-Erlebnissen.
 
 ### Auswirkung auf den Betrieb
 
@@ -280,7 +280,7 @@ Einzelhändler, die für bekannte Besucher personalisieren, sehen eine deutliche
 
 ### Implementieren
 
-Verwenden Sie das [Web-/App-Personalization für bekannte Besucher](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md), um profilgesteuerte personalisierte Erlebnisse beim Laden der Seite mithilfe von Echtzeit-Segmentzugehörigkeit und Profilattributen bereitzustellen. Dies ist das richtige Muster, wenn das Erlebnis durch identitätsverknüpfte Profildaten und nicht durch reine Sitzungssignale gesteuert werden muss - und wenn Inhaltsentscheidungen keine komplexen Angebots-Ranking oder geschäftlichen Einschränkungen erfordern.
+Verwenden Sie das [Web-/App-Muster für bekannte Besucher](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md), um profilgesteuerte personalisierte Erlebnisse beim Laden der Seite mithilfe von Echtzeit-Segmentzugehörigkeit und Profilattributen bereitzustellen. Dies ist das richtige Muster, wenn das Erlebnis durch identitätsverknüpfte Profildaten und nicht durch reine Sitzungssignale gesteuert werden muss - und wenn Inhaltsentscheidungen keine komplexen Angebots-Ranking oder geschäftlichen Einschränkungen erfordern.
 
 ### Technische Überlegungen
 
@@ -299,7 +299,7 @@ Einzelhändler, die anonymen Besuchern personalisierte Erlebnisse bereitstellen,
 
 ### Implementieren
 
-Verwenden Sie das [Anonymer Besucher Web Personalization](/help/blueprints/use-case-patterns/personalization/anonymous-visitor-web-personalization.md)-Muster, um sitzungsinterne Verhaltenssignale am Edge auszuwerten und relevante Inhaltsvarianten bereitzustellen, ohne dass eine Authentifizierung erforderlich ist. Dies ist das richtige Muster, wenn die Personalisierung sofort nach der ersten Interaktion funktionieren muss, ohne auf ein persistentes Profil angewiesen zu sein - insbesondere für Akquise-Traffic und Besuchende, die sich noch nicht angemeldet haben.
+Verwenden Sie das Muster für [Web Personalization für anonyme Besucher](/help/blueprints/use-case-patterns/personalization/anonymous-visitor-web-personalization.md), um sitzungsinterne Verhaltenssignale am Edge auszuwerten und relevante Inhaltsvarianten bereitzustellen, ohne dass eine Authentifizierung erforderlich ist. Dies ist das richtige Muster, wenn die Personalisierung sofort nach der ersten Interaktion funktionieren muss, ohne auf ein persistentes Profil angewiesen zu sein - insbesondere für Akquise-Traffic und Besuchende, die sich noch nicht angemeldet haben.
 
 ### Technische Überlegungen
 
@@ -318,7 +318,7 @@ Welcome Series-Programme fördern bedeutsame Verbesserungen der Aktivierungsrate
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster, um eine mehrtägige Onboarding-Sequenz mit Warteschritten, Kanalverzweigung basierend auf Interaktion und Unterdrückung zu entwerfen, wenn das erste Kaufziel erreicht ist. Dies ist das richtige Muster, wenn der Anwendungsfall einen sequenziellen, zeitlich beabstandeten Kommunikationsfluss mit bedingter Logik erfordert - eine einzelne ausgelöste Nachricht ist nicht ausreichend, um einen neuen Kunden durch das Onboarding-Erlebnis zu führen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md), um eine mehrtägige Onboarding-Sequenz mit Warteschritten, Kanalverzweigung basierend auf Interaktion und Unterdrückung zu entwerfen, wenn das erste Kaufziel erreicht ist. Dies ist das richtige Muster, wenn der Anwendungsfall einen sequenziellen, zeitlich beabstandeten Kommunikationsfluss mit bedingter Logik erfordert - eine einzelne ausgelöste Nachricht ist nicht ausreichend, um einen neuen Kunden durch das Onboarding-Erlebnis zu führen.
 
 ### Technische Überlegungen
 
@@ -337,7 +337,7 @@ Gut ausgeführte Programme zum Verlassen des Warenkorbs erzielen einen bedeutend
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöste Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster, um auf das Warenkorbabbruchs-Ereignis mit einer sofort ausgelösten Kommunikation zu reagieren, während die Kaufabsicht noch aktiv ist. Dies ist das richtige Muster, wenn eine diskrete Kundenaktion der Trigger ist und die Hauptanforderung eine zeitnahe, personalisierte Antwort ist - und nicht eine mehrwöchige Nurture-Sequenz oder eine komplexe Angebotsentscheidung mit geschäftlichen Einschränkungen.
+Verwenden Sie das Muster [Ereignisgesteuerte Nachrichten](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md), um auf das Warenkorbabbruchs-Ereignis mit einer sofort ausgelösten Kommunikation zu reagieren, während die Kaufabsicht noch aktiv ist. Dies ist das richtige Muster, wenn eine diskrete Kundenaktion der Trigger ist und die Hauptanforderung eine zeitnahe, personalisierte Antwort ist - und nicht eine mehrwöchige Nurture-Sequenz oder eine komplexe Angebotsentscheidung mit geschäftlichen Einschränkungen.
 
 ### Technische Überlegungen
 
@@ -357,7 +357,7 @@ Einzelhändler mit strukturierten Journey nach dem Kauf sehen verbesserte Raten 
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster, um eine Abfolge von Post-Purchase-Kommunikationen zu orchestrieren, die an wichtige Meilensteine geknüpft sind: Bestellbestätigung, Versand, Lieferung und Nachverfolgung nach dem Versand. Dies ist das richtige Muster, wenn der Anwendungsfall mehrere Tage mit mehreren Zielen umfasst - eine einzige ausgelöste Nachricht kann den Bogen von der Transaktionsbestätigung zur Treueakquise nicht verarbeiten, um die Kontaktaufnahme zu überprüfen.
+Verwenden Sie das Muster für die [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md), um eine Abfolge von Post-Purchase-Kommunikationen zu orchestrieren, die an wichtige Meilensteine gebunden sind: Bestellbestätigung, Versand, Lieferung und Nachverfolgung nach dem Versand. Dies ist das richtige Muster, wenn der Anwendungsfall mehrere Tage mit mehreren Zielen umfasst - eine einzige ausgelöste Nachricht kann den Bogen von der Transaktionsbestätigung zur Treueakquise nicht verarbeiten, um die Kontaktaufnahme zu überprüfen.
 
 ### Technische Überlegungen
 
@@ -376,7 +376,7 @@ Upgrade-Kampagnen für die Treuestufe steigern das inkrementelle Kaufvolumen und
 
 ### Implementieren
 
-Verwenden Sie das [Mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster, um eine Stufenannäherungskampagne zu erstellen, die Kunden erreicht, wenn sie einen definierten Ausgabenschwellenwert unterhalb ihrer nächsten Stufe erreichen, und sie durch eine Abfolge von Vorteilsbotschaften und Incentive-Angeboten führt. Dies ist das richtige Muster, wenn der Anwendungsfall die Überwachung eines berechneten Profilattributs im Laufe der Zeit und die Orchestrierung einer mehrstufigen Kampagne erfordert, die an den Fortschritt des Kunden bei der Erreichung eines Ziels gebunden ist.
+Verwenden Sie das [mehrstufige orchestrierte Journey](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md)-Muster, um eine Stufenannäherungskampagne zu erstellen, die Kundinnen und Kunden erreicht, wenn sie einen definierten Ausgabenschwellenwert unterhalb ihrer nächsten Stufe erreichen, und sie durch eine Abfolge von Vorteilsbotschaften und Incentive-Angeboten führt. Dies ist das richtige Muster, wenn der Anwendungsfall die Überwachung eines berechneten Profilattributs im Laufe der Zeit und die Orchestrierung einer mehrstufigen Kampagne erfordert, die an den Fortschritt des Kunden bei der Erreichung eines Ziels gebunden ist.
 
 ### Technische Überlegungen
 
@@ -395,7 +395,7 @@ Einzelhändler mit kanalübergreifenden Orchestrierungsfunktionen sehen höhere 
 
 ### Implementieren
 
-Verwenden Sie das [Cross-Channel Journey with Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md)-Muster, um Kampagnen zu erstellen, die Kundinnen und Kunden durch personalisierte Kanalsequenzen auf Grundlage ihres Interaktionsverlaufs, ihrer Kanalvoreinstellungen und ihrer Echtzeit-Antwortsignale führen. Dies ist das richtige Muster, wenn die Kampagne eine geregelte Angebotsauswahl, ein Routing mit Kanalvoreinstellungen und eine dynamische Verzweigung basierend auf In-Journey-Interaktionen erfordert - anstelle einer festen Reihenfolge, die an alle Kampagnenempfängerinnen und -empfänger gesendet wird.
+Verwenden Sie das Muster [Cross-Channel Journey with Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md), um Kampagnen zu erstellen, die Kundinnen und Kunden durch personalisierte Kanalsequenzen auf Grundlage ihres Interaktionsverlaufs, ihrer Kanalvoreinstellungen und ihrer Echtzeit-Antwortsignale führen. Dies ist das richtige Muster, wenn die Kampagne eine geregelte Angebotsauswahl, ein Kanalvoreinstellungs-Routing und eine dynamische Verzweigung basierend auf In-Journey-Interaktionen erfordert - anstelle einer festen Reihenfolge, die an alle Kampagnenempfängerinnen und -empfänger gesendet wird.
 
 ### Technische Überlegungen
 
@@ -406,7 +406,7 @@ Verwenden Sie das [Cross-Channel Journey with Decisioning](/help/blueprints/use-
 
 ## Brand Concierge - Gesprächserlebnis
 
-Stellen Sie einen KI-gestützten, markensicheren Konversationsagenten für digitale Eigenschaften bereit, um personalisierte Produktanleitung, Hilfe bei der Site-Navigation und nahtlose Übergabe an Live-Agenten bereitzustellen. Ein KI-Concierge vor Ort erweitert den personalisierten Service in großem Umfang und hilft Käufern, Produkte zu finden, Optionen zu vergleichen und Käufe abzuschließen, ohne dass ein menschlicher Agent für gängige Fragen erforderlich ist.
+Stellen Sie einen KI-gestützten, markensicheren Konversationsagenten für digitale Eigenschaften bereit, um personalisierte Produktanleitung, Site-Navigationshilfe und nahtlose Übergabe an Live-Agenten bereitzustellen. Ein KI-Concierge vor Ort erweitert den personalisierten Service in großem Umfang und hilft Käufern, Produkte zu finden, Optionen zu vergleichen und Käufe abzuschließen, ohne dass ein menschlicher Agent für gängige Fragen erforderlich ist.
 
 ### Auswirkung auf den Betrieb
 
@@ -414,7 +414,7 @@ Einzelhändler mit KI-Concierge-Funktionen melden verbesserte Self-Service-Aufl�
 
 ### Implementieren
 
-Verwenden Sie das [Brand Concierge Conversational Experience](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md)-Muster, um einen geregelten KI-Agenten bereitzustellen, der auf Produktkatalogdaten, Markenrichtlinien und dem Echtzeit-Kundenprofilkontext basiert. Dies ist das richtige Muster, wenn der Anwendungsfall die Interaktion in natürlicher Sprache über einen großen, dynamischen Produktsatz erfordert - anstelle eines skriptgesteuerten Chatbots mit festen Intents oder eines Musters, das einem bestimmten Kanal wie E-Mail entspricht.
+Verwenden Sie das Muster [Brand Concierge Conversational Experience](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md), um einen geregelten KI-Agenten bereitzustellen, der auf Produktkatalogdaten, Markenrichtlinien und dem Echtzeit-Kundenprofilkontext basiert. Dies ist das richtige Muster, wenn der Anwendungsfall die Interaktion in natürlicher Sprache über einen großen, dynamischen Produktsatz erfordert - anstelle eines skriptgesteuerten Chatbots mit festen Intents oder eines Musters, das einem bestimmten Kanal wie E-Mail entspricht.
 
 ### Technische Überlegungen
 
@@ -433,7 +433,7 @@ Geburtstagskampagnen liefern durchgängig überdurchschnittliche Öffnungs- und 
 
 ### Implementieren
 
-Verwenden Sie das [Ereignis-ausgelöste Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster, um eine personalisierte Geburtstagsnachricht zu senden, wenn das Geburtstagsdatum des Kunden eintrifft. Dies ist das richtige Muster, wenn eine einzelne ereignisgesteuerte Nachricht auf der Grundlage eines Datums-Triggers des Profilattributs gesendet wird.
+Verwenden Sie das Muster [Ereignisgesteuerte Nachrichten](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md), um eine personalisierte Geburtstagsnachricht zu senden, wenn das Geburtstagsdatum des Kunden eintrifft. Dies ist das richtige Muster, wenn eine einzelne ereignisgesteuerte Nachricht auf der Grundlage eines Datums-Triggers des Profilattributs gesendet wird.
 
 ### Technische Überlegungen
 
@@ -451,7 +451,7 @@ Personalisierte Geburtstagsangebote führen zu höheren Einlösungsraten als all
 
 ### Implementieren
 
-Verwenden Sie das [Ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md)-Muster, um einen Trigger für eine Geburtstagsnachricht und ein Angebot basierend auf dem Geburtsdatums-Profilattribut des Käufers auszuführen. Dies ist das richtige Muster, wenn eine einzelne personalisierte Nachricht an einem bestimmten Kalenderdatum gesendet werden muss, das mit dem Kundenprofil verknüpft ist.
+Verwenden Sie das Muster [Ereignisausgelöstes Messaging](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md), um einen Trigger für eine Geburtstagsnachricht und ein Angebot basierend auf dem Geburtsdatums-Profilattribut des Käufers zu erstellen. Dies ist das richtige Muster, wenn eine einzelne personalisierte Nachricht an einem bestimmten Kalenderdatum gesendet werden muss, das mit dem Kundenprofil verknüpft ist.
 
 ### Technische Überlegungen
 
@@ -469,7 +469,7 @@ Gezielte Game Day-Werbeaktionen verbessern die Ticket-Durchverkaufsraten, indem 
 
 ### Implementieren
 
-Verwenden Sie das [Batch Outbound Message Activation](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md)-Muster, um im Vorfeld bevorstehender Spiele Werbenachrichten an segmentierte Fan-Zielgruppen zu senden. Dies ist das richtige Muster, wenn ein Batch personalisierter Nachrichten planmäßig an ein vordefiniertes Zielgruppensegment gesendet werden muss.
+Verwenden Sie das Muster für [Batch-Aktivierung ausgehender Nachrichten](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md), um im Vorfeld bevorstehender Spiele Werbenachrichten an segmentierte Fan-Zielgruppen zu senden. Dies ist das richtige Muster, wenn ein Batch personalisierter Nachrichten planmäßig an ein vordefiniertes Zielgruppensegment gesendet werden muss.
 
 ### Technische Überlegungen
 
@@ -487,7 +487,7 @@ Gezielte Produktförderkampagnen übertreffen breit angelegte Werbeaktionen, ind
 
 ### Implementieren
 
-Verwenden Sie das [Aktivierungsmuster für Batch-](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md) ausgehende Nachrichten), um während aktiver Kampagnenfenster Werbenachrichten an qualifizierte Zielgruppensegmente zu senden. Dies ist das richtige Muster, wenn ein geplanter Batch personalisierter Werbenachrichten während einer zeitgebundenen Kampagne eine definierte Zielgruppe erreichen muss.
+Verwenden Sie das Aktivierungsmuster [Batch für ausgehende Nachrichten](/help/blueprints/use-case-patterns/campaign-management-orchestration/batch-outbound-message-activation.md), um während aktiver Kampagnenfenster Werbenachrichten an qualifizierte Zielgruppensegmente zu senden. Dies ist das richtige Muster, wenn ein geplanter Batch personalisierter Werbenachrichten während einer zeitgebundenen Kampagne eine definierte Zielgruppe erreichen muss.
 
 ### Technische Überlegungen
 
